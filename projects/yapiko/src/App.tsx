@@ -34,7 +34,7 @@ export default function App() {
   const [cart, dispatch] = useReducer(cartReducer, undefined, loadCart)
   const [cartOpen, setCartOpen] = useState(false)
   const { pathname, hash } = useLocation()
-  const previousPath = useRef(pathname)
+  const previousLocation = useRef({ pathname, hash })
   const productMatch = useMatch('/menu/:slug')
   const product = productMatch?.params.slug ? findProduct(productMatch.params.slug) : undefined
   const home = pathname === '/'
@@ -44,13 +44,15 @@ export default function App() {
   const scene = useScrollMotion(pathname)
   useScrollReveal(pathname)
   useLayoutEffect(() => {
+    const pathChanged = previousLocation.current.pathname !== pathname
+    const hashChanged = previousLocation.current.hash !== hash
     const target = hash ? document.getElementById(hash.slice(1)) : null
     if (target) target.scrollIntoView({ behavior: 'instant' })
-    else window.scrollTo({ top: 0, behavior: 'instant' })
-    if (previousPath.current !== pathname && !target) {
+    else if (pathChanged || hashChanged) window.scrollTo({ top: 0, behavior: 'instant' })
+    if (pathChanged && !target) {
       document.getElementById('page-content')?.focus({ preventScroll: true })
     }
-    previousPath.current = pathname
+    previousLocation.current = { pathname, hash }
   }, [pathname, hash])
   useEffect(() => { saveCart(cart) }, [cart])
   useEffect(() => {
