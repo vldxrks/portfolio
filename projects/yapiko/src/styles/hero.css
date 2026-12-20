@@ -1,5 +1,6 @@
 .hero-root { position: relative; isolation: isolate; min-height: 100svh; display: grid; color: var(--ink); overflow: clip; background: #0a0909; }
-.hero-root .hero-image { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 66% center; }
+.hero-root .hero-image { position: absolute; z-index: -2; inset: 0; }
+.hero-root .hero-image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 66% center; }
 .hero-root::after {
   content: ''; position: absolute; z-index: -1; inset: 0;
   background: linear-gradient(0deg, #050507 0%, transparent 34%),
@@ -18,7 +19,7 @@
 .hero-root .hero-meta a:hover { color: var(--lime); }
 @media (min-width: 768px) {
   .hero-root .hero-layout { padding-bottom: 20px; }
-  .hero-root .hero-image { object-position: center 44%; }
+  .hero-root .hero-image img { object-position: center 44%; }
 }
 @media (max-width: 767px) {
   .hero-root::after { background: linear-gradient(0deg, #050507 0%, transparent 45%), linear-gradient(90deg, rgb(5 5 7 / .74), rgb(5 5 7 / .35) 68%, rgb(5 5 7 / .15)); }

@@ -13,6 +13,7 @@ import { DeliveryMarquee } from './components/DeliveryMarquee'
 import { useScrollMotion } from './components/useScrollMotion'
 import { callCenter, city, deliveryPolicy, zones, type Zone } from './data/deliveryAndLocations'
 import { editorial } from './data/editorial'
+import { heroImage, portraitHeroImage, portraitHeroMedia } from './image-sources'
 import { isLocale, loadLocale, localeNames, saveLocale, socialLocales } from './i18n/locales'
 import { publicAsset } from './public-assets'
 import { publicationUrl } from './site-paths'
@@ -151,7 +152,10 @@ export default function App() {
         {home ? <>
           <section className="hero-root" aria-labelledby="hero-title">
             <div className="hero-atmosphere" aria-hidden="true" />
-            <img className="hero-image" src={publicAsset('images/cinematic-hero.webp')} alt="" width={1536} height={1024} fetchPriority="high" />
+            <picture className="hero-image">
+              <source media={portraitHeroMedia} srcSet={publicAsset(portraitHeroImage)} />
+              <img src={publicAsset(heroImage)} alt="" width={1536} height={1024} />
+            </picture>
             <div className="hero-layout shell">
               <div className="hero-content">
                 <p className="eyebrow"><span className="status-dot"></span>{editorial.hero[locale]}</p>

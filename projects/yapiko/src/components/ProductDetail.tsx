@@ -5,6 +5,7 @@ import { editorial } from '../data/editorial'
 import { categories, categoryPath, menuLabels, productPath, products, type Product } from '../data/menu'
 import { clarification, deliveryPolicy, type Zone } from '../data/deliveryAndLocations'
 import { MAX_QUANTITY, money } from '../domain/order'
+import { productDetailImageSizes, productImageSrcSet } from '../image-sources'
 import type { Locale } from '../i18n/locales'
 import type { Strings } from '../i18n/strings'
 import { ProductPhoto } from './ProductPhoto'
@@ -56,7 +57,7 @@ function RelatedProducts({ product, copy, locale }: CommonProps & { product: Pro
         {related.map(candidate => (
           <li key={candidate.id}>
             <Link to={productPath(candidate)}>
-              <ProductPhoto src={candidate.image} fallbackLabel={copy.noPhoto} />
+              <ProductPhoto src={candidate.image} srcSet={productImageSrcSet(candidate)} sizes="(max-width: 767px) 46vw, min(23vw, 350px)" fallbackLabel={copy.noPhoto} />
               <span className="product-related-copy">
                 <strong>{candidate.name[locale]}</strong>
                 <span>{candidate.priceFrom && `${copy.basePrice} `}{money(candidate.price, locale)}</span>
@@ -82,7 +83,6 @@ export function ProductDetail({ product, zone, copy, locale, inCart, onAdd }: Pr
     : menuUrl
   const available = MAX_QUANTITY - inCart
   const quantity = Math.max(1, Math.min(selection, available))
-  const imageVariants = product.imageVariants?.map(([width, url]) => `${url} ${width}w`).join(', ')
   const ingredients = product.ingredients[locale]
   const components = product.categories.some(item => item === 'sets' || item === 'party')
     ? ingredients.split(';').map(item => item.trim()).filter(Boolean)
@@ -108,7 +108,7 @@ export function ProductDetail({ product, zone, copy, locale, inCart, onAdd }: Pr
       <Link className="product-inline-link product-back" to={backTo}><ArrowLeft size={16} aria-hidden="true" />{copy.backToMenu}</Link>
       <div className="product-detail-grid">
         <div className="product-detail-media">
-          <ProductPhoto src={product.image} srcSet={imageVariants} sizes="(max-width: 767px) min(92vw, 420px), min(46vw, 480px)"
+          <ProductPhoto src={product.image} srcSet={productImageSrcSet(product)} sizes={productDetailImageSizes}
             alt={name} eager fallbackLabel={copy.noPhoto} fallbackSize={68} />
         </div>
         <div className="product-detail-info">

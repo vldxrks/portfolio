@@ -4,6 +4,7 @@ import type { Plugin } from 'vite'
 import type { Product } from '../src/data/menu'
 import { productMetadata } from '../src/components/productPresentation'
 import { strings } from '../src/i18n/strings'
+import { heroImage, portraitHeroImage, portraitHeroMedia, productDetailImageSizes, productImageSrcSet } from '../src/image-sources'
 import { productUrlPath, publicationUrl } from '../src/site-paths'
 
 function pathPrefix(path: string) {
@@ -34,7 +35,12 @@ function escapeHtml(text: string) {
   return text.replace(/[&<>"']/g, char => entities[char])
 }
 
-type Metadata = { title: string; description: string; canonical?: string; image: string }
+type Metadata = { title: string; description: string; canonical?: string; image: string; preloads?: string[] }
+
+function preloadImage(href: string, attributes: Record<string, string> = {}) {
+  const extra = Object.entries(attributes).map(([name, value]) => ` ${name}="${escapeHtml(value)}"`).join('')
+  return `    <link rel="preload" as="image" href="${escapeHtml(href)}"${extra} />`
+}
 
 function renderHtml(template: string, meta: Metadata) {
   const canonical = meta.canonical ? [
@@ -53,7 +59,8 @@ function renderHtml(template: string, meta: Metadata) {
     const tag = new RegExp(`<meta ${attribute} content="[^"]*"\\s*/?>`)
     html = html.replace(tag, () => `<meta ${attribute} content="${escapeHtml(content)}" />`)
   }
-  if (canonical.length) html = html.replace('  </head>', `${canonical.join('\n')}\n  </head>`)
+  const links = [...canonical, ...(meta.preloads ?? [])]
+  if (links.length) html = html.replace('  </head>', `${links.join('\n')}\n  </head>`)
   return html
 }
 
@@ -83,7 +90,14 @@ export function staticSite({ base, publicUrl }: ReturnType<typeof siteSettings>,
       const writePage = (file: string, metadata: Omit<Metadata, 'image'>) =>
         writeFileSync(join(dir, file), renderHtml(template, { ...metadata, image }))
 
-      writePage('index.html', { title: copy.pageTitle, description: copy.pageDescription, canonical: canonicalFor('/') })
+      writePage('index.html', {
+        title: copy.pageTitle, description: copy.pageDescription, canonical: canonicalFor('/'),
+        preloads: [
+          preloadImage(`${base}brand/yapiko-logo.svg`, { fetchpriority: 'high' }),
+          preloadImage(`${base}${portraitHeroImage}`, { media: portraitHeroMedia }),
+          preloadImage(`${base}${heroImage}`, { media: `not all and ${portraitHeroMedia}` }),
+        ],
+      })
       for (const product of products) {
         const route = productUrlPath(product.slug)
         if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(product.slug) || routes.includes(route)) {
@@ -91,7 +105,16 @@ export function staticSite({ base, publicUrl }: ReturnType<typeof siteSettings>,
         }
         const directory = route.slice(1, -1)
         mkdirSync(join(dir, directory), { recursive: true })
-        writePage(`${directory}/index.html`, { ...productMetadata(product, 'uk', copy), canonical: canonicalFor(route) })
+        const srcSet = productImageSrcSet(product)
+        const attributes: Record<string, string> = { fetchpriority: 'high' }
+        if (srcSet) {
+          attributes.imagesrcset = srcSet
+          attributes.imagesizes = productDetailImageSizes
+        }
+        writePage(`${directory}/index.html`, {
+          ...productMetadata(product, 'uk', copy), canonical: canonicalFor(route),
+          preloads: product.image ? [preloadImage(product.image, attributes)] : [],
+        })
         routes.push(route)
       }
       writePage('404.html', { title: `${copy.pageNotFound} | Yapiko`, description: copy.missingProduct })

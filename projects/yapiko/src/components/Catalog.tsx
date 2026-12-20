@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router'
 import { Search, X } from 'lucide-react'
 import { categories, menuLabels, productPath, products, type CategoryId } from '../data/menu'
 import { money, type Cart } from '../domain/order'
+import { productImageSrcSet } from '../image-sources'
 import type { Locale } from '../i18n/locales'
 import type { Strings } from '../i18n/strings'
 import { ProductAction, type CartDispatch } from './ProductAction'
@@ -30,8 +31,8 @@ export function Catalog({ cart, copy, locale, dispatch }: Props) {
   const query = searchKey(search.trim(), locale)
   const bento = category === 'all' && !query
   const results = products.filter(product => {
-    const text = `${product.name[locale]} ${product.ingredients[locale]} ${product.name.uk}`
-    return (category === 'all' || product.categories.includes(category)) && searchKey(text, locale).includes(query)
+    if (category !== 'all' && !product.categories.includes(category)) return false
+    return !query || searchKey(`${product.name[locale]} ${product.ingredients[locale]} ${product.name.uk}`, locale).includes(query)
   })
 
   useLayoutEffect(() => {
@@ -47,8 +48,10 @@ export function Catalog({ cart, copy, locale, dispatch }: Props) {
     }, { rootMargin: '0px 0px -24px' })
 
     const cards = container.querySelectorAll<HTMLElement>('.product:not([data-card-reveal="shown"]):not([data-card-reveal="static"])')
+    const viewportHeight = window.innerHeight
+    const initiallyVisible = new Set(Array.from(cards).filter(card => !card.dataset.cardReveal && card.getBoundingClientRect().top < viewportHeight))
     for (const card of cards) {
-      if (!card.dataset.cardReveal && card.getBoundingClientRect().top < window.innerHeight) {
+      if (initiallyVisible.has(card)) {
         card.dataset.cardReveal = 'static'
       } else {
         card.dataset.cardReveal = 'pending'
@@ -99,7 +102,7 @@ export function Catalog({ cart, copy, locale, dispatch }: Props) {
         {results.slice(0, visible).map((product, index) => {
           const name = product.name[locale]
           const portion = productPortion(product, locale, copy)
-          const photoSet = product.imageVariants?.map(([width, url]) => `${url} ${width}w`).join(', ')
+          const photoSet = productImageSrcSet(product)
           const widePhoto = bento && (index === 0 || index === 5)
           const desktopSize = widePhoto ? 'min(46vw, 720px)' : bento ? 'min(23vw, 360px)' : 'min(31vw, 480px)'
           return (
@@ -107,7 +110,7 @@ export function Catalog({ cart, copy, locale, dispatch }: Props) {
               <div className="product-media">
                 <Link className="product-photo-link" to={productPath(product)} state={backState} tabIndex={-1} aria-hidden="true">
                   <ProductPhoto src={product.image} srcSet={photoSet} sizes={`(max-width: 767px) 46vw, ${desktopSize}`}
-                    eager={index < 3} priority={false} fadeIn fallbackLabel={copy.noPhoto} />
+                    fadeIn fallbackLabel={copy.noPhoto} />
                 </Link>
                 {product.tags.length > 0 && <div className="product-tags">{product.tags.map(tag => (
                   <span className="product-tag" key={tag}>{menuLabels[tag][locale]}</span>

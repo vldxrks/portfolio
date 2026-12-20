@@ -7,13 +7,12 @@ type Props = {
   sizes?: string
   alt?: string
   eager?: boolean
-  priority?: boolean
   fadeIn?: boolean
   fallbackLabel: string
   fallbackSize?: number
 }
 
-export function ProductPhoto({ src, srcSet, sizes, alt = '', eager = false, priority = eager, fadeIn = false, fallbackLabel, fallbackSize = 24 }: Props) {
+export function ProductPhoto({ src, srcSet, sizes, alt = '', eager = false, fadeIn = false, fallbackLabel, fallbackSize = 24 }: Props) {
   const [failedSource, setFailedSource] = useState<string>()
   const [failedResponsive, setFailedResponsive] = useState<string>()
   if (!src || failedSource === src) {
@@ -24,7 +23,7 @@ export function ProductPhoto({ src, srcSet, sizes, alt = '', eager = false, prio
   return (
     <img key={fadeIn ? src : undefined} src={src} srcSet={responsive} sizes={responsive ? sizes : undefined}
       alt={alt} width={580} height={580} loading={eager ? 'eager' : 'lazy'}
-      fetchPriority={priority ? 'high' : undefined} decoding="async"
+      fetchPriority={eager ? 'high' : undefined} decoding="async"
       data-photo-status={fadeIn ? 'loading' : undefined}
       onLoad={fadeIn ? event => { event.currentTarget.dataset.photoStatus = 'loaded' } : undefined}
       onError={() => {
