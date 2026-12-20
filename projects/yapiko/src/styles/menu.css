@@ -56,7 +56,7 @@
 @media (prefers-reduced-motion: no-preference) {
   .menu-showcase-root .product-media img[data-photo-status] { transition: opacity .28s ease-out; }
   .menu-showcase-root .product-media img[data-photo-status="loading"] { opacity: 0; }
-  .menu-showcase-root .product[data-card-reveal="pending"]:not(:focus-within) { opacity: 0; transform: translateY(12px); }
+  .menu-showcase-root .product[data-card-reveal="pending"]:not(:focus-within) { opacity: 0; }
   .menu-showcase-root .product[data-card-reveal="shown"]:not(:focus-within) {
     animation: catalogue-card-arrive .46s cubic-bezier(.22, 1, .36, 1) var(--card-delay, 0ms) backwards;
   }
@@ -87,7 +87,8 @@
   .menu-showcase-root .product:focus-within::after { opacity: 1; }
 }
 
+/* Keep card bounds stable while users click through the reveal. */
 @keyframes catalogue-card-arrive {
-  from { opacity: 0; transform: translateY(12px); }
-  to { opacity: 1; transform: none; }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
