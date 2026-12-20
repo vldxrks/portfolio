@@ -1,0 +1,414 @@
+[
+  {
+    "id": "kapusta-kimchi-nova",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Капуста кімчі",
+      "en": "Cabbage kimchi",
+      "pl": "Kimchi z kapusty"
+    },
+    "ingredients": {
+      "uk": "Капуста пекінська, борошно рисове ,вода, паприка перець, корінь імбиру, паприка, перець чилі пластівці,яблуко груша,часник, цибуля зелена, цибуля ріпчаста, перець чилі, соус рибний, паста шрірача, паста кочуджан,сіль, цукор, морква, дайкон, хондаши",
+      "en": "Beijing cabbage, rice flour, water, paprika, ginger root, paprika, chili pepper flakes, apple, pear, garlic, spring onion, onion, chili pepper, fish sauce, sriracha paste, kochujan paste, salt, sugar, carrot, daikon, Hondashi",
+      "pl": "Kapusta pekińska, mąka ryżowa, woda, papryka, korzeń imbiru, papryka, płatki papryczki chili, jabłko, gruszka, czosnek, cebula zielona, cebula, papryczka chili, sos rybny, pasta sriracha, pasta kochujan, sól, cukier, marchew, daikon, Hondashi"
+    },
+    "weightGrams": 300,
+    "price": 18900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/k/i/kimchi_cabbage_listing.webp",
+    "slug": "kapusta-kimchi-nova",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/k/i/kimchi_cabbage.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/k/i/kimchi_cabbage.webp"
+      ]
+    ]
+  },
+  {
+    "id": "kartopljani-dipi-iz-ketchupom",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Картопляні діпи з кетчупом",
+      "en": "Potato dippers with ketchup",
+      "pl": "Łódeczki ziemniaczane z ketchupem"
+    },
+    "ingredients": {
+      "uk": "Картопляні діпи, кетчуп.",
+      "en": "Potato dips, ketchup.",
+      "pl": "Dipy ziemniaczane, ketchup."
+    },
+    "weightGrams": 150,
+    "price": 15900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/o/potato_dips_with_ketchup_listing.webp",
+    "slug": "kartopljani-dipi-iz-ketchupom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/o/potato_dips_with_ketchup.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/o/potato_dips_with_ketchup.webp"
+      ]
+    ]
+  },
+  {
+    "id": "kartoshka-fri-s-ketchupom",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Картопля фрі з кетчупом",
+      "en": "French fries with ketchup",
+      "pl": "Frytki z ketchupem"
+    },
+    "ingredients": {
+      "uk": "Картопля фрі, томатний кетчуп.",
+      "en": "French fries, tomato ketchup.",
+      "pl": "Frytki, ketchup pomidorowy."
+    },
+    "weightGrams": 150,
+    "price": 15900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/i/file_247.webp",
+    "slug": "kartoshka-fri-s-ketchupom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/9/1/910_500_151_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/9/1/910_500_151_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "syrnye-palochki-s-malinovo-vishnevym-sousom",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Сирні палички з соусом зі смородини",
+      "en": "Cheese sticks with currant sauce",
+      "pl": "Paluszki serowe z sosem porzeczkowym"
+    },
+    "ingredients": {
+      "uk": "Палички з твердим сиром, кисло-солодкий смородиновий соус.",
+      "en": "Sticks with hard cheese, sweet and sour currant sauce.",
+      "pl": "Paluszki z twardym serem, słodko-kwaśnym sosem porzeczkowym."
+    },
+    "weightGrams": 100,
+    "price": 20900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/i/file_338_2.webp",
+    "slug": "syrnye-palochki-s-malinovo-vishnevym-sousom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/1/0/100003766.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/1/0/100003766.webp"
+      ]
+    ]
+  },
+  {
+    "id": "hrustki-midii-fri",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Хрусткі мідії фрі",
+      "en": "Crispy fried mussels",
+      "pl": "Chrupiące smażone małże"
+    },
+    "ingredients": {
+      "uk": "Мідії, унагі, світ-чилі, кунжут, тогараші, кінза.",
+      "en": "Mussels, unagi, world chili, sesame, togarashi, cilantro.",
+      "pl": "Małże, unagi, chili świata, sezam, togarashi, kolendra."
+    },
+    "weightGrams": 150,
+    "price": 30900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/r/crispy_mussels_fries_listing.webp",
+    "slug": "hrustki-midii-fri",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/r/crispy_mussels_fries.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/r/crispy_mussels_fries.webp"
+      ]
+    ]
+  },
+  {
+    "id": "kartoshka-fri-s-syrnym-sousom",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Картопля фрі з сирним соусом",
+      "en": "French fries with cheese sauce",
+      "pl": "Frytki z sosem serowym"
+    },
+    "ingredients": {
+      "uk": "Картопля фрі, сирний соус, сушена цибуля.",
+      "en": "French fries, cheese sauce, dried onion.",
+      "pl": "Frytki, sos serowy, cebula suszona."
+    },
+    "weightGrams": 150,
+    "price": 17900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/_/-/_-100_24_1.webp",
+    "slug": "kartoshka-fri-s-syrnym-sousom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/_/-/_-100_2__4.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/_/-/_-100_2__4.webp"
+      ]
+    ]
+  },
+  {
+    "id": "kartopljani-dipi-iz-sirnim-sousom",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Картопляні діпи із сирним соусом",
+      "en": "Potato dippers with cheese sauce",
+      "pl": "Łódeczki ziemniaczane z sosem serowym"
+    },
+    "ingredients": {
+      "uk": "Картопляні діпи, сирний соус, сушена цибуля.",
+      "en": "Potato dips, cheese sauce, dried onions.",
+      "pl": "Dipy ziemniaczane, sos serowy, suszona cebula."
+    },
+    "weightGrams": 150,
+    "price": 18900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/o/potato_dips_with_cheese_sous_listing.webp",
+    "slug": "kartopljani-dipi-iz-sirnim-sousom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/o/potato_dips_with_cheese_sous.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/o/potato_dips_with_cheese_sous.webp"
+      ]
+    ]
+  },
+  {
+    "id": "gribi-muer-z-kimchi",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Гриби муер з кімчі",
+      "en": "Wood ear mushrooms with kimchi",
+      "pl": "Grzyby mun z kimchi"
+    },
+    "ingredients": {
+      "uk": "Мариновані гриби муер, кімчі, кінза, тогараші.",
+      "en": "Pickled mushrooms muer, kimchi, cilantro, togarashi.",
+      "pl": "Muer z marynowanymi grzybami, kimchi, kolendra, togarashi."
+    },
+    "weightGrams": 120,
+    "price": 10900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/m/u/muer_mushrooms_with_kimchi_listing.webp",
+    "slug": "gribi-muer-z-kimchi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/m/u/muer_mushrooms_with_kimchi.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/m/u/muer_mushrooms_with_kimchi.webp"
+      ]
+    ]
+  },
+  {
+    "id": "syr-bri-s-malinovo-vishnevym-sousom",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Сир Брi з соусом зі смородини",
+      "en": "Brie cheese with currant sauce",
+      "pl": "Ser Brie z sosem porzeczkowym"
+    },
+    "ingredients": {
+      "uk": "Сир брі, кисло-солодкий смородиновий соус.",
+      "en": "Brie cheese, sweet and sour currant sauce.",
+      "pl": "Ser Brie, słodko-kwaśny sos porzeczkowy."
+    },
+    "weightGrams": 100,
+    "price": 25900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/i/file_337_2.webp",
+    "slug": "syr-bri-s-malinovo-vishnevym-sousom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/1/0/100003764.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/1/0/100003764.webp"
+      ]
+    ]
+  },
+  {
+    "id": "kurjachi-nagetsi-12-sht",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Курячі нагетси, 12 шт.",
+      "en": "Chicken nuggets, 12 pcs.",
+      "pl": "Nuggetsy z kurczaka, 12 szt."
+    },
+    "ingredients": {
+      "uk": "Нагетси та соус на вибір: кисло-солодкий, світ чілі, кетчуп",
+      "en": "Nuggets and sauce to choose from: sweet and sour, world chili, ketchup",
+      "pl": "Nuggetsy i sos do wyboru: słodko-kwaśny, chili świata, ketchup"
+    },
+    "weightGrams": 285,
+    "pieces": 12,
+    "price": 24900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/h/chicken_nuggets_12_pcs_listing.webp",
+    "slug": "kurjachi-nagetsi-12-sht",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/h/chicken_nuggets_12_pcs.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/h/chicken_nuggets_12_pcs.webp"
+      ]
+    ]
+  },
+  {
+    "id": "batat-fri",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Батат фрі",
+      "en": "Sweet potato fries",
+      "pl": "Frytki ze słodkich ziemniaków"
+    },
+    "ingredients": {
+      "uk": "Батат, пармезан, вершково-сирний соус.",
+      "en": "Sweet potato, parmesan, cream cheese sauce.",
+      "pl": "Bataty, parmezan, sos śmietanowo-serowy."
+    },
+    "weightGrams": 150,
+    "price": 23900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/w/sweet_potato_fries_listing.webp",
+    "slug": "batat-fri",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/w/sweet_potato_fries.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/w/sweet_potato_fries.webp"
+      ]
+    ]
+  },
+  {
+    "id": "ogirki-kimchi",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Огірки кімчі",
+      "en": "Kimchi cucumbers",
+      "pl": "Ogórki kimchi"
+    },
+    "ingredients": {
+      "uk": "Огірки кімчі, чилі, тогараші, кінза, кунжут.",
+      "en": "Cucumbers kimchi, chili, togarashi, cilantro, sesame.",
+      "pl": "Ogórki kimchi, chili, togarashi, kolendra, sezam."
+    },
+    "weightGrams": 150,
+    "price": 13900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/k/i/kimichi_cucumbers_choice_listing.webp",
+    "slug": "ogirki-kimchi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/k/i/kimichi_cucumbers.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/k/i/kimichi_cucumbers.webp"
+      ]
+    ]
+  },
+  {
+    "id": "krevetki-panko",
+    "categories": [
+      "snacks"
+    ],
+    "name": {
+      "uk": "Креветки панко",
+      "en": "Panko shrimp",
+      "pl": "Krewetki Panko"
+    },
+    "ingredients": {
+      "uk": "Креветки, сухарі панко, соус світ-чилі.",
+      "en": "Shrimp, panko breadcrumbs, light chili sauce.",
+      "pl": "Krewetki, rolka tarta panko, lekki sos chili."
+    },
+    "weightGrams": 120,
+    "price": 28900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/h/shrimp_panko_listing.webp",
+    "slug": "krevetki-panko",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/h/shrimp_panko_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/h/shrimp_panko_1.webp"
+      ]
+    ]
+  }
+]

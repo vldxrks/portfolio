@@ -22,6 +22,7 @@ Hi, I'm Vlad, a software engineering student from Kyiv. This repository collects
 | [**ResumeAI**](./resumeai) | Upload a PDF/DOCX resume, get a structured AI analysis and compare it with job descriptions | Django, DRF, JWT, Pydantic, PyMuPDF, python-docx, pytest |
 | [**HabitFlow**](./habitflow-v5) | Habit tracker with a REST API and background jobs | Django 5, DRF, PostgreSQL, Celery, Redis, Docker, GitHub Actions |
 | [**Telegram Order Bot**](./03-telegram-order-bot-pro) | Telegram bot for handling orders | Python, Telegram Bot API |
+| [**Yapiko storefront**](./projects/yapiko) | Kyiv restaurant storefront with product pages, delivery information and demo checkout. [Live demo](https://vldxrks.github.io/portfolio/yapiko/) | React, TypeScript, Vite, GitHub Pages |
 
 ---
 

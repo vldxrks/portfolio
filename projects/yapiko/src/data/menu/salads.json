@@ -1,0 +1,290 @@
+[
+  {
+    "id": "salat-z-kurkoju-su-vid-ta-gribami",
+    "categories": [
+      "salads",
+      "new"
+    ],
+    "name": {
+      "uk": "Салат з куркою су-вид та грибами",
+      "en": "Salad with sous-vide chicken and mushrooms",
+      "pl": "Sałatka z kurczakiem sous-vide i grzybami"
+    },
+    "ingredients": {
+      "uk": "Ананас консервований, гриб деревний, гриби (гливи або печериці), кінза, кунжут кімчі, куряче філе су-вид, мікс зелені, олія рослинна, помідор черрі, соус горіховий світ-чилі",
+      "en": "Canned pineapple, wood ear mushroom, oyster or button mushrooms, cilantro, kimchi sesame, chicken fillet sous-vide, mixed greens, vegetable oil, cherry tomato, nutty-chili sauce",
+      "pl": "Ananas w puszce, grzyby mun, boczniaki lub pieczarki, kolendra, sezam kimchi, filet z kurczaka sous-vide, mieszanka warzyw, olej roślinny, pomidor koktajlowy, sos orzechowo-chili"
+    },
+    "weightGrams": 260,
+    "price": 32500,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/a/salad_with_su_vide_chicken_and_mushrooms_listing.webp",
+    "slug": "salat-z-kurkoju-su-vid-ta-gribami",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/a/salad_with_su_vide_chicken_and_mushrooms.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/a/salad_with_su_vide_chicken_and_mushrooms.webp"
+      ]
+    ]
+  },
+  {
+    "id": "salat-z-kurkoju-kacu",
+    "categories": [
+      "salads"
+    ],
+    "name": {
+      "uk": "Салат з куркою Кацу",
+      "en": "Katsu chicken salad",
+      "pl": "Sałatka z kurczakiem Katsu"
+    },
+    "ingredients": {
+      "uk": "Авокадо, котлета куряча, кунжут кімчі, мікс зелені, манго, огірок, соус горіховий чилі, соус унагі",
+      "en": "Avocado, chicken cutlet, kimchi sesame, mixed greens, mango, cucumber, nut chili sauce, unagi sauce",
+      "pl": "Awokado, kotlet z kurczaka, sezam kimchi, mieszanka sałat, mango, ogórek, sos orzechowy chili, sos unagi"
+    },
+    "weightGrams": 240,
+    "price": 27500,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/h/chicken_katsu_salad_listing.webp",
+    "slug": "salat-z-kurkoju-kacu",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/h/chicken_katsu_salad.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/h/chicken_katsu_salad.webp"
+      ]
+    ]
+  },
+  {
+    "id": "salat-z-lososem-ta-mango",
+    "categories": [
+      "salads"
+    ],
+    "name": {
+      "uk": "Салат з лососем та манго",
+      "en": "Salad with salmon and mango",
+      "pl": "Sałatka Z Łososiem I Mango"
+    },
+    "ingredients": {
+      "uk": "Авокадо, кунжут кімчі, лосось с/с, мікс зелені, манго, помідор черрі, соус горіховий чилі, чука",
+      "en": "Avocado, kimchi sesame, salmon with salt, mixed greens, mango, cherry tomato, nut chili sauce, chuka",
+      "pl": "Awokado, sezam kimchi, łosoś z solą, mieszanka sałat, mango, pomidor koktajlowy, sos orzechowo-chili, chuka"
+    },
+    "weightGrams": 240,
+    "price": 37500,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/a/salmon_mango_salad_listing.webp",
+    "slug": "salat-z-lososem-ta-mango",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/a/salmon_mango_salad.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/a/salmon_mango_salad.webp"
+      ]
+    ]
+  },
+  {
+    "id": "salat-z-krevetkoju-gljas-onovlenij",
+    "categories": [
+      "salads"
+    ],
+    "name": {
+      "uk": "Салат з креветкою гляс",
+      "en": "Glass prawn salad",
+      "pl": "Sałatka z krewetkami glass"
+    },
+    "ingredients": {
+      "uk": "Авокадо, креветка тигрова, мікс зелені, манго, помідор черрі, соус гляс, соус горіховий чилі, чука",
+      "en": "Avocado, tiger shrimp, mixed greens, mango, cherry tomato, glace sauce, nut chili sauce, chuka",
+      "pl": "Awokado, krewetki tygrysie, mieszanka sałat, mango, pomidor cherry, sos glace, sos orzechowo-chili, chuka"
+    },
+    "weightGrams": 240,
+    "price": 34500,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/h/shrimp_salad_glass_updated_listing.webp",
+    "slug": "salat-z-krevetkoju-gljas-onovlenij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/h/shrimp_salad_glass_updated.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/h/shrimp_salad_glass_updated.webp"
+      ]
+    ]
+  },
+  {
+    "id": "salat-cezar-s-bekonom",
+    "categories": [
+      "salads"
+    ],
+    "name": {
+      "uk": "Салат Цезар з куркою су-вид",
+      "en": "Caesar salad with chicken sous vide",
+      "pl": "Sałatka Cezar z kurczakiem sous vide"
+    },
+    "ingredients": {
+      "uk": "Куряче філе су-вид, мікс зелені, пармезан, помідори черрі, соус цезар",
+      "en": "Chicken fillet sous vide, mixed greens, parmesan, cherry tomatoes, caesar sauce",
+      "pl": "Filet z kurczaka sous vide, mieszanka warzyw, parmezan, pomidorki koktajlowe, sos cezar"
+    },
+    "weightGrams": 240,
+    "price": 32500,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/a/caesar_salad_with_chicken_su-vid_updated_photos_listing.webp",
+    "slug": "salat-cezar-s-bekonom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/a/caesar_salad_with_chicken_su-vid_updated_photos.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/a/caesar_salad_with_chicken_su-vid_updated_photos.webp"
+      ]
+    ]
+  },
+  {
+    "id": "salat-cezar-s-krevetkoj",
+    "categories": [
+      "salads"
+    ],
+    "name": {
+      "uk": "Салат цезар з креветкою",
+      "en": "Caesar salad with shrimp",
+      "pl": "Sałatka Cezar z krewetkami"
+    },
+    "ingredients": {
+      "uk": "Креветки тигрові, лимон, мікс зелені, олія рослинна, пармезан, помідор черрі, соус Цезар",
+      "en": "Tiger shrimp, lemon, mixed greens, vegetable oil, parmesan, cherry tomato, Caesar sauce",
+      "pl": "Krewetki tygrysie, cytryna, mieszanka warzyw, olej roślinny, parmezan, pomidor koktajlowy, sos Cezar"
+    },
+    "weightGrams": 250,
+    "price": 35500,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/n/e/new_caesar_salad_with_prawns_listing_1.webp",
+    "slug": "salat-cezar-s-krevetkoj",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/n/e/new_caesar_salad_with_prawns_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/n/e/new_caesar_salad_with_prawns_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "cezar-zi-slabosolonim-lososem",
+    "categories": [
+      "salads"
+    ],
+    "name": {
+      "uk": "Салат цезар зі слабосолоним лососем",
+      "en": "Caesar salad with lightly salted salmon",
+      "pl": "Sałatka Cezar z lekko solonym łososiem"
+    },
+    "ingredients": {
+      "uk": "Авокадо, лайм, лосось, мікс зелені, пармезан, помідор чері, соус цезар",
+      "en": "Avocado, lime, salmon, mixed greens, parmesan, cherry tomato, caesar sauce",
+      "pl": "Awokado, limonka, łosoś, mieszanka warzyw, parmezan, pomidor koktajlowy, sos cezar"
+    },
+    "weightGrams": 260,
+    "price": 41900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/_/_/__1160_950__5_.webp",
+    "slug": "cezar-zi-slabosolonim-lososem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/9/1/910_500_px____3_.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/9/1/910_500_px____3_.webp"
+      ]
+    ]
+  },
+  {
+    "id": "salat-grecheskij",
+    "categories": [
+      "salads"
+    ],
+    "name": {
+      "uk": "Салат грецький",
+      "en": "Greek salad",
+      "pl": "Sałatka grecka"
+    },
+    "ingredients": {
+      "uk": "Маслини каламата, огірок, оливкова олія, орегано, перець болгарський, помідор, салатна заправка, сир фета, цибуля марс",
+      "en": "Kalamata olives, cucumber, olive oil, oregano, bell pepper, tomato, salad dressing, feta cheese, onion",
+      "pl": "Oliwki Kalamata, ogórek, oliwa, oregano, papryka, pomidor, sos sałatkowy, ser feta, cebula"
+    },
+    "weightGrams": 330,
+    "price": 25900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/g/r/greek_salad_uptade_listing_1.webp",
+    "slug": "salat-grecheskij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/g/r/greek_salad_uptade_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/g/r/greek_salad_uptade_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "chuka",
+    "categories": [
+      "salads"
+    ],
+    "name": {
+      "uk": "Салат чука з горіховим соусом",
+      "en": "Chuka salad with nut sauce",
+      "pl": "Sałatka Chuka z sosem orzechowym"
+    },
+    "ingredients": {
+      "uk": "Вакаме, горіховий соус, кунжут кімчі, лимон, паприка, перець чилі, чука",
+      "en": "Wakame, nut sauce, kimchi sesame, lemon, paprika, chili pepper, chuka",
+      "pl": "Wakame, sos orzechowy, sezam kimchi, cytryna, papryka, papryczka chili, chuka"
+    },
+    "weightGrams": 140,
+    "price": 18500,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/i/file_341.webp",
+    "slug": "salat-chuka-s-orehovym-sousom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/1/0/100003710_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/1/0/100003710_1.webp"
+      ]
+    ]
+  }
+]

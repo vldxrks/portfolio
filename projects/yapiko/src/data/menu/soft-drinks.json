@@ -1,0 +1,332 @@
+[
+  {
+    "id": "mors-oblipiha",
+    "categories": [
+      "soft-drinks",
+      "drinks"
+    ],
+    "name": {
+      "uk": "Морс обліпиха-апельсин",
+      "en": "Sea buckthorn and orange mors",
+      "pl": "Mors rokitnikowo-pomarańczowy"
+    },
+    "ingredients": {
+      "uk": "Вода питна, цукор, обліпиха с/м , апельсин, м'ята свіжа",
+      "en": "Drinking water, sugar, sea buckthorn, orange, fresh mint",
+      "pl": "Woda pitna, cukier, rokitnik, pomarańcza, świeża mięta"
+    },
+    "volumeMl": 1000,
+    "price": 12900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/e/sea_buckthorn_fruit_drink_listing.webp",
+    "slug": "mors-oblipiha",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/e/sea_buckthorn_fruit_drink.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/e/sea_buckthorn_fruit_drink.webp"
+      ]
+    ]
+  },
+  {
+    "id": "napij-uzvar",
+    "categories": [
+      "soft-drinks",
+      "drinks"
+    ],
+    "name": {
+      "uk": "Узвар з сухофруктів",
+      "en": "Uzvar, a dried-fruit compote",
+      "pl": "Uzwar z suszonych owoców"
+    },
+    "ingredients": {
+      "uk": "Вода питна, цукор, сухофрукти",
+      "en": "Drinking water, sugar, dried fruits",
+      "pl": "Woda pitna, cukier, suszone owoce"
+    },
+    "volumeMl": 1000,
+    "price": 10900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/u/z/uzvar_drink_listing.webp",
+    "slug": "napij-uzvar",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/u/z/uzvar_drink.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/u/z/uzvar_drink.webp"
+      ]
+    ]
+  },
+  {
+    "id": "passionfruit-mors",
+    "categories": [
+      "soft-drinks",
+      "drinks"
+    ],
+    "name": {
+      "uk": "Морс маракуйя-апельсин",
+      "en": "Passion fruit and orange mors",
+      "pl": "Mors z marakują i pomarańczą"
+    },
+    "ingredients": {
+      "uk": "Вода питна, цукор, апельсин, пюре маракуйя с/м",
+      "en": "Drinking water, sugar, orange, passion fruit puree c/m",
+      "pl": "Woda pitna, cukier, pomarańcza, puree z marakui c/m"
+    },
+    "volumeMl": 1000,
+    "price": 12900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/a/passion_fruit_orange_juice_listing.webp",
+    "slug": "mors-marakujja-apel-sin",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/a/passion_fruit_orange_juice.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/a/passion_fruit_orange_juice.webp"
+      ]
+    ]
+  },
+  {
+    "id": "mors-malina-ezhevika",
+    "categories": [
+      "soft-drinks",
+      "drinks"
+    ],
+    "name": {
+      "uk": "Морс малина-ожина",
+      "en": "Raspberry and blackberry mors",
+      "pl": "Mors malinowo-jeżynowy"
+    },
+    "ingredients": {
+      "uk": "Вода, заморожені малина й ожина, цукор.",
+      "en": "Water, frozen raspberries and blackberries, sugar.",
+      "pl": "Woda, mrożone maliny i jeżyny, cukier."
+    },
+    "volumeMl": 1000,
+    "price": 12900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/4/-/4-100_29__1.webp",
+    "slug": "mors-malina-ezhevika",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/5/-/5-100_22_.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/5/-/5-100_22_.webp"
+      ]
+    ]
+  },
+  {
+    "id": "klubnichno-mjatnyj-mors",
+    "categories": [
+      "soft-drinks",
+      "drinks"
+    ],
+    "name": {
+      "uk": "Полунично-м'ятний морс",
+      "en": "Strawberry and mint mors",
+      "pl": "Mors truskawkowo-miętowy"
+    },
+    "ingredients": {
+      "uk": "Вода, заморожена полуниця, цукор, м’ята, лайм.",
+      "en": "Water, frozen strawberries, sugar, mint, lime.",
+      "pl": "Woda, mrożone truskawki, cukier, mięta, limonka."
+    },
+    "volumeMl": 1000,
+    "price": 12900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/5/-/5-100_21_.webp",
+    "slug": "klubnichno-mjatnyj-mors",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/4/-/4-100_30_.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/4/-/4-100_30_.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pepsi-0-333-l",
+    "categories": [
+      "soft-drinks",
+      "drinks"
+    ],
+    "name": {
+      "uk": "Pepsi (0,33л)",
+      "en": "Pepsi (330 ml)",
+      "pl": "Pepsi (330 ml)"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "volumeMl": 330,
+    "price": 5900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/e/pepsi_jb_0.33_listing.webp",
+    "slug": "pepsi-0-333-l",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/e/pepsi_jb_0.33_kartka_tovara.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/e/pepsi_jb_0.33_kartka_tovara.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sok-sandora",
+    "categories": [
+      "soft-drinks",
+      "drinks"
+    ],
+    "name": {
+      "uk": "Сік Sandora",
+      "en": "Sandora juice",
+      "pl": "Sok Sandora"
+    },
+    "ingredients": {
+      "uk": "Доступні смаки: мультивітамін, яблуко, ананас, томат.",
+      "en": "Available flavors: multivitamin, apple, pineapple, tomato.",
+      "pl": "Dostępne smaki: multiwitamina, jabłko, ananas, pomidor."
+    },
+    "volumeMl": 1000,
+    "price": 16900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/i/file_132.webp",
+    "slug": "sok-sandora",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/i/file_218.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/i/file_218.webp"
+      ]
+    ]
+  },
+  {
+    "id": "karpats-ka-dzherel-na-2",
+    "categories": [
+      "soft-drinks",
+      "drinks"
+    ],
+    "name": {
+      "uk": "Карпатська джерельна негазована",
+      "en": "Karpatśka Dżerelna still spring water",
+      "pl": "Karpacka Dżerelna, woda niegazowana"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "volumeMl": 1000,
+    "price": 5900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/k/a/karpatskaya_dzerelnaa_1_l_listing_1_1.webp",
+    "slug": "karpats-ka-dzherel-na-2",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/k/a/karpatskay_1l_kartka_tovara_1_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/k/a/karpatskay_1l_kartka_tovara_1_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "red-bull-0-25-l",
+    "categories": [
+      "soft-drinks",
+      "drinks"
+    ],
+    "name": {
+      "uk": "Red bull (0, 25 л)",
+      "en": "Red Bull (250 ml)",
+      "pl": "Red Bull (250 ml)"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "volumeMl": 250,
+    "price": 13900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/i/file_124.webp",
+    "slug": "red-bull-0-25-l",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/i/file_215.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/i/file_215.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pepsi",
+    "categories": [
+      "soft-drinks",
+      "drinks"
+    ],
+    "name": {
+      "uk": "Pepsi",
+      "en": "Pepsi",
+      "pl": "Pepsi"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "volumeMl": 1000,
+    "price": 9900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/e/pepsi_1l_new_photo_listing.webp",
+    "slug": "pepsi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/e/pepsi_1l_new_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/e/pepsi_1l_new_photo.webp"
+      ]
+    ]
+  }
+]

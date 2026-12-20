@@ -1,0 +1,477 @@
+[
+  {
+    "id": "jaechna-lokshina-zi-svininoju",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Яєчна локшина зі свининою та соусом блек пеппер",
+      "en": "Egg noodles with pork and black pepper sauce",
+      "pl": "Makaron jajeczny z wieprzowiną i sosem z czarnego pieprzu"
+    },
+    "ingredients": {
+      "uk": "Cвинина маринована, імбир, лайм, локшина яєчна, морква, олія рослинна, перець чилі, печериці, соус блек пеппер, фурікаке, цибуля дегідрована, цибуля зелена, цибуля ріпчаста, часник",
+      "en": "Marinated pork, ginger, lime, egg noodles, carrots, vegetable oil, chili pepper, mushrooms, black pepper sauce, furikake, dehydrated onion, spring onion, onion, garlic",
+      "pl": "Marynowana wieprzowina, imbir, limonka, makaron jajeczny, marchew, olej roślinny, papryczka chili, pieczarki, sos z czarnego pieprzu, furikake, suszona cebula, dymka, cebula, czosnek"
+    },
+    "weightGrams": 250,
+    "price": 18900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/e/g/egg_noodles_with_pork_and_black_pepper_sauce_new_photos_listing.jpg",
+    "slug": "jaechna-lokshina-zi-svininoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/e/g/egg_noodles_with_pork_and_black_pepper_sauce_new_photos_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/e/g/egg_noodles_with_pork_and_black_pepper_sauce_new_photos_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "jaechna-lokshina-z-kurkoju",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Яєчна локшина з курчам та азійским соусом",
+      "en": "Egg noodles with chicken and Asian sauce",
+      "pl": "Makaron jajeczny z kurczakiem i sosem azjatyckim"
+    },
+    "ingredients": {
+      "uk": "Імбир, курячий окіст маринований, лайм, локшина яєчна, морква, олія рослинна, перець чилі, печериці, соус вок, соус тонкацу, фурікаке, цибуля дегідрована, цибуля зелена, цибуля ріпчаста, часник",
+      "en": "Ginger, marinated chicken thigh, lime, egg noodles, carrot, vegetable oil, chilli, button mushrooms, wok sauce, tonkatsu sauce, furikake, dried onion, spring onion, onion, garlic.",
+      "pl": "Imbir, marynowane udko z kurczaka, limonka, makaron jajeczny, marchewka, olej roślinny, papryczka chili, grzyby, sos wok, sos tonkatsu, furikake, suszona cebula, dymka, cebula, czosnek"
+    },
+    "weightGrams": 250,
+    "price": 19900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/e/g/egg_noodles_with_chicken_and_asian_sauce_new_photos_listing.jpg",
+    "slug": "jaechna-lokshina-z-kurkoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/e/g/egg_noodles_with_chicken_and_asian_sauce_new_photos.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/e/g/egg_noodles_with_chicken_and_asian_sauce_new_photos.webp"
+      ]
+    ]
+  },
+  {
+    "id": "udon-z-moreproduktami",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Удон з морепродуктами та соєвим світ чилі",
+      "en": "Seafood udon with sweet chilli soy sauce",
+      "pl": "Udon z owocami morza i słodkim sosem sojowo-chili"
+    },
+    "ingredients": {
+      "uk": "Імбир, гриби (гливи або печериці), креветки тигрові, лайм, локшина удон, мідії, олія рослинна, перець болгарський, перець чилі, соус пад тай, соус солодкий соєвий мікс, фурікаке, цибуля зелена, цибуля ріпчаста, часник",
+      "en": "Ginger, oyster or button mushrooms, tiger prawns, lime, udon, mussels, vegetable oil, bell pepper, chilli, pad Thai sauce, sweet soy sauce, furikake, spring onion, onion, garlic.",
+      "pl": "Imbir, boczniaki lub pieczarki, krewetki tygrysie, limonka, makaron udon, małże, olej roślinny, papryka, papryczka chili, sos pad thai, słodki sos sojowy, furikake, dymka, cebula, czosnek"
+    },
+    "weightGrams": 250,
+    "price": 25500,
+    "priceFrom": true,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/u/d/udon_with_seafood_and_soy_light_chili_new_photos_listing.jpg",
+    "slug": "udon-z-moreproduktami",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/u/d/udon_with_seafood_and_soy_light_chili_new_photos.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/u/d/udon_with_seafood_and_soy_light_chili_new_photos.webp"
+      ]
+    ]
+  },
+  {
+    "id": "udon-zi-svininoju",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Удон зі свининою та соусом блек пеппер",
+      "en": "Udon with pork and black pepper sauce",
+      "pl": "Udon z wieprzowiną i sosem z czarnego pieprzu"
+    },
+    "ingredients": {
+      "uk": "Імбир, гриби (гливи або печериці), лайм, локшина удон, олія рослинна, перець болгарський, перець чилі, свинина маринована, соус блек пеппер, фурікаке, цибуля зелена, цибуля ріпчаста, часник",
+      "en": "Ginger, oyster or button mushrooms, lime, udon, vegetable oil, bell pepper, chilli, marinated pork, black pepper sauce, furikake, spring onion, onion, garlic.",
+      "pl": "Imbir, boczniaki lub pieczarki, limonka, makaron udon, olej roślinny, papryka, papryczka chili, marynowana wieprzowina, sos z czarnego pieprzu, furikake, dymka, cebula, czosnek"
+    },
+    "weightGrams": 250,
+    "price": 17900,
+    "priceFrom": true,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/u/d/udon_with_pork_and_black_pepper_sauce_new_photos_listing.jpg",
+    "slug": "udon-zi-svininoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/u/d/udon_with_pork_and_black_pepper_sauce_new_photos.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/u/d/udon_with_pork_and_black_pepper_sauce_new_photos.webp"
+      ]
+    ]
+  },
+  {
+    "id": "udon-coconut",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Удон з курчам у кокосово-вершковому соусі",
+      "en": "Udon with chicken in coconut cream sauce",
+      "pl": "Udon z kurczakiem w sosie śmietanowo-kokosowym"
+    },
+    "ingredients": {
+      "uk": "Імбир, гриби (гливи або печериці), курячий окіст маринований, лайм, локшина удон, олія рослинна, перець болгарський, перець чилі, соус кокосово-вершковий, фурікаке, цибуля зелена, цибуля ріпчаста, часник",
+      "en": "Ginger, oyster or button mushrooms, marinated chicken thigh, lime, udon noodles, vegetable oil, bell pepper, chili pepper, coconut cream sauce, furikake, spring onion, onion, garlic",
+      "pl": "Imbir, boczniaki lub pieczarki, marynowane udko z kurczaka, limonka, makaron udon, olej roślinny, papryka, papryczka chili, sos śmietanowo-kokosowy, furikake, dymka, cebula, czosnek"
+    },
+    "weightGrams": 250,
+    "price": 18900,
+    "priceFrom": true,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/u/d/udon_with_chicken_in_coconut_cream_sauce_new_photos_listing.jpg",
+    "slug": "udon-z-kurkoju-u-kokosovo-vershkovomu-sousi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/u/d/udon_with_chicken_in_coconut_cream_sauce_new_photos.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/u/d/udon_with_chicken_in_coconut_cream_sauce_new_photos.webp"
+      ]
+    ]
+  },
+  {
+    "id": "harusame-s-kurkoju",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Фунчоза з курчам та азійским соусом вок",
+      "en": "Glass noodles with chicken and Asian wok sauce",
+      "pl": "Makaron szklany z kurczakiem i azjatyckim sosem wok"
+    },
+    "ingredients": {
+      "uk": "Імбир, курячий окіст маринований, лайм, локшина фунчоза, морква, олія рослинна, перець болгарський, перець чилі, соус вок, соус тонкацу, фурікаке, цибуля зелена, цибуля ріпчаста, часник",
+      "en": "Ginger, marinated chicken thigh, lime, funchose noodles, carrots, vegetable oil, bell pepper, chili pepper, wok sauce, tonkatsu sauce, furikake, spring onion, onion, garlic",
+      "pl": "Imbir, marynowane udko z kurczaka, limonka, makaron grzybowy, marchew, olej roślinny, papryka, papryczka chili, sos wok, sos tonkatsu, furikake, dymka, cebula, czosnek"
+    },
+    "weightGrams": 250,
+    "price": 18900,
+    "priceFrom": true,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/f/u/funchoza_with_chicken_and_asian_wok_sauce_new_photos_listing.jpg",
+    "slug": "harusame-s-kurkoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/u/funchoza_with_chicken_and_asian_wok_sauce_new_photos.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/u/funchoza_with_chicken_and_asian_wok_sauce_new_photos.webp"
+      ]
+    ]
+  },
+  {
+    "id": "harusame-zi-svininoju",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Фунчоза зі свининою та соєвим світ чилі",
+      "en": "Glass noodles with pork and sweet chilli soy sauce",
+      "pl": "Makaron szklany z wieprzowiną i słodkim sosem sojowo-chili"
+    },
+    "ingredients": {
+      "uk": "Cвинина маринована, імбир, лайм, локшина фунчоза, морква, олія рослинна, перець болгарський, перець чилі, соус світ чилі, соус солодкий соєвий мікс, фурікаке, цибуля зелена, цибуля ріпчаста, часник",
+      "en": "Marinated pork, ginger, lime, funchose noodles, carrots, vegetable oil, bell pepper, chili pepper, world chili sauce, sweet soy mix sauce, furikake, spring onion, onion, garlic",
+      "pl": "Marynowana wieprzowina, imbir, limonka, makaron grzybowy, marchew, olej roślinny, papryka, papryczka chili, sos chili world, słodki sos sojowy, furikake, dymka, cebula, czosnek"
+    },
+    "weightGrams": 250,
+    "price": 18900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/f/u/funchoza_with_pork_and_soy_light_chili_new_photos_listing.jpg",
+    "slug": "harusame-zi-svininoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/u/funchoza_with_pork_and_soy_light_chili_new_photos.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/u/funchoza_with_pork_and_soy_light_chili_new_photos.webp"
+      ]
+    ]
+  },
+  {
+    "id": "harusame-z-krevetkoju-onovlenne",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Фунчоза з креветками та соєвим світ чилі",
+      "en": "Glass noodles with prawns and sweet chilli soy sauce",
+      "pl": "Makaron szklany z krewetkami i słodkim sosem sojowo-chili"
+    },
+    "ingredients": {
+      "uk": "Імбир, креветки тигрові, лайм, локшина фунчоза, морква, олія рослинна, перець болгарський, перець чилі, соус пад тай, соус солодкий соєвий мікс, фурікаке, цибуля зелена, цибуля ріпчаста, часник",
+      "en": "Ginger, tiger prawns, lime, funchose noodles, carrots, vegetable oil, bell pepper, chili pepper, pad thai sauce, sweet soy mix sauce, furikake, spring onion, onion, garlic",
+      "pl": "Imbir, krewetki tygrysie, limonka, makaron funchoza, marchew, olej roślinny, papryka, papryczka chili, sos pad thai, słodki sos sojowy, furikake, dymka, cebula, czosnek"
+    },
+    "weightGrams": 250,
+    "price": 22900,
+    "priceFrom": true,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/f/u/funchoza_with_shrimp_and_soy_light_chili_new_photos_listing.jpg",
+    "slug": "harusame-z-krevetkoju-onovlenne",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/u/funchoza_with_shrimp_and_soy_light_chili_new_photos.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/u/funchoza_with_shrimp_and_soy_light_chili_new_photos.webp"
+      ]
+    ]
+  },
+  {
+    "id": "ris-karri-z-kurkoju",
+    "categories": [
+      "wok",
+      "new",
+      "hot"
+    ],
+    "name": {
+      "uk": "Рис каррі з куркою",
+      "en": "Curry rice with chicken",
+      "pl": "Ryż curry z kurczakiem"
+    },
+    "ingredients": {
+      "uk": "Гриби (гливи або печериці), гриби печериці, гриби шиїтаке, кінза, курячий окіст, масло вершкове, олія рослинна, перець чилі, рис японський, соус каррі, фурікаке",
+      "en": "Oyster or button mushrooms, button mushrooms, shiitake, coriander, chicken thigh, butter, vegetable oil, chilli, Japanese rice, curry sauce, furikake.",
+      "pl": "Boczniaki lub pieczarki, borowiki, grzyby shiitake, kolendra, kość z kurczaka, masło, olej roślinny, papryczka chili, ryż japoński, sos curry, furikake"
+    },
+    "weightGrams": 400,
+    "price": 28900,
+    "priceFrom": true,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/u/curry_rice_with_chicken_listing.webp",
+    "slug": "ris-karri-z-kurkoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/u/curry_rice_with_chicken.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/u/curry_rice_with_chicken.webp"
+      ]
+    ]
+  },
+  {
+    "id": "ris-s-kurkoju",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Смажений рис з куркою",
+      "en": "Fried rice with chicken",
+      "pl": "Smażony ryż z kurczakiem"
+    },
+    "ingredients": {
+      "uk": "Імбир, морква, окіст курячий маринований, олія кунжутна, олія рослинна, перець болгарський, перець чилі, рис японський, соус солодкий соєвий мікс, цибуля дегідрована, цибуля зелена, цибуля марс, часник, яйце куряче",
+      "en": "Ginger, carrot, marinated chicken thigh, sesame oil, vegetable oil, bell pepper, chilli, Japanese rice, sweet soy sauce, dried onion, spring onion, Mars onion, garlic, egg.",
+      "pl": "Imbir, marchewka, marynowane udko z kurczaka, olej sezamowy, olej roślinny, papryka, papryczka chili, ryż japoński, słodki sos sojowy, suszona cebula, dymka, dymka, czosnek, jajo kurze"
+    },
+    "weightGrams": 370,
+    "price": 21900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/r/fried_rice_with_chicken_listing.webp",
+    "slug": "ris-s-kurkoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/r/fried_rice_with_chicken.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/r/fried_rice_with_chicken.webp"
+      ]
+    ]
+  },
+  {
+    "id": "ris-z-lososem-onovlennij",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Смажений рис з лососем",
+      "en": "Fried rice with salmon",
+      "pl": "Smażony ryż z łososiem"
+    },
+    "ingredients": {
+      "uk": "Імбир, лайм, лосось, морква, олія кунжутна, олія рослинна, перець болгарський, перець чилі, рис японський, соус солодкий соєвий мікс, цибуля дегідрована, цибуля зелена, цибуля марс, часник, яйце куряче",
+      "en": "Ginger, lime, salmon, carrot, sesame oil, vegetable oil, bell pepper, chilli, Japanese rice, sweet soy sauce, dried onion, spring onion, Mars onion, garlic, egg.",
+      "pl": "Imbir, limonka, łosoś, marchewka, olej sezamowy, olej roślinny, papryka, papryczka chili, ryż japoński, słodki sos sojowy, suszona cebula, dymka, cebula mars, czosnek, jajo kurze"
+    },
+    "weightGrams": 320,
+    "price": 28900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/r/fried_rice_with_salmon_listing.webp",
+    "slug": "ris-z-lososem-onovlennij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/r/fried_rice_with_salmon.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/r/fried_rice_with_salmon.webp"
+      ]
+    ]
+  },
+  {
+    "id": "ris-z-moreproduktami-onovlennij",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Смажений рис з морепродуктами",
+      "en": "Fried rice with seafood",
+      "pl": "Smażony ryż z owocami morza"
+    },
+    "ingredients": {
+      "uk": "Імбир, креветка тигрова, лайм, мідії, морква, олія кунжутна, олія рослинна, перець болгарський, перець чилі, рис японський, соус солодкий соєвий мікс, цибуля дегідрована, цибуля зелена, цибуля марс, часник, яйце куряче",
+      "en": "Ginger, tiger prawn, lime, mussels, carrot, sesame oil, vegetable oil, bell pepper, chilli, Japanese rice, sweet soy sauce, dried onion, spring onion, Mars onion, garlic, egg.",
+      "pl": "Imbir, krewetka tygrysia, limonka, małże, marchewka, olej sezamowy, olej roślinny, papryka, papryczka chili, ryż japoński, słodki sos sojowy, suszona cebula, dymka, cebula mars, czosnek, jajo kurze"
+    },
+    "weightGrams": 390,
+    "price": 26500,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/r/fried_rice_with_seafood_listing.webp",
+    "slug": "ris-z-moreproduktami-onovlennij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/r/fried_rice_with_seafood.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/r/fried_rice_with_seafood.webp"
+      ]
+    ]
+  },
+  {
+    "id": "ris-z-vugrom",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Смажений рис з вугрем",
+      "en": "Fried rice with eel",
+      "pl": "Smażony ryż z węgorzem"
+    },
+    "ingredients": {
+      "uk": "Імбир, вугор, даші, огірок, перець чилі, рис японський, салат айсберг, соус унагі, фурікаке, цибуля дегідрована, часник",
+      "en": "Ginger, eel, dashi, cucumber, chilli, Japanese rice, iceberg lettuce, unagi sauce, furikake, dried onion, garlic.",
+      "pl": "Imbir, węgorz, dashi, ogórek, papryczka chili, ryż japoński, sałata lodowa, sos unagi, furikake, suszona cebula, czosnek"
+    },
+    "weightGrams": 300,
+    "price": 28900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/r/fried_rice_with_eel_listing.webp",
+    "slug": "ris-z-vugrom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/r/fried_rice_with_eel.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/r/fried_rice_with_eel.webp"
+      ]
+    ]
+  },
+  {
+    "id": "kurica-v-kislo-sladkom-souse",
+    "categories": [
+      "wok",
+      "hot"
+    ],
+    "name": {
+      "uk": "Курка в кисло-солодкому соусі",
+      "en": "Chicken in sweet and sour sauce",
+      "pl": "Kurczak w sosie słodko-kwaśnym"
+    },
+    "ingredients": {
+      "uk": "Кисло-солодкий соус, кунжут кімчі, курячий окіст, соус ворчестер, цибуля зелена, цибуля сушена",
+      "en": "Sweet-and-sour sauce, kimchi sesame, chicken thigh, Worcestershire sauce, spring onion, dried onion.",
+      "pl": "Sos słodko-kwaśny, sezam kimchi, kość z kurczaka, sos Worcestershire, cebula zielona, cebula suszona"
+    },
+    "weightGrams": 270,
+    "price": 28500,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/_/-/_-__13.webp",
+    "slug": "kurica-v-kislo-sladkom-souse",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/9/1/910_28.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/9/1/910_28.webp"
+      ]
+    ]
+  }
+]

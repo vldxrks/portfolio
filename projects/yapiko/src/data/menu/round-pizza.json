@@ -1,0 +1,596 @@
+[
+  {
+    "id": "pizza-meat-mix-spicy",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца м'ясний мікс спайс",
+      "en": "Spicy mixed meat pizza",
+      "pl": "Pikantna pizza mięsna"
+    },
+    "ingredients": {
+      "uk": "Ковбаски мисливські, куряче філе су-вид, салямі наполі, салямі піканте, сир моцарела, соус до бортів фірмовий, соус спайс, соус томатний, тісто ферментоване, шинка котто",
+      "en": "Hunter’s sausage, chicken fillet sous vide, napoli salami, picante salami, mozzarella cheese, signature side sauce, spicy sauce, tomato sauce, fermented dough, ham cotto",
+      "pl": "Kiełbaski myśliwskie, filet z kurczaka sous vide, salami napoli, salami picante, ser mozzarella, autorski sos dodatkowy, pikantny sos, sos pomidorowy, ciasto fermentowane, szynka cotto"
+    },
+    "weightGrams": 600,
+    "price": 37900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/i/pizza_meat_mix_spicy_listing.jpg",
+    "slug": "pizza-meat-mix-spicy",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pizza_meat_mix_spicy.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pizza_meat_mix_spicy.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pizza-napoli-with-ham-cotto",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца Наполі з шинкою котто",
+      "en": "Napoli pizza with cotto ham",
+      "pl": "Pizza Napoli z szynką Cotto"
+    },
+    "ingredients": {
+      "uk": "В'ялені томати, печериці смажені, салямі наполі, сир моцарела, соус до бортів фірмовий, соус томатний, соус трюфельний айолі, тісто ферментоване, шинка котто",
+      "en": "Sun-dried tomatoes, fried mushrooms, napoli salami, mozzarella cheese, signature side sauce, tomato sauce, truffle aioli sauce, fermented dough, ham cotto",
+      "pl": "Suszone pomidory, pieczarki smażone, salami napoli, ser mozzarella, autorski sos, sos pomidorowy, sos aioli truflowy, ciasto fermentowane, szynka cotto"
+    },
+    "weightGrams": 610,
+    "price": 37900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/i/pizza_napoli_with_cotto_ham_new_photo_listing.jpg",
+    "slug": "pizza-napoli-with-ham-cotto",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pizza_napoli_with_cotto_ham_new_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pizza_napoli_with_cotto_ham_new_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pizza-carne-with-pineapples",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца карне з ананасами",
+      "en": "Carne pizza with pineapples",
+      "pl": "Pizza carne z ananasami"
+    },
+    "ingredients": {
+      "uk": "Ананас консервований, бекон, ковбаски мисливські, куряче філе су-вид, руккола, сир моцарела, соус вершковий, соус до бортів фірмовий, соус спайс, тісто ферментоване, цибуля марс",
+      "en": "Canned pineapple, bacon, hunter’s sausage, chicken fillet sous vide, arugula, mozzarella cheese, cream sauce, special side sauce, spicy sauce, fermented dough, onion mars",
+      "pl": "Ananas konserwowy, bekon, kiełbaski myśliwskie, filet z kurczaka sous vide, rukola, ser mozzarella, sos śmietanowy, sos specjalny, pikantny sos, ciasto fermentowane, cebula mars"
+    },
+    "weightGrams": 600,
+    "price": 35900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/i/pizza_carne_with_pineapple_new_photo_listing.jpg",
+    "slug": "pizza-carne-with-pineapples",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pizza_carne_with_pineapple_new_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pizza_carne_with_pineapple_new_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pepperoni-cotto",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца з пеппероні, шинкою котто та айолі",
+      "en": "Pizza with pepperoni, ham cotto and aioli",
+      "pl": "Pizza z pepperoni, szynką cotto i aioli"
+    },
+    "ingredients": {
+      "uk": "Ананас консервований, печериці смажені, салямі піканте, сир моцарела, соус до бортів фірмовий, соус томатний, соус трюфельний айолі, тісто ферментоване, шинка котто",
+      "en": "Canned pineapple, fried mushrooms, picante salami, mozzarella cheese, signature side sauce, tomato sauce, truffle aioli sauce, fermented dough, ham cotto",
+      "pl": "Ananas w puszce, pieczarki smażone, salami picante, ser mozzarella, autorski sos, sos pomidorowy, sos aioli truflowy, ciasto fermentowane, szynka cotto"
+    },
+    "weightGrams": 610,
+    "price": 35900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/i/pizza_with_pepperoni_cotto_ham_and_aioli_listing.jpg",
+    "slug": "pizza-with-pepperoni-cotto-ham-and-aioli",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pizza_with_pepperoni_cotto_ham_and_aioli.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pizza_with_pepperoni_cotto_ham_and_aioli.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pica-kurka-gribi-ta-bekon",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца з куркою, грибами та беконом",
+      "en": "Pizza with chicken, mushrooms and bacon",
+      "pl": "Pizza z kurczakiem, pieczarkami i boczkiem"
+    },
+    "ingredients": {
+      "uk": "Бекон, гриби печериці смажені, куряче філе су-вид, руккола, сир моцарелла, соус вершковий, соус трюфельний айолі, соус фірмовий до бортів, тісто ферментоване",
+      "en": "Bacon, fried champignon mushrooms, chicken fillet sous vide, arugula, mozzarella cheese, cream sauce, truffle aioli sauce, signature sauce for sides, fermented dough",
+      "pl": "Boczek, pieczarki smażone, filet z kurczaka sous vide, rukola, ser mozzarella, sos śmietanowy, sos aioli truflowy, autorski sos do dodatków, ciasto fermentowane"
+    },
+    "weightGrams": 570,
+    "price": 33900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/i/pizza_with_chicken_mushrooms_and_bacon_2_.jpg",
+    "slug": "pica-kurka-gribi-ta-bekon",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pizza_with_chicken_mushrooms_and_bacon.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pizza_with_chicken_mushrooms_and_bacon.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pica-z-krevetkami",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца з креветками та ананасами",
+      "en": "Pizza with shrimp and pineapples",
+      "pl": "Pizza z krewetkami i ananasami"
+    },
+    "ingredients": {
+      "uk": "Ананас консервований, креветки тигрові, сир моцарелла, соус вершковий, тісто ферментоване, соус до бортів, шпинат",
+      "en": "Canned pineapple, tiger shrimp, mozzarella cheese, cream sauce, fermented dough, side sauce, spinach",
+      "pl": "Ananas konserwowy, krewetki tygrysie, ser mozzarella, sos śmietanowy, ciasto fermentowane, dodatek, szpinak"
+    },
+    "weightGrams": 530,
+    "price": 36900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/i/pizza_with_shrimp_and_pineapple_updated_photo_listing_new.jpg",
+    "slug": "pica-z-krevetkami",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pizza_with_shrimp_and_pineapple_updated_photo_new.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pizza_with_shrimp_and_pineapple_updated_photo_new.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pica-z-pikante-ta-kukurudzoju",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца мисливська з салямі піканте",
+      "en": "Hunter's pizza with picante salami",
+      "pl": "Pizza myśliwska z salami picante"
+    },
+    "ingredients": {
+      "uk": "Ковбаса піканте, ковбаски мисливські, кукурудза консервована, сир моцарелла, соус томатний, тісто ферментоване, соус до бортів",
+      "en": "Picante sausage, hunter’s sausage, canned corn, mozzarella cheese, tomato sauce, fermented dough, side sauce",
+      "pl": "Kiełbasa picante, kiełbaski myśliwskie, kukurydza konserwowa, ser mozzarella, sos pomidorowy, ciasto fermentowane, dodatek"
+    },
+    "weightGrams": 670,
+    "price": 32900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/h/u/hunters_pizza_with_spicy_salami_listing.png",
+    "slug": "pica-z-pikante-ta-kukurudzoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/h/u/hunters_pizza_with_spicy_salami.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/h/u/hunters_pizza_with_spicy_salami.webp"
+      ]
+    ]
+  },
+  {
+    "id": "picca-z-kotto-ta-kapersami",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца з прошутто та каперсами",
+      "en": "Pizza with prosciutto and capers",
+      "pl": "Pizza z prosciutto i kaparami"
+    },
+    "ingredients": {
+      "uk": "Каперси, ковбаски мисливські, помідор, прошутто котто, руккола, сир моцарелла, соус томатний, тісто ферментоване, соус до бортів",
+      "en": "Capers, hunter’s sausage, tomato, prosciutto cotto, arugula, mozzarella cheese, tomato sauce, fermented dough, side sauce",
+      "pl": "Kapary, kiełbaski myśliwskie, pomidor, prosciutto cotto, rukola, ser mozzarella, sos pomidorowy, ciasto fermentowane, sos dodatkowy"
+    },
+    "weightGrams": 610,
+    "price": 32900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/i/pizza_with_prosciutto_and_capers_listing.png",
+    "slug": "picca-z-kotto-ta-kapersami",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pizza_with_prosciutto_and_capers.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pizza_with_prosciutto_and_capers.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pica-z-kotto-kurkoju-su-vid-ta-ananasom",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца з шинкою котто, куркою та ананасами",
+      "en": "Pizza with ham cotto, chicken and pineapples",
+      "pl": "Pizza z szynką cotto, kurczakiem i ananasami"
+    },
+    "ingredients": {
+      "uk": "Ананас консервований, куряче філе су-вид, прошутто котто, сир моцарелла, соус вершковий, соус унагі, тісто ферментоване, соус до бортів, цибуля марс",
+      "en": "Canned pineapple, chicken fillet sous vide, prosciutto cotto, mozzarella cheese, cream sauce, unagi sauce, fermented dough, side sauce, onion mars",
+      "pl": "Ananas konserwowy, filet z kurczaka sous vide, prosciutto cotto, ser mozzarella, sos śmietanowy, sos unagi, ciasto fermentowane, sos dodatkowy, cebula mars"
+    },
+    "weightGrams": 600,
+    "price": 35900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/i/pizza_with_ham_chicken_and_pineapple_updated_photo_listing.png",
+    "slug": "pica-z-kotto-kurkoju-su-vid-ta-ananasom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pizza_with_ham_chicken_and_pineapple_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pizza_with_ham_chicken_and_pineapple_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pica-tom-jam-nova",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца том-ям",
+      "en": "Tom yum pizza",
+      "pl": "Pizza tom yum"
+    },
+    "ingredients": {
+      "uk": "Креветка тигрова, куряче філе су-вид, моцарелла, печериці смажені, помідор, соус том-ям, соус томатний, фірмовий соус до бортів, ферментоване тісто, халапеньйо",
+      "en": "Tiger shrimp, chicken fillet sous vide, mozzarella, fried mushrooms, tomato, tom-yam sauce, tomato sauce, signature sauce for sides, fermented dough, jalapeño",
+      "pl": "Krewetki tygrysie, filet z kurczaka sous vide, mozzarella, smażone grzyby, pomidor, sos tom-yam, sos pomidorowy, autorski sos do dodatków, ciasto fermentowane, jalapeño"
+    },
+    "weightGrams": 660,
+    "price": 33900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/i/pizza_tom-yam_listing_new.png",
+    "slug": "pica-tom-jam-nova",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pizza_tom_yam_new_pizza.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pizza_tom_yam_new_pizza.webp"
+      ]
+    ]
+  },
+  {
+    "id": "chotiri-smaki-32-42",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца 4 смаки",
+      "en": "Pizza 4 flavors",
+      "pl": "Pizza 4 smaki"
+    },
+    "ingredients": {
+      "uk": "Ананас консервований, вершкова основа, курка су-вид, пепероні, прошутто котто, сир дор блю, сир моцарелла, сир чеддер, томатна основа, соус до бортів, Ферментоване тісто",
+      "en": "Canned pineapple, cream base, chicken sous vide, pepperoni, prosciutto cotto, dor bleu cheese, mozzarella cheese, cheddar cheese, tomato base, side sauce, fermented dough",
+      "pl": "Ananas w puszce, baza śmietanowa, kurczak sous vide, pepperoni, prosciutto cotto, ser dor bleu, ser mozzarella, ser cheddar, baza pomidorowa, sos dodatkowy, ciasto fermentowane"
+    },
+    "weightGrams": 570,
+    "price": 33900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/i/pizza_4_flavors_updated_listing.png",
+    "slug": "chotiri-smaki-32-42",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pizza_4_flavors_updated.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pizza_4_flavors_updated.webp"
+      ]
+    ]
+  },
+  {
+    "id": "chotiri-m-jasa-32-43",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца 4 м'яса",
+      "en": "Pizza 4 meats",
+      "pl": "Pizza 4 mięsa"
+    },
+    "ingredients": {
+      "uk": "Ковбаски мисливські, куряче філе су-вид, пепероні, помідор, салямі наполі, сир моцарелла, сир пармезан, томатна основа, соус до бортів, Ферментоване тісто",
+      "en": "Hunter’s sausage, chicken fillet sous vide, pepperoni, tomato, napoli salami, mozzarella cheese, parmesan cheese, tomato base, side sauce, fermented dough",
+      "pl": "Kiełbaski myśliwskie, filet z kurczaka sous vide, pepperoni, pomidor, salami napoli, ser mozzarella, parmezan, baza pomidorowa, dodatek, ciasto fermentowane"
+    },
+    "weightGrams": 580,
+    "price": 35900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/4/_/4_meat_pizza_updated_listing.png",
+    "slug": "chotiri-m-jasa-32-43",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/4/_/4_meat_pizza_updated.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/4/_/4_meat_pizza_updated.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pica-z-kurkoju-ta-ananasami",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца з куркою та ананасами",
+      "en": "Pizza with chicken and pineapples",
+      "pl": "Pizza z kurczakiem i ananasami"
+    },
+    "ingredients": {
+      "uk": "Ананас, курка су-вид, томатна основа, фірмовий соус до бортів, Ферментоване тісто, фермерська моцарелла",
+      "en": "Pineapple, chicken sous vide, tomato base, signature sauce for sides, fermented dough, farm mozzarella",
+      "pl": "Ananas, kurczak sous vide, baza pomidorowa, autorski sos do boków, ciasto fermentowane, mozzarella zagrodowa"
+    },
+    "weightGrams": 520,
+    "price": 31900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/i/pizza_with_chicken_and_pineapple_new_listing.jpg",
+    "slug": "pica-z-kurkoju-ta-ananasami",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pizza_with_chicken_and_pineapple_new.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pizza_with_chicken_and_pineapple_new.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pepperoni-32-42",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца Пепероні",
+      "en": "Pepperoni pizza",
+      "pl": "Pizza Pepperoni"
+    },
+    "ingredients": {
+      "uk": "Перець халапеньо, салямі піканте, сир пармезан джугас, томатна основа, соус до бортів, Ферментоване тісто, фермерська моцарелла",
+      "en": "Jalapeño pepper, picante salami, parmesan jugas cheese, tomato base, side sauce, fermented dough, farm mozzarella",
+      "pl": "Papryczka jalapeño, salami picante, parmezan jugas, baza pomidorowa, dodatek, ciasto fermentowane, mozzarella zagrodowa"
+    },
+    "weightGrams": 450,
+    "price": 30900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/e/pepperoni_3242_listing.jpg",
+    "slug": "pepperoni-32-42",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/e/pepperoni.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/e/pepperoni.webp"
+      ]
+    ]
+  },
+  {
+    "id": "grusha-dor-blju-32",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца з грушею та дор-блю",
+      "en": "Pear and blue cheese pizza",
+      "pl": "Pizza z gruszką i serem pleśniowym"
+    },
+    "ingredients": {
+      "uk": "Вершкова основа, горіх кешью, сир мемель блю, груша, трюфельний мед, соус до бортів, Ферментоване тісто, фермерська моцарелла",
+      "en": "Cream base, cashew nut, memel bleu cheese, pear, truffle honey, side sauce, fermented dough, farm mozzarella",
+      "pl": "Baza śmietanowa, orzechy nerkowca, ser memel bleu, gruszka, miód truflowy, dodatek, ciasto fermentowane, mozzarella zagrodowa"
+    },
+    "weightGrams": 500,
+    "price": 33900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/w/i/with_pear_and_dor-blue_listing.jpg",
+    "slug": "grusha-dor-blju-32",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/e/pear_dor-blue.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/e/pear_dor-blue.webp"
+      ]
+    ]
+  },
+  {
+    "id": "margarita-32-42",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца Маргарита",
+      "en": "Margherita pizza",
+      "pl": "Pizza margherita"
+    },
+    "ingredients": {
+      "uk": "Сир пармезан джугас, томатна основа, соус до бортів, Ферментоване тісто, фермерська моцарелла",
+      "en": "Parmesan jugas cheese, tomato base, side sauce, fermented dough, farm mozzarella",
+      "pl": "Parmezan jugas, baza pomidorowa, dodatek, ciasto fermentowane, mozzarella zagrodowa"
+    },
+    "weightGrams": 400,
+    "price": 27900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/n/e/new_photo_of_margherita_pizza_listing.jpg",
+    "slug": "margarita-32-42",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/n/e/new_photo_of_margherita_pizza.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/n/e/new_photo_of_margherita_pizza.webp"
+      ]
+    ]
+  },
+  {
+    "id": "kvatro-chizi-nova",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Піца Сирний мікс",
+      "en": "Mixed cheese pizza",
+      "pl": "Pizza z mieszanką serów"
+    },
+    "ingredients": {
+      "uk": "Вершкова основа, сир дор-блю, сир моцарелла, сир пармезан, сир чеддер, фірмовий соус до бортів, ферментоване тісто",
+      "en": "Cream base, door-blue cheese, mozzarella cheese, parmesan cheese, cheddar cheese, signature sauce for sides, fermented dough",
+      "pl": "Baza śmietanowa, ser drzwiowy pleśniowy, ser mozzarella, parmezan, ser cheddar, autorski sos do boków, ciasto fermentowane"
+    },
+    "weightGrams": 490,
+    "price": 29900,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/i/pizza_cheese_mix_updated_photo_listing_new_1.jpg",
+    "slug": "kvatro-chizi-nova",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pizza_cheese_mix_updated_photo_new.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pizza_cheese_mix_updated_photo_new.webp"
+      ]
+    ]
+  },
+  {
+    "id": "konstruktor-piccy-1",
+    "categories": [
+      "round-pizza",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Конструктор піци",
+      "en": "Build your own pizza",
+      "pl": "Pizza z własnymi dodatkami"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "weightGrams": 320,
+    "price": 16500,
+    "priceFrom": true,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/f/i/file_49_7_1.jpg",
+    "slug": "konstruktor-piccy-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/_/-/_-1_1_4_1_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/_/-/_-1_1_4_1_1.webp"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,910 @@
+[
+  {
+    "id": "berry-christmas-tree",
+    "categories": [
+      "desserts",
+      "new"
+    ],
+    "name": {
+      "uk": "Ягідна ялинка",
+      "en": "Berry Christmas tree",
+      "pl": "Jagodowa choinka"
+    },
+    "ingredients": {
+      "uk": "Лохина, вишня, шифоновий бісквіт, роялтіне, ванільний мус із маскарпоне й білим шоколадом, глазур із білого шоколаду та какао-масла.",
+      "en": "Blueberry, cherry, chiffon sponge, crunchy royaltine, vanilla mousse with mascarpone and white chocolate, white chocolate and cocoa butter glaze.",
+      "pl": "Borówka, wiśnia, biszkopt szyfonowy, chrupiące royaltine, mus waniliowy z mascarpone i białą czekoladą, polewa z białej czekolady i masła kakaowego."
+    },
+    "weightGrams": 110,
+    "price": 14900,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/b/e/berry_christmas_tree_listing.webp",
+    "slug": "berry-christmas-tree",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/b/e/berry_christmas_tree.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/b/e/berry_christmas_tree.webp"
+      ]
+    ]
+  },
+  {
+    "id": "tiramisu-mandarinove",
+    "categories": [
+      "desserts",
+      "new"
+    ],
+    "name": {
+      "uk": "Тирамісу мандаринове",
+      "en": "Mandarin tiramisu",
+      "pl": "Mandaryńskie tiramisu"
+    },
+    "ingredients": {
+      "uk": "Маскарпоне, пастеризовані жовтки, савоярді, мандаринове конфі.",
+      "en": "Mascarpone, pasteurized egg yolks, savoyardi, tangerine confit.",
+      "pl": "Mascarpone, pasteryzowane żółtka, savoyardi, konfitowana mandarynka."
+    },
+    "weightGrams": 150,
+    "price": 18900,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/m/a/mandarin_tiramisu_listing.webp",
+    "slug": "tiramisu-mandarinove",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/m/a/mandarin_tiramisu.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/m/a/mandarin_tiramisu.webp"
+      ]
+    ]
+  },
+  {
+    "id": "lazy-bear",
+    "categories": [
+      "desserts",
+      "new"
+    ],
+    "name": {
+      "uk": "Ледачий Мишко",
+      "en": "Lazy Mouse dessert",
+      "pl": "Deser „Leniwa Myszka”"
+    },
+    "ingredients": {
+      "uk": "Шоколадний мус, білий шоколад, полуничне пюре, крихти печива, шоколадний велюр, полунично-шоколадний соус.",
+      "en": "Chocolate mousse, white chocolate, strawberry puree, cookie crumbs, chocolate velour, strawberry-chocolate sauce.",
+      "pl": "Mus czekoladowy, biała czekolada, puree truskawkowe, rolka tarta, welur czekoladowy, sos truskawkowo-czekoladowy."
+    },
+    "weightGrams": 90,
+    "price": 14900,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/l/a/lazy_bear_listing.webp",
+    "slug": "lazy-bear",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/l/a/lazy_bear.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/l/a/lazy_bear.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sladkij-roll-kinder-banan-1",
+    "categories": [
+      "desserts",
+      "new"
+    ],
+    "name": {
+      "uk": "Солодкий рол кіндер-банан",
+      "en": "Kinder banana crêpe roll",
+      "pl": "Rolka naleśnikowa z bananem i Kinder"
+    },
+    "ingredients": {
+      "uk": "Млинець, крем Nutella, банан, соуси з білого й молочного шоколаду, паличка Kinder.",
+      "en": "Pancake, Nutella cream, banana, white and milk chocolate sauces, Kinder stick.",
+      "pl": "Naleśnik, krem Nutella, sos bananowy, biała i mleczna czekolada, kij Kinder."
+    },
+    "weightGrams": 310,
+    "price": 28900,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/u/p/updated_kinder_sweet_roll_listing.webp",
+    "slug": "sladkij-roll-kinder-banan-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/u/p/updated_kinder_sweet_roll.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/u/p/updated_kinder_sweet_roll.webp"
+      ]
+    ]
+  },
+  {
+    "id": "chocolateland",
+    "categories": [
+      "desserts",
+      "new"
+    ],
+    "name": {
+      "uk": "Шоколандія",
+      "en": "Chocolateland",
+      "pl": "Kraina Czekolady"
+    },
+    "ingredients": {
+      "uk": "Бісквіт із темним какао, крем із двох видів шоколаду, покриття з чорного шоколаду.",
+      "en": "Biscuits with dark cocoa, two types of chocolate cream, dark chocolate coating.",
+      "pl": "Ciastka z dodatkiem ciemnego kakao, dwa rodzaje kremu czekoladowego, polewa z ciemnej czekolady."
+    },
+    "weightGrams": 185,
+    "price": 19900,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/h/chocolate_land_listing.webp",
+    "slug": "chocolateland",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/h/chocolate_land.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/h/chocolate_land.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sweet-roll-rafael",
+    "categories": [
+      "desserts",
+      "new"
+    ],
+    "name": {
+      "uk": "Солодкий рол Рафаель",
+      "en": "Rafael coconut crêpe roll",
+      "pl": "Kokosowa rolka naleśnikowa Rafael"
+    },
+    "ingredients": {
+      "uk": "Млинці, крем-сир, кокосова стружка, згущене молоко, цукрова пудра, вершковий соус.",
+      "en": "Pancakes, cream cheese, coconut shavings, condensed milk, powdered sugar, cream sauce.",
+      "pl": "Naleśniki, serek topiony, wiórki kokosowe, mleko skondensowane, cukier puder, sos śmietanowy."
+    },
+    "weightGrams": 280,
+    "price": 22900,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/w/sweet_rafael_roll_listing.webp",
+    "slug": "sweet-roll-rafael",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/w/sweet_rafael_roll.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/w/sweet_rafael_roll.webp"
+      ]
+    ]
+  },
+  {
+    "id": "nut-san-sebastian",
+    "categories": [
+      "desserts",
+      "new"
+    ],
+    "name": {
+      "uk": "Горіховий Сан-Себастьян",
+      "en": "Hazelnut Basque cheesecake",
+      "pl": "Sernik baskijski z orzechami laskowymi"
+    },
+    "ingredients": {
+      "uk": "Сир філадельфія, вершки, Nutella, горіхове праліне, карамелізований фундук.",
+      "en": "Philadelphia cheese, cream, Nutella, nut praline, caramelized hazelnut.",
+      "pl": "Serek Philadelphia, śmietana, Nutella, pralina orzechowa, karmelizowany orzech laskowy."
+    },
+    "weightGrams": 155,
+    "price": 24500,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/w/a/walnut_san_sebastian_new_photo_listing.webp",
+    "slug": "nut-san-sebastian",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/w/a/walnut_san_sebastian_new_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/w/a/walnut_san_sebastian_new_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "pistachio-san-sebastian",
+    "categories": [
+      "desserts",
+      "new"
+    ],
+    "name": {
+      "uk": "Фісташковий Сан-Себастьян",
+      "en": "Pistachio Basque cheesecake",
+      "pl": "Pistacjowy sernik baskijski"
+    },
+    "ingredients": {
+      "uk": "Сир філадельфія, вершки, фісташкова паста, крем і подрібнені фісташки, сублімована малина.",
+      "en": "Philadelphia cheese, cream, pistachio paste, cream and chopped pistachios, freeze-dried raspberries.",
+      "pl": "Serek Philadelphia, śmietana, pasta pistacjowa, śmietanka i siekane pistacje, sublimowane maliny."
+    },
+    "weightGrams": 155,
+    "price": 27900,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/i/pistachio_san_sebastian_listing.webp",
+    "slug": "pistachio-san-sebastian",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/i/pistachio_san_sebastian.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/i/pistachio_san_sebastian.webp"
+      ]
+    ]
+  },
+  {
+    "id": "moti-mango-pitahajja",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Моті манго-пітахайя",
+      "en": "Mango and dragon fruit mochi",
+      "pl": "Mochi z mango i pitają"
+    },
+    "ingredients": {
+      "uk": "Рисове тісто, мус. Смак: манго-пітахайя.",
+      "en": "Rice dough, mousse. Taste: pitahaya mango.",
+      "pl": "Ciasto ryżowe, mus. Smak: mango pitahaya."
+    },
+    "weightGrams": 50,
+    "price": 8900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/m/a/mango_pitaya_moti_listing.webp",
+    "slug": "moti-mango-pitahajja",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/m/a/mango_pitaya_moti.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/m/a/mango_pitaya_moti.webp"
+      ]
+    ]
+  },
+  {
+    "id": "moti-oreo-shokoladnij",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Моті Орео-шоколад",
+      "en": "Oreo chocolate mochi",
+      "pl": "Mochi Oreo z czekoladą"
+    },
+    "ingredients": {
+      "uk": "Рисове тісто, мус. Смак: орео-шоколад.",
+      "en": "Rice dough, mousse. Flavor: Oreo-chocolate.",
+      "pl": "Ciasto ryżowe, mus. Smak: Oreo-czekolada."
+    },
+    "weightGrams": 50,
+    "price": 8900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/h/chocolate_oreo_moti_listing.webp",
+    "slug": "moti-oreo-shokoladnij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/h/chocolate_oreo_moti.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/h/chocolate_oreo_moti.webp"
+      ]
+    ]
+  },
+  {
+    "id": "moti-dinja-kalamansi",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Моті Диня-каламансі",
+      "en": "Melon and calamansi mochi",
+      "pl": "Mochi melon–kalamansi"
+    },
+    "ingredients": {
+      "uk": "Рисове тісто, мус. Смак: диня-каламансі.",
+      "en": "Rice dough, mousse. Taste: calamansi melon.",
+      "pl": "Ciasto ryżowe, mus. Smak: melon calamansi."
+    },
+    "weightGrams": 50,
+    "price": 8900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/w/a/watermelon_kalamansi_moti_listing.webp",
+    "slug": "moti-dinja-kalamansi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/w/a/watermelon_kalamansi_moti.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/w/a/watermelon_kalamansi_moti.webp"
+      ]
+    ]
+  },
+  {
+    "id": "moti-kavun",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Моті кавун",
+      "en": "Watermelon mochi",
+      "pl": "Mochi arbuzowe"
+    },
+    "ingredients": {
+      "uk": "Рисове тісто, мус. Смак: кавун.",
+      "en": "Rice dough, mousse. Taste: watermelon.",
+      "pl": "Ciasto ryżowe, mus. Smak: arbuz."
+    },
+    "weightGrams": 50,
+    "price": 8900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/w/a/watermelon_moti_listing.webp",
+    "slug": "moti-kavun",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/w/a/watermelon_moti.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/w/a/watermelon_moti.webp"
+      ]
+    ]
+  },
+  {
+    "id": "moti-lohina-vanil",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Моті Лохина-ваніль",
+      "en": "Blueberry and vanilla mochi",
+      "pl": "Mochi borówkowo-waniliowe"
+    },
+    "ingredients": {
+      "uk": "Рисове тісто, мус. Смак: лохина-ваніль.",
+      "en": "Rice dough, mousse. Taste: blueberry-vanilla.",
+      "pl": "Ciasto ryżowe, mus. Smak: jagodowo-waniliowy."
+    },
+    "weightGrams": 50,
+    "price": 8900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/b/l/blueberry_vanilla_moti_listing.webp",
+    "slug": "moti-lohina-vanil",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/b/l/blueberry_vanilla_moti.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/b/l/blueberry_vanilla_moti.webp"
+      ]
+    ]
+  },
+  {
+    "id": "solodkij-rol-kiivs-kij",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Солодкий рол Київський",
+      "en": "Kyiv-style sweet crêpe roll",
+      "pl": "Kijowska rolka naleśnikowa"
+    },
+    "ingredients": {
+      "uk": "Млинець, сир філадельфія, варене згущене молоко, вершкове масло, меренга з фундуком, солона карамель, карамелізований фундук.",
+      "en": "Pancake, Philadelphia cheese, boiled condensed milk, butter, meringue with hazelnuts, salted caramel, caramelized hazelnuts.",
+      "pl": "Naleśnik, serek Philadelphia, gotowane mleko skondensowane, masło, beza z orzechami laskowymi, solony karmel, karmelizowane orzechy laskowe."
+    },
+    "weightGrams": 225,
+    "price": 22900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/t/h/the_new_and_improved_kyiv_sweet_roll_listing.webp",
+    "slug": "solodkij-rol-kiivs-kij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/t/h/the_new_and_improved_kyiv_sweet_roll.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/t/h/the_new_and_improved_kyiv_sweet_roll.webp"
+      ]
+    ]
+  },
+  {
+    "id": "moti-fistashka-malina",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Моті фісташка-малина",
+      "en": "Pistachio-raspberry mochi",
+      "pl": "Mochi pistacjowo-malinowe"
+    },
+    "ingredients": {
+      "uk": "Рисове тісто, мус. Смак: фісташка-малина.",
+      "en": "Rice dough, mousse. Taste: pistachio-raspberry.",
+      "pl": "Ciasto ryżowe, mus. Smak: pistacjowo-malinowy."
+    },
+    "weightGrams": 50,
+    "price": 8900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/m/o/moti_pistachio_raspberry_listing.webp",
+    "slug": "moti-fistashka-malina",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/m/o/moti_pistachio_raspberry.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/m/o/moti_pistachio_raspberry.webp"
+      ]
+    ]
+  },
+  {
+    "id": "solodkij-rol-vishnja-bejlis-1",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Солодкий рол вишня у шоколаді",
+      "en": "Chocolate and cherry crêpe roll",
+      "pl": "Rolka naleśnikowa z wiśniami i czekoladą"
+    },
+    "ingredients": {
+      "uk": "Шоколадний млинець, шоколадний крем із сиром філадельфія, вишня, соус із молочного шоколаду, шоколадна крихта, сублімована вишня, сусальне золото. Можливі вишневі кісточки.",
+      "en": "Chocolate pancake, chocolate cream with Philadelphia cheese, cherry, milk chocolate sauce, chocolate crumble, freeze-dried cherry, gold leaf. Cherry pits are possible.",
+      "pl": "Naleśnik czekoladowy, krem czekoladowy z serkiem Philadelphia, wiśnia, sos z mlecznej czekolady, kruszonka czekoladowa, liofilizowana wiśnia, płatek złota. Możliwe są pestki wiśni."
+    },
+    "weightGrams": 285,
+    "price": 27900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/w/sweet_roll_chocolate-covered_cherries_listing_2.webp",
+    "slug": "solodkij-rol-vishnja-bejlis-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/w/sweet_roll_chocolate-covered_cherries.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/w/sweet_roll_chocolate-covered_cherries.webp"
+      ]
+    ]
+  },
+  {
+    "id": "solodkij-rol-shokolad-fistashka",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Солодкий рол Дубайський з фісташкою",
+      "en": "Dubai pistachio crêpe roll",
+      "pl": "Dubajska rolka naleśnikowa z pistacjami"
+    },
+    "ingredients": {
+      "uk": "Шоколадний млинець, Nutella, сир філадельфія, молочний шоколад, фісташкова паста, дроблені фісташки, смажене катаіфі.",
+      "en": "Chocolate pancake, Nutella, Philadelphia cheese, milk chocolate, pistachio paste, crushed pistachios, fried kataifi.",
+      "pl": "Naleśnik czekoladowy, Nutella, serek Philadelphia, czekolada mleczna, pasta pistacjowa, kruszone pistacje, smażone kataifi."
+    },
+    "weightGrams": 270,
+    "price": 26900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/w/sweet_roll_dubai_with_pistachio_listing.webp",
+    "slug": "solodkij-rol-shokolad-fistashka",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/w/sweet_roll_dubai_with_pistachio.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/w/sweet_roll_dubai_with_pistachio.webp"
+      ]
+    ]
+  },
+  {
+    "id": "moti-baileys",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Моті Бейліс",
+      "en": "Baileys mochi",
+      "pl": "Mochi Baileys"
+    },
+    "ingredients": {
+      "uk": "Рисове тісто, мус із шоколадом і лікером Baileys.",
+      "en": "Rice dough, mousse with chocolate and Baileys liqueur.",
+      "pl": "Ciasto ryżowe, mus z czekoladą i likierem Baileys."
+    },
+    "weightGrams": 50,
+    "price": 8900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/m/o/moti_baileys_listing.webp",
+    "slug": "moti-baileys",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/m/o/moti_baileys.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/m/o/moti_baileys.webp"
+      ]
+    ]
+  },
+  {
+    "id": "vishnevij-shvarcval-d",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Вишневий шварцвальд",
+      "en": "Black Forest cherry cake",
+      "pl": "Wiśniowy tort szwarcwaldzki"
+    },
+    "ingredients": {
+      "uk": "Шоколадний бісквіт, какао, маскарпоне, ваніль, вишнева начинка. Можливі вишневі кісточки.",
+      "en": "Chocolate biscuit, cocoa, mascarpone, vanilla, cherry filling. Cherry pits are possible.",
+      "pl": "Ciastko czekoladowe, kakao, mascarpone, wanilia, nadzienie wiśniowe. Możliwe są pestki wiśni."
+    },
+    "weightGrams": 155,
+    "price": 16900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/h/cherry_black_forest_listing.webp",
+    "slug": "vishnevij-shvarcval-d",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/h/cherry_black_forest.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/h/cherry_black_forest.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sladkij-roll-s-fruktami-1",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Солодкий рол з фруктами",
+      "en": "Fruit crêpe roll",
+      "pl": "Rolka naleśnikowa z owocami"
+    },
+    "ingredients": {
+      "uk": "Шоколадний млинець, сир філадельфія, апельсин, ананас, ківі, банан, солона карамель, рисові кульки.",
+      "en": "Chocolate pancake, Philadelphia cheese, orange, pineapple, kiwi, banana, salted caramel, rice balls.",
+      "pl": "Naleśnik czekoladowy, serek Philadelphia, pomarańcza, ananas, kiwi, banan, solony karmel, kulki ryżowe."
+    },
+    "weightGrams": 285,
+    "price": 22900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/w/sweet_roll_with_fruit_new_update_listing.webp",
+    "slug": "sladkij-roll-s-fruktami-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/w/sweet_roll_with_fruit_new_update.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/w/sweet_roll_with_fruit_new_update.webp"
+      ]
+    ]
+  },
+  {
+    "id": "tiramisu",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Тирамісу",
+      "en": "Tiramisu",
+      "pl": "Tiramisu"
+    },
+    "ingredients": {
+      "uk": "Маскарпоне, вершки, савоярді, какао.",
+      "en": "Mascarpone, cream, savoiardi, cocoa.",
+      "pl": "Mascarpone, śmietana, savoiardi, kakao."
+    },
+    "weightGrams": 140,
+    "price": 16900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/d/e/desert_tiramisy_listing.webp",
+    "slug": "tiramisu",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/t/i/tiramisu_updated.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/t/i/tiramisu_updated.webp"
+      ]
+    ]
+  },
+  {
+    "id": "tri-moloka-fistashkovij",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Три молока з фісташкою",
+      "en": "Pistachio tres leches cake",
+      "pl": "Ciasto tres leches z pistacjami"
+    },
+    "ingredients": {
+      "uk": "Фісташковий бісквіт, цільне й згущене молоко, вершки, фісташкова паста й крем, обсмажені фісташки.",
+      "en": "Pistachio sponge cake, whole and condensed milk, cream, pistachio paste and cream, roasted pistachios.",
+      "pl": "Biszkopt pistacjowy, mleko pełne i skondensowane, śmietana, pasta i śmietana pistacjowa, pistacje prażone."
+    },
+    "weightGrams": 160,
+    "price": 18900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/t/h/three_milks_with_pistachio_listing.webp",
+    "slug": "tri-moloka-fistashkovij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/t/h/three_milks_with_pistachio.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/t/h/three_milks_with_pistachio.webp"
+      ]
+    ]
+  },
+  {
+    "id": "moti-banan-nutella",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Моті Банан-нутелла",
+      "en": "Banana and Nutella mochi",
+      "pl": "Mochi z bananem i Nutellą"
+    },
+    "ingredients": {
+      "uk": "Рисове тісто, мус. Смак: банан-нутелла.",
+      "en": "Rice dough, mousse. Flavor: Banana-Nutella.",
+      "pl": "Ciasto ryżowe, mus. Smak: Bananowo-Nutella."
+    },
+    "weightGrams": 50,
+    "price": 8900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/m/o/moti_banana_nutella_updated_photo_listing.webp",
+    "slug": "moti-banan-nutella",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/m/o/moti_banana_nutella_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/m/o/moti_banana_nutella_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "krem-brjule",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Крем-брюле",
+      "en": "Crème brûlée",
+      "pl": "Crème brûlée"
+    },
+    "ingredients": {
+      "uk": "Крем-карамель, тростинний цукор, фісташки, сублімована малина.",
+      "en": "Crème-caramel, cane sugar, pistachios, freeze-dried raspberries.",
+      "pl": "Krem-karmel, cukier trzcinowy, pistacje, sublimowane maliny."
+    },
+    "weightGrams": 140,
+    "price": 16900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/k/r/krem-brule_listing.webp",
+    "slug": "krem-brjule",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/k/r/krem-brule.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/k/r/krem-brule.webp"
+      ]
+    ]
+  },
+  {
+    "id": "napoleon-1",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Наполеон",
+      "en": "Napoleon layer cake",
+      "pl": "Napoleonka"
+    },
+    "ingredients": {
+      "uk": "Коржі на вершковому маслі, заварний крем, сублімована малина.",
+      "en": "Butter cakes, custard, freeze-dried raspberries.",
+      "pl": "Ciasta maślane, krem budyniowy, sublimowane maliny."
+    },
+    "weightGrams": 170,
+    "price": 15900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/n/a/napoleon_update_listing.webp",
+    "slug": "napoleon-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/n/a/napoleon_update.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/n/a/napoleon_update.webp"
+      ]
+    ]
+  },
+  {
+    "id": "tri-moloka",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Три молока",
+      "en": "Tres leches cake",
+      "pl": "Ciasto tres leches"
+    },
+    "ingredients": {
+      "uk": "Бісквіт, згущене, варене й свіже молоко, збиті вершки.",
+      "en": "Sponge cake, condensed, boiled and fresh milk, whipped cream.",
+      "pl": "Biszkopt na mleku zagęszczonym, gotowanym i świeżym, bita śmietana."
+    },
+    "weightGrams": 160,
+    "price": 14900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/t/h/three_milks_listing.webp",
+    "slug": "tri-moloka",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/t/h/three_milks_kartka_tovara.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/t/h/three_milks_kartka_tovara.webp"
+      ]
+    ]
+  },
+  {
+    "id": "chia-puding-z-mango",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Чіа пудинг з манго",
+      "en": "Chia pudding with mango",
+      "pl": "Pudding chia z mango"
+    },
+    "ingredients": {
+      "uk": "Насіння чіа, кокосове молоко, мед, джем із манго й маракуї, свіже манго.",
+      "en": "Chia seeds, coconut milk, honey, mango and passion fruit jam, fresh mango.",
+      "pl": "Nasiona Chia, mleko kokosowe, miód, konfitura z mango i marakuji, świeże mango."
+    },
+    "weightGrams": 190,
+    "price": 15900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/h/chia_pudding_with_mango_listing.webp",
+    "slug": "chia-puding-z-mango",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/h/chia_pudding_with_mango.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/h/chia_pudding_with_mango.webp"
+      ]
+    ]
+  },
+  {
+    "id": "kinder-dzhoj",
+    "categories": [
+      "desserts"
+    ],
+    "name": {
+      "uk": "Кіндер Джой",
+      "en": "Kinder Joy",
+      "pl": "Kinder Joy"
+    },
+    "ingredients": {
+      "uk": "Шоколадний бісквіт, какао, шоколадно-горіховий мус, кульки Nutella у хрусткій оболонці.",
+      "en": "Chocolate biscuit, cocoa, chocolate-nut mousse, Nutella balls in a crispy shell.",
+      "pl": "Biszkopt czekoladowy, kakao, mus czekoladowo-orzechowy, kulki Nutelli w chrupiącej skorupce."
+    },
+    "weightGrams": 120,
+    "price": 21900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/k/i/kinder_joy_listing.webp",
+    "slug": "kinder-dzhoj",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/k/i/kinder_joy.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/k/i/kinder_joy.webp"
+      ]
+    ]
+  }
+]

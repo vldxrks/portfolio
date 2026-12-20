@@ -1,0 +1,351 @@
+[
+  {
+    "id": "sous-ajoli",
+    "categories": [
+      "sauces"
+    ],
+    "name": {
+      "uk": "Соус Айолі",
+      "en": "Aioli sauce",
+      "pl": "Sos Aioli"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "weightGrams": 40,
+    "price": 2500,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/a/i/aioli_sauce_listing.webp",
+    "slug": "sous-ajoli",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/a/i/aioli_sauce.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/a/i/aioli_sauce.webp"
+      ]
+    ]
+  },
+  {
+    "id": "imbir-dopolnitel-no",
+    "categories": [
+      "sauces"
+    ],
+    "name": {
+      "uk": "Імбир",
+      "en": "Ginger",
+      "pl": "Imbir"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "weightGrams": 45,
+    "price": 1000,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/g/i/ginger_updated_photos_listing.webp",
+    "slug": "imbir-dopolnitel-no",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/g/i/ginger_updated_photos_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/g/i/ginger_updated_photos_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "soevyj-sous-dopolnitel-no",
+    "categories": [
+      "sauces"
+    ],
+    "name": {
+      "uk": "Соєвий соус",
+      "en": "Soy sauce",
+      "pl": "Sos sojowy"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "weightGrams": 40,
+    "price": 1000,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/o/soy_sauce_updated_photos_listing.webp",
+    "slug": "soevyj-sous-dopolnitel-no",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/o/soy_sauce_updated_photos_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/o/soy_sauce_updated_photos_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "vasabi-dopolnitel-no",
+    "categories": [
+      "sauces"
+    ],
+    "name": {
+      "uk": "Васабі",
+      "en": "Wasabi",
+      "pl": "Wasabi"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "weightGrams": 15,
+    "price": 700,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/w/a/wasabi_updated_photos_listing.webp",
+    "slug": "vasabi-dopolnitel-no",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/w/a/wasabi_updated_photos_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/w/a/wasabi_updated_photos_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "kimchi",
+    "categories": [
+      "sauces"
+    ],
+    "name": {
+      "uk": "Соус Кімчі",
+      "en": "Kimchi sauce",
+      "pl": "Sos kimchi"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "weightGrams": 50,
+    "price": 4500,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/3/-/3-100_28_.webp",
+    "slug": "kimchi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/3/-/3-100_29_.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/3/-/3-100_29_.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sous-kislo-solodkij",
+    "categories": [
+      "sauces"
+    ],
+    "name": {
+      "uk": "Соус Кисло-солодкий",
+      "en": "Sweet and sour sauce",
+      "pl": "Sos słodko-kwaśny"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "weightGrams": 50,
+    "price": 2900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/5/-/5-100_19__1.webp",
+    "slug": "sous-kislo-solodkij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/5/-/5-100_20__1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/5/-/5-100_20__1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sous-svit-chili",
+    "categories": [
+      "sauces"
+    ],
+    "name": {
+      "uk": "Соус Світ-чилі",
+      "en": "Sweet chili sauce",
+      "pl": "Słodki sos chili"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "weightGrams": 50,
+    "price": 2900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/1/2/12-100_7_.webp",
+    "slug": "sous-svit-chili",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/1/2/12-100_8__1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/1/2/12-100_8__1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sous-sirnij",
+    "categories": [
+      "sauces"
+    ],
+    "name": {
+      "uk": "Соус Сирний",
+      "en": "Cheese sauce",
+      "pl": "Sos serowy"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "weightGrams": 50,
+    "price": 3900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/8/-/8-100_12_.webp",
+    "slug": "sous-sirnij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/8/-/8-100_13_.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/8/-/8-100_13_.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sous-unagi",
+    "categories": [
+      "sauces"
+    ],
+    "name": {
+      "uk": "Соус Унагі",
+      "en": "Unagi sauce",
+      "pl": "Sos Unagi"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "weightGrams": 50,
+    "price": 2500,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/7/-/7-100_15_.webp",
+    "slug": "sous-unagi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/7/-/7-100_16_.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/7/-/7-100_16_.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sous-shriracha",
+    "categories": [
+      "sauces"
+    ],
+    "name": {
+      "uk": "Соус Шрірача",
+      "en": "Sriracha sauce",
+      "pl": "Sos Sriracha"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "weightGrams": 50,
+    "price": 5900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/9/-/9-100_12_.webp",
+    "slug": "sous-shriracha",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/9/-/9-100_13_.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/9/-/9-100_13_.webp"
+      ]
+    ]
+  },
+  {
+    "id": "ketchup",
+    "categories": [
+      "sauces"
+    ],
+    "name": {
+      "uk": "Кетчуп",
+      "en": "Ketchup",
+      "pl": "Keczup"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "weightGrams": 50,
+    "price": 2900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/6/-/6-100_17_.webp",
+    "slug": "ketchup",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/6/-/6-100_18_.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/6/-/6-100_18_.webp"
+      ]
+    ]
+  }
+]

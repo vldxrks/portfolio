@@ -1,0 +1,946 @@
+[
+  {
+    "id": "roll-spicy-salmon-with-sesame-kimchi",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол спайсі лосось в кунжуті кімчі",
+      "en": "Spicy salmon roll with kimchi sesame",
+      "pl": "Pikantna rolka z łososiem i sezamem kimchi"
+    },
+    "ingredients": {
+      "uk": "Кунжут кімчі, лосось, норі, огірок, рис японський, сир філадельфія, соус спайс, сурімі, тобіко, цибуля зелена",
+      "en": "Kimchi sesame, salmon, nori, cucumber, Japanese rice, Philadelphia cheese, spicy sauce, surimi, tobiko, spring onion",
+      "pl": "Sezamowe kimchi, łosoś, nori, ogórek, ryż japoński, serek Philadelphia, pikantny sos, surimi, tobiko, dymka"
+    },
+    "weightGrams": 270,
+    "pieces": 8,
+    "price": 25900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/roll_spicy_salmon_with_sesame_kimchi_listing.webp",
+    "slug": "roll-spicy-salmon-with-sesame-kimchi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/roll_spicy_salmon_with_sesame_kimchi.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/roll_spicy_salmon_with_sesame_kimchi.webp"
+      ]
+    ]
+  },
+  {
+    "id": "roll-philadelphia-roll-with-surimi",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол філадельфія з сурімі",
+      "en": "Philadelphia roll with surimi",
+      "pl": "Rolka filadelfijska z surimi"
+    },
+    "ingredients": {
+      "uk": "Лосось, норі, огірок, рис японський, сир філадельфія, соус унагі, сурімі",
+      "en": "Salmon, nori, cucumber, Japanese rice, Philadelphia cheese, unagi sauce, surimi",
+      "pl": "Łosoś, nori, ogórek, ryż japoński, serek Philadelphia, sos unagi, surimi"
+    },
+    "weightGrams": 280,
+    "pieces": 8,
+    "price": 28900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/roll_philadelphia_roll_with_surimi_listing.webp",
+    "slug": "roll-philadelphia-roll-with-surimi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/roll_philadelphia_roll_with_surimi.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/roll_philadelphia_roll_with_surimi.webp"
+      ]
+    ]
+  },
+  {
+    "id": "cheese-roll-with-shrimp-and-pear",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Чіз-рол з креветкою та грушею",
+      "en": "Cheese roll with shrimp and pear",
+      "pl": "Rolka serowa z krewetkami i gruszką"
+    },
+    "ingredients": {
+      "uk": "Груша, креветка відварена, норі, рис японський, рисові кульки, сир філадельфія, сир чеддер, соус унагі",
+      "en": "Pear, boiled shrimp, nori, Japanese rice, rice balls, Philadelphia cheese, cheddar cheese, unagi sauce",
+      "pl": "Gruszka, gotowana krewetka, nori, ryż japoński, kulki ryżowe, serek Philadelphia, ser cheddar, sos unagi"
+    },
+    "weightGrams": 250,
+    "pieces": 8,
+    "price": 20900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/h/cheese_roll_with_shrimp_and_pear_listing.webp",
+    "slug": "cheese-roll-with-shrimp-and-pear",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/h/cheese_roll_with_shrimp_and_pear.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/h/cheese_roll_with_shrimp_and_pear.webp"
+      ]
+    ]
+  },
+  {
+    "id": "roll-with-spicy-salmon-and-surimi",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол зі спайсі лососем та сурімі",
+      "en": "Roll with spicy salmon and surimi",
+      "pl": "Rolka z pikantnym łososiem i surimi"
+    },
+    "ingredients": {
+      "uk": "Авокадо, лосось, масаго, норі, рис японський, сир філадельфія, соус спайс, сурімі, тобіко",
+      "en": "Avocado, salmon, masago, nori, Japanese rice, Philadelphia cheese, spicy sauce, surimi, tobiko",
+      "pl": "Awokado, łosoś, masago, nori, ryż japoński, serek Philadelphia, pikantny sos, surimi, tobiko"
+    },
+    "weightGrams": 260,
+    "pieces": 8,
+    "price": 31900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/roll_with_spicy_salmon_and_surimi_listing.webp",
+    "slug": "roll-with-spicy-salmon-and-surimi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/roll_with_spicy_salmon_and_surimi.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/roll_with_spicy_salmon_and_surimi.webp"
+      ]
+    ]
+  },
+  {
+    "id": "roll-philadelphia-with-shrimp-and-pineapple",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Філадельфія з креветкою та ананасом",
+      "en": "Philadelphia roll with shrimp and pineapple",
+      "pl": "Rolka filadelfijska z krewetkami i ananasem"
+    },
+    "ingredients": {
+      "uk": "Ананас консервований, креветка відварена, лосось, норі, рис японський, сир філадельфія",
+      "en": "Canned pineapple, boiled shrimp, salmon, nori, Japanese rice, Philadelphia cheese",
+      "pl": "Ananas konserwowy, krewetki gotowane, łosoś, nori, ryż japoński, serek Philadelphia"
+    },
+    "weightGrams": 270,
+    "pieces": 8,
+    "price": 30900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/roll_philadelphia_with_shrimp_and_pineapple_listing.webp",
+    "slug": "roll-philadelphia-with-shrimp-and-pineapple",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/roll_philadelphia_with_shrimp_and_pineapple.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/roll_philadelphia_with_shrimp_and_pineapple.webp"
+      ]
+    ]
+  },
+  {
+    "id": "spicy-tuna-kimchi",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол зі спайсі тунцем та кунжутом кімчі",
+      "en": "Spicy tuna roll with kimchi sesame",
+      "pl": "Pikantna rolka z tuńczykiem i sezamem kimchi"
+    },
+    "ingredients": {
+      "uk": "Кунжут кімчі, норі, огірок, омлет тамаго, рис японський, сир філадельфія, соус спайс, тунець, цибуля зелена",
+      "en": "Kimchi sesame, nori, cucumber, tamago omelet, Japanese rice, Philadelphia cheese, spicy sauce, tuna, spring onion",
+      "pl": "Sezamowe kimchi, nori, ogórek, omlet tamago, ryż japoński, serek Philadelphia, pikantny sos, tuńczyk, dymka"
+    },
+    "weightGrams": 265,
+    "pieces": 8,
+    "price": 20900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/p/spicy_tuna_and_sesame_kimchi_roll_listing.webp",
+    "slug": "rol-zi-spajsi-tuncem-ta-kunzhutom-kimchi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/p/spicy_tuna_and_sesame_kimchi_roll.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/p/spicy_tuna_and_sesame_kimchi_roll.webp"
+      ]
+    ]
+  },
+  {
+    "id": "tempura-roll-with-shrimp-and-salmon",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Темпура рол з креветкою та лососем",
+      "en": "Tempura roll with shrimp and salmon",
+      "pl": "Rolka w tempurze z krewetkami i łososiem"
+    },
+    "ingredients": {
+      "uk": "Креветка відварена, лосось, меланж, норі, огірок, рис японський, сир філадельфія, соус унагі, сухарі панко, темпурне борошно",
+      "en": "Boiled shrimp, salmon, melange, nori, cucumber, Japanese rice, Philadelphia cheese, unagi sauce, panko breadcrumbs, tempura flour",
+      "pl": "Gotowana krewetka, łosoś, melanż, nori, ogórek, ryż japoński, serek Philadelphia, sos unagi, rolka tarta panko, mąka tempura"
+    },
+    "weightGrams": 290,
+    "pieces": 8,
+    "price": 26900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/t/e/tempura_roll_with_shrimp_and_salmon_listing.webp",
+    "slug": "tempura-roll-with-shrimp-and-salmon",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/t/e/tempura_roll_with_shrimp_and_salmon.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/t/e/tempura_roll_with_shrimp_and_salmon.webp"
+      ]
+    ]
+  },
+  {
+    "id": "cheese-roll-with-salmon-and-mango",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Чіз-рол з лососем та манго",
+      "en": "Cheese roll with salmon and mango",
+      "pl": "Rolka serowa z łososiem i mango"
+    },
+    "ingredients": {
+      "uk": "Лосось с/с, манго, норі, рис японський, рисові кульки, сир філадельфія, сир чеддер, соус унагі",
+      "en": "Salmon, mango, nori, Japanese rice, rice balls, Philadelphia cheese, cheddar cheese, unagi sauce",
+      "pl": "Łosoś, mango, nori, ryż japoński, kulki ryżowe, serek Philadelphia, ser cheddar, sos unagi"
+    },
+    "weightGrams": 250,
+    "pieces": 8,
+    "price": 24900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/h/cheese_roll_with_salmon_and_mango_listing.webp",
+    "slug": "cheese-roll-with-salmon-and-mango",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/h/cheese_roll_with_salmon_and_mango.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/h/cheese_roll_with_salmon_and_mango.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-futomaki-z-vugrem-v-tempuri",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Футомакі темпура з вугрем",
+      "en": "Futomaki tempura roll with eel",
+      "pl": "Futomaki rolka w tempurze z węgorzem"
+    },
+    "ingredients": {
+      "uk": "Борошно темпурне, вугор, масаго, норі, огірок, рис японський, сир філадельфія, соус спайс, соус унагі, сухарі панко, шиїтаке маринований, яйце",
+      "en": "Tempura flour, eel, masago, nori, cucumber, Japanese rice, Philadelphia cheese, spicy sauce, unagi sauce, panko breadcrumbs, marinated shiitake, egg",
+      "pl": "Mąka w tempurze, węgorz, masago, nori, ogórek, ryż japoński, serek Philadelphia, pikantny sos, sos unagi, rolka tarta panko, marynowane shiitake, jajko"
+    },
+    "weightGrams": 300,
+    "pieces": 8,
+    "price": 28900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/u/futomaki_tempura_roll_with_eel_listing.webp",
+    "slug": "rol-futomaki-z-vugrem-v-tempuri",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/u/futomaki_tempura_roll_with_eel.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/u/futomaki_tempura_roll_with_eel.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-zi-spajsi-vugrem-v-masago",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол зі спайсі вугрем в масаго",
+      "en": "Roll with spicy eel in masago",
+      "pl": "Rolka z pikantnym węgorzem w masago"
+    },
+    "ingredients": {
+      "uk": "Айсберг, вугор, масаго, норі, огірок, омлет, рис японський, сир філадельфія, соус спайс, соус унагі",
+      "en": "Iceberg, eel, masago, nori, cucumber, omelet, Japanese rice, Philadelphia cheese, spicy sauce, unagi sauce",
+      "pl": "Góra lodowa, węgorz, masago, nori, ogórek, omlet, ryż japoński, serek Philadelphia, pikantny sos, sos unagi"
+    },
+    "weightGrams": 280,
+    "pieces": 8,
+    "price": 29900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/p/spicy_eel_roll_in_masago_lsting.webp",
+    "slug": "rol-zi-spajsi-vugrem-v-masago",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/p/spicy_eel_roll_in_masago.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/p/spicy_eel_roll_in_masago.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-z-krevetkoju-avokado-ta-spajs-surimi",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол з креветкою, авокадо та сурімі",
+      "en": "Roll with shrimp, avocado and surimi",
+      "pl": "Rolka z krewetkami, awokado i surimi"
+    },
+    "ingredients": {
+      "uk": "Авокадо, креветка відварена, масаго, норі, рис японський, рисові кульки, сир філадельфія, соус спайс, соус-японський манго",
+      "en": "Avocado, boiled shrimp, masago, nori, Japanese rice, rice balls, Philadelphia cheese, spicy sauce, Japanese mango sauce",
+      "pl": "Awokado, gotowana krewetka, masago, nori, ryż japoński, kulki ryżowe, serek Philadelphia, pikantny sos, sos japońskie mango"
+    },
+    "weightGrams": 290,
+    "pieces": 8,
+    "price": 29900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/roll_with_shrimp_avocado_and_surimi_updated_photo_listing.webp",
+    "slug": "rol-z-krevetkoju-avokado-ta-spajs-surimi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/roll_with_shrimp_avocado_and_surimi_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/roll_with_shrimp_avocado_and_surimi_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-futomaki-z-lososem-ta-vugrem",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Футомакі з лососем, вугрем та чукою",
+      "en": "Salmon, eel and chuka futomaki",
+      "pl": "Futomaki z łososiem, węgorzem i chuką"
+    },
+    "ingredients": {
+      "uk": "Вугор, норі, рис японський, рисові кульки, сир філадельфія, соус унагі, соус-японський манго, філе лосося, чука",
+      "en": "Eel, nori, Japanese rice, rice balls, Philadelphia cheese, unagi sauce, Japanese mango sauce, salmon fillet, chuka",
+      "pl": "Węgorz, nori, ryż japoński, kulki ryżowe, serek Philadelphia, sos unagi, sos japońskie mango, filet z łososia, chuka"
+    },
+    "weightGrams": 260,
+    "pieces": 8,
+    "price": 29900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/u/futomaki_with_salmon_eel_and_chuka_updated_photo_listing.webp",
+    "slug": "rol-futomaki-z-lososem-ta-vugrem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/u/futomaki_with_salmon_eel_and_chuka_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/u/futomaki_with_salmon_eel_and_chuka_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-futomaki-z-lososem-v-tempuri",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Футомакі темпура з лососем",
+      "en": "Futomaki tempura roll with salmon",
+      "pl": "Futomaki rolka w tempurze z łososiem"
+    },
+    "ingredients": {
+      "uk": "Борошно темпурне, масаго, меланж, норі, огірок, олія рослинна, рис японський, сир філадельфія, соус унагі, сухарі панко, філе лосося",
+      "en": "Tempura flour, masago, melange, nori, cucumber, vegetable oil, Japanese rice, Philadelphia cheese, unagi sauce, panko breadcrumbs, salmon fillet",
+      "pl": "Mąka w tempurze, masago, melanż, nori, ogórek, olej roślinny, ryż japoński, serek Philadelphia, sos unagi, rolka tarta panko, filet z łososia"
+    },
+    "weightGrams": 255,
+    "pieces": 8,
+    "price": 28900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/u/futomaki_tempura_roll_with_salmon_listing.webp",
+    "slug": "rol-futomaki-z-lososem-v-tempuri",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/u/futomaki_tempura_roll_with_salmon.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/u/futomaki_tempura_roll_with_salmon.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-futomaki-z-surimi-v-tempuri",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Футомакі темпура з сурімі",
+      "en": "Futomaki tempura roll with surimi",
+      "pl": "Futomaki rolka w tempurze z surimi"
+    },
+    "ingredients": {
+      "uk": "Борошно темпурне, масаго, меланж, норі, олія рослинна, омлет, рис японський, сир філадельфія, соус манго, сурімі, сухарі панко",
+      "en": "Tempura flour, masago, melange, nori, vegetable oil, omelet, Japanese rice, Philadelphia cheese, mango sauce, surimi, panko breadcrumbs",
+      "pl": "Mąka tempura, masago, melanż, nori, olej roślinny, omlet, ryż japoński, serek Philadelphia, sos mango, surimi, rolka tarta panko"
+    },
+    "weightGrams": 260,
+    "pieces": 8,
+    "price": 20900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/roll_futomaki_tempura_with_surimi_listing.webp",
+    "slug": "rol-futomaki-z-surimi-v-tempuri",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/roll_futomaki_tempura_with_surimi.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/roll_futomaki_tempura_with_surimi.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-futomaki-z-tuncem-v-tempuri",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Темпура рол з тунцем",
+      "en": "Tempura roll with tuna",
+      "pl": "Rolka w tempurze z tuńczykiem"
+    },
+    "ingredients": {
+      "uk": "Борошно темпурне, меланж, норі, олія рослинна, рис японський, сир філадельфія, соус спайс, сухарі панко, такуан, тунець",
+      "en": "Tempura flour, melange, nori, vegetable oil, Japanese rice, Philadelphia cheese, spicy sauce, panko breadcrumbs, takuan, tuna",
+      "pl": "Mąka tempura, melanż, nori, olej roślinny, ryż japoński, serek Philadelphia, pikantny sos, rolka tarta panko, takuan, tuńczyk"
+    },
+    "weightGrams": 255,
+    "pieces": 8,
+    "price": 20900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/t/e/tempura_roll_with_tuna_listing.webp",
+    "slug": "rol-futomaki-z-tuncem-v-tempuri",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/t/e/tempura_roll_with_tuna.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/t/e/tempura_roll_with_tuna.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-futomaki-z-grebincem",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Футомакі з ніжним гребінцем",
+      "en": "Scallop futomaki",
+      "pl": "Futomaki z przegrzebkiem"
+    },
+    "ingredients": {
+      "uk": "Авокадо, гребінець, майонез японський, норі, огірок, рис японський, соус спайс, сурімі, тобіко",
+      "en": "Avocado, scallop, Japanese mayonnaise, nori, cucumber, Japanese rice, spicy sauce, surimi, tobiko",
+      "pl": "Awokado, przegrzebek, majonez japoński, nori, ogórek, ryż japoński, pikantny sos, surimi, tobiko"
+    },
+    "weightGrams": 235,
+    "pieces": 8,
+    "price": 33900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/u/futomaki_roll_with_tender_scallops_listing.webp",
+    "slug": "rol-futomaki-z-grebincem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/u/futomaki_roll_with_tender_scallops.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/u/futomaki_roll_with_tender_scallops.webp"
+      ]
+    ]
+  },
+  {
+    "id": "filadel-fija-klasichna-z-lososem-ta-krevetkoju",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол філадельфія з лососем та креветкою",
+      "en": "Philadelphia roll with salmon and shrimp",
+      "pl": "Rolka Philadelphia z łososiem i krewetkami"
+    },
+    "ingredients": {
+      "uk": "Креветка тигрова, лосось, норі, огірок, рис японський, сир філадельфія",
+      "en": "Tiger shrimp, salmon, nori, cucumber, Japanese rice, Philadelphia cheese",
+      "pl": "Krewetki tygrysie, łosoś, nori, ogórek, ryż japoński, serek Philadelphia"
+    },
+    "weightGrams": 255,
+    "pieces": 8,
+    "price": 26900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/h/philadelphia_classic_roll_with_salmon_and_shrimp_listing.webp",
+    "slug": "filadel-fija-klasichna-z-lososem-ta-krevetkoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/h/philadelphia_classic_roll_with_salmon_and_shrimp.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/h/philadelphia_classic_roll_with_salmon_and_shrimp.webp"
+      ]
+    ]
+  },
+  {
+    "id": "roll-filadel-fija-mini",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Філадельфія",
+      "en": "Philadelphia roll",
+      "pl": "Rolka Philadelphia"
+    },
+    "ingredients": {
+      "uk": "Лосось/слабосолоний лосось, норі, огірок, рис японський, сир філадельфія",
+      "en": "Salmon/lightly salted salmon, nori, cucumber, Japanese rice, Philadelphia cheese",
+      "pl": "Łosoś/łosoś lekko solony, nori, ogórek, ryż japoński, serek Philadelphia"
+    },
+    "weightGrams": 260,
+    "pieces": 8,
+    "price": 25900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/p/h/philadelphia_roll_classic_update_listing.jpg",
+    "slug": "roll-filadel-fija-mini",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/h/philadelphia_roll_classic_update.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/h/philadelphia_roll_classic_update.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-filadel-fija-klasichna-z-vugrem",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол філадельфія з вугрем",
+      "en": "Philadelphia roll with eel",
+      "pl": "Rolka Filadelfia z węgorzem"
+    },
+    "ingredients": {
+      "uk": "Вугор, норі, огірок, рис японський, сир філадельфія, соус унагі",
+      "en": "Eel, nori, cucumber, Japanese rice, Philadelphia cheese, unagi sauce",
+      "pl": "Węgorz, nori, ogórek, ryż japoński, serek Philadelphia, sos unagi"
+    },
+    "weightGrams": 260,
+    "pieces": 8,
+    "price": 30900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/h/philadelphia_classic_roll_with_eel_listing.webp",
+    "slug": "rol-filadel-fija-klasichna-z-vugrem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/h/philadelphia_classic_roll_with_eel_kartka_tovary.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/h/philadelphia_classic_roll_with_eel_kartka_tovary.webp"
+      ]
+    ]
+  },
+  {
+    "id": "zapechennyj-roll-s-krevetkoj",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Запечений рол з креветкою",
+      "en": "Baked roll with shrimp",
+      "pl": "Pieczona rolka z krewetkami"
+    },
+    "ingredients": {
+      "uk": "Айсберг, запечений чеддер, креветка тигрова, майонез, масаго, норі, огірок, рис японський, соус шрірача, філадельфія",
+      "en": "Iceberg, baked cheddar, tiger shrimp, mayonnaise, masago, nori, cucumber, Japanese rice, sriracha sauce, Philadelphia",
+      "pl": "Góra lodowa, pieczony cheddar, krewetki tygrysie, majonez, masago, nori, ogórek, ryż japoński, sos sriracha, Filadelfia"
+    },
+    "weightGrams": 300,
+    "pieces": 8,
+    "price": 32900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/b/a/baked_with_shrimp_spicy_updated_photo_listing.png",
+    "slug": "zapechennyj-roll-s-krevetkoj",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/b/a/baked_with_shrimp_spicy_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/b/a/baked_with_shrimp_spicy_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-filadel-fija-klasichna-z-krevetkoju",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Філадельфія з креветкою",
+      "en": "Philadelphia roll with shrimp",
+      "pl": "Rolka filadelfijska z krewetkami"
+    },
+    "ingredients": {
+      "uk": "Норі, огірок, рис японський, сир філадельфія, соус манго, тигрова креветка",
+      "en": "Nori, cucumber, Japanese rice, Philadelphia cheese, mango sauce, tiger shrimp",
+      "pl": "Nori, ogórek, ryż japoński, serek Philadelphia, sos mango, krewetki tygrysie"
+    },
+    "weightGrams": 260,
+    "pieces": 8,
+    "price": 24900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/h/philadelphia_roll_with_prawns_updated_listing.webp",
+    "slug": "rol-filadel-fija-klasichna-z-krevetkoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/h/philadelphia_roll_with_prawns_updated.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/h/philadelphia_roll_with_prawns_updated.webp"
+      ]
+    ]
+  },
+  {
+    "id": "zapechenij-rol-z-tuncem-i-unagi-sousom-1",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Запечений рол з вугром і унагі соусом",
+      "en": "Baked roll with eel and unagi sauce",
+      "pl": "Pieczona rolka z węgorzem i sosem unagi"
+    },
+    "ingredients": {
+      "uk": "Вугор, норі, огірок, рис японський, сир філадельфія, сирна шапка, соус унагі, сухарі панко крашені",
+      "en": "Eel, nori, cucumber, Japanese rice, Philadelphia cheese, cheese cap, unagi sauce, colored panko breadcrumbs",
+      "pl": "Węgorz, nori, ogórek, ryż japoński, serek Philadelphia, sernik cap, sos unagi, kolorowa rolka panko"
+    },
+    "weightGrams": 280,
+    "pieces": 8,
+    "price": 28900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/b/a/baked_roll_with_eel_and_unagi_sauce_updated_photo_listing_1.webp",
+    "slug": "zapechenij-rol-z-tuncem-i-unagi-sousom-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/b/a/baked_roll_with_eel_and_unagi_sauce_updated_photo_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/b/a/baked_roll_with_eel_and_unagi_sauce_updated_photo_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "roll-filadel-fija",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Філадельфія з авокадо",
+      "en": "Philadelphia roll with avocado",
+      "pl": "Rolka filadelfijska z awokado"
+    },
+    "ingredients": {
+      "uk": "Авокадо, лосось, норі, огірок, рис японський, сир філадельфія, тобико",
+      "en": "Avocado, salmon, nori, cucumber, Japanese rice, Philadelphia cheese, tobiko",
+      "pl": "Awokado, łosoś, nori, ogórek, ryż japoński, serek Philadelphia, tobiko"
+    },
+    "weightGrams": 290,
+    "pieces": 8,
+    "price": 31900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/h/philadelphia_roll_with_avocado_update_listing.webp",
+    "slug": "roll-filadel-fija",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/h/philadelphia_roll_with_avocado_update.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/h/philadelphia_roll_with_avocado_update.webp"
+      ]
+    ]
+  },
+  {
+    "id": "zapechenij-rol-z-tuncem-i-unagi-sousom",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Запечений рол з тунцем і соусом унагі",
+      "en": "Baked roll with tuna and unagi sauce",
+      "pl": "Pieczona rolka z tuńczykiem i sosem unagi"
+    },
+    "ingredients": {
+      "uk": "Майонез, норі, огірок, рис японський, салат айсберг, сир філадельфія, соус унагі, сухарі панко, тунець, чедер",
+      "en": "Mayonnaise, nori, cucumber, Japanese rice, iceberg lettuce, Philadelphia cheese, unagi sauce, panko breadcrumbs, tuna, cheddar",
+      "pl": "Majonez, nori, ogórek, ryż japoński, sałata lodowa, serek Philadelphia, sos unagi, rolka tarta panko, tuńczyk, cheddar"
+    },
+    "weightGrams": 280,
+    "pieces": 8,
+    "price": 23900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/b/a/baked_roll_with_eel_and_unagi_sauce_updated_photo_listing_1_1.webp",
+    "slug": "zapechenij-rol-z-tuncem-i-unagi-sousom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/b/a/baked_roll_with_eel_and_unagi_sauce_updated_photo_1_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/b/a/baked_roll_with_eel_and_unagi_sauce_updated_photo_1_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "zapechennyj-roll-so-snezhnym-krabom",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Запечений рол зі сніжним крабом",
+      "en": "Baked roll with snow crab",
+      "pl": "Pieczona rolka z krabem śnieżnym"
+    },
+    "ingredients": {
+      "uk": "Айсберг, запечений чеддер, майонез, масаго, норі, огірок, рис японський, соус унагі, соус шрірача, сурімі, філадельфія",
+      "en": "Iceberg, baked cheddar, mayonnaise, masago, nori, cucumber, Japanese rice, unagi sauce, sriracha sauce, surimi, Philadelphia",
+      "pl": "Góra lodowa, pieczony cheddar, majonez, masago, nori, ogórek, ryż japoński, sos unagi, sos sriracha, surimi, Filadelfia"
+    },
+    "weightGrams": 315,
+    "pieces": 8,
+    "price": 30900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/b/a/baked_with_crab_spicy_updated_photo_listing.png",
+    "slug": "zapechennyj-roll-so-snezhnym-krabom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/b/a/baked_with_crab_spicy_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/b/a/baked_with_crab_spicy_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-filadel-fija-klasichna-z-lososem-i-tuncem",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Філадельфія з лососем і тунцем",
+      "en": "Philadelphia roll with salmon and tuna",
+      "pl": "Rolka filadelfijska z łososiem i tuńczykiem"
+    },
+    "ingredients": {
+      "uk": "Лосось, норі, огірок, рис японський, сир філадельфія, соус унагі, тунець",
+      "en": "Salmon, nori, cucumber, Japanese rice, Philadelphia cheese, unagi sauce, tuna",
+      "pl": "Łosoś, nori, ogórek, ryż japoński, serek Philadelphia, sos unagi, tuńczyk"
+    },
+    "weightGrams": 260,
+    "pieces": 8,
+    "price": 25900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/h/philadelphia_roll_classic_with_salmon_and_tuna_listing.webp",
+    "slug": "rol-filadel-fija-klasichna-z-lososem-i-tuncem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/h/philadelphia_classic_roll_with_salmon_and_tuna.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/h/philadelphia_classic_roll_with_salmon_and_tuna.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-filadel-fija-klasichna-50-50-zi-s-s-lososem",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Філадельфія 50/50 зі с/с лососем",
+      "en": "Philadelphia 50/50 roll with lightly salted salmon",
+      "pl": "Rolka Philadelphia 50/50 z lekko solonym łososiem"
+    },
+    "ingredients": {
+      "uk": "Лосось, норі, огірок, рис японський, сир філадельфія, слабосолоний лосось",
+      "en": "Salmon, nori, cucumber, Japanese rice, Philadelphia cheese, lightly salted salmon",
+      "pl": "Łosoś, nori, ogórek, ryż japoński, serek Philadelphia, łosoś lekko solony"
+    },
+    "weightGrams": 260,
+    "pieces": 8,
+    "price": 26900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/h/philadelphia_roll_classic_5050_with_ss_salmon_uptade_listing.webp",
+    "slug": "rol-filadel-fija-klasichna-50-50-zi-s-s-lososem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/h/philadelphia_roll_classic_5050_with_ss_salmon_uptade.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/h/philadelphia_roll_classic_5050_with_ss_salmon_uptade.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-filadel-fija-klasichna-z-vugrem-ta-lososem",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Філадельфія з вугром та лососем",
+      "en": "Philadelphia roll with eel and salmon",
+      "pl": "Rolka filadelfijska z węgorzem i łososiem"
+    },
+    "ingredients": {
+      "uk": "Вугор, кунжут кімчі, лосось, норі, огірок, рис японський, сир філадельфія, соус унагі",
+      "en": "Eel, kimchi sesame, salmon, nori, cucumber, Japanese rice, Philadelphia cheese, unagi sauce",
+      "pl": "Węgorz, sezam kimchi, łosoś, nori, ogórek, ryż japoński, serek Philadelphia, sos unagi"
+    },
+    "weightGrams": 265,
+    "pieces": 8,
+    "price": 27900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/h/philadelphia_classic_roll_with_eel_and_salmon_listing.webp",
+    "slug": "rol-filadel-fija-klasichna-z-vugrem-ta-lososem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/h/philadelphia_classic_roll_with_eel_and_salmon.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/h/philadelphia_classic_roll_with_eel_and_salmon.webp"
+      ]
+    ]
+  },
+  {
+    "id": "zapechennyj-roll-s-lososem",
+    "categories": [
+      "rolls"
+    ],
+    "name": {
+      "uk": "Запечений рол з лососем",
+      "en": "Baked roll with salmon",
+      "pl": "Pieczona rolka z łososiem"
+    },
+    "ingredients": {
+      "uk": "Айсберг, запечений чеддер, лосось, майонез, масаго, норі, огірок, рис японський, соус шрірача, філадельфія",
+      "en": "Iceberg, baked cheddar, salmon, mayonnaise, masago, nori, cucumber, Japanese rice, sriracha sauce, Philadelphia",
+      "pl": "Góra lodowa, pieczony cheddar, łosoś, majonez, masago, nori, ogórek, ryż japoński, sos sriracha, Filadelfia"
+    },
+    "weightGrams": 315,
+    "pieces": 8,
+    "price": 35900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/b/a/baked_with_salmon_spicy_updated_photo_listing.png",
+    "slug": "zapechennyj-roll-s-lososem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/b/a/baked_with_salmon_spicy_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/b/a/baked_with_salmon_spicy_updated_photo.webp"
+      ]
+    ]
+  }
+]

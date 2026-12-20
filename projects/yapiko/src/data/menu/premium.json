@@ -1,0 +1,776 @@
+[
+  {
+    "id": "premium-baked-roll-with-shrimp-and-pear",
+    "categories": [
+      "premium",
+      "rolls",
+      "new"
+    ],
+    "name": {
+      "uk": "Premium запечений рол з креветкою та грушею",
+      "en": "Baked premium roll with prawn and pear",
+      "pl": "Pieczona rolka premium z krewetkami i gruszką"
+    },
+    "ingredients": {
+      "uk": "Ікра масаго, груша, креветка відварена, майонез, норі, рис японський, сир філадельфія, сир чеддер, соус унагі, шиїтаке маринований",
+      "en": "Masago caviar, pear, boiled shrimp, mayonnaise, nori, Japanese rice, Philadelphia cheese, cheddar cheese, unagi sauce, marinated shiitake",
+      "pl": "Kawior masago, gruszka, gotowana krewetka, majonez, nori, ryż japoński, serek Philadelphia, ser cheddar, sos unagi, marynowane shiitake"
+    },
+    "weightGrams": 370,
+    "pieces": 8,
+    "price": 35900,
+    "tags": [
+      "Новинка",
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/r/premium_baked_roll_with_shrimp_and_pear_listing.webp",
+    "slug": "premium-baked-roll-with-shrimp-and-pear",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/r/premium_baked_roll_with_shrimp_and_pear.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/r/premium_baked_roll_with_shrimp_and_pear.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-roll-with-tuna-shiitake-and-salmon",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол з тунцем, шиїтаке та лососем",
+      "en": "Premium roll with tuna, shiitake and salmon",
+      "pl": "Rolka premium z tuńczykiem, shiitake i łososiem"
+    },
+    "ingredients": {
+      "uk": "Авокадо, лосось, норі, рис японський, сир філадельфія, соус спайс, соус унагі, тунець, шиїтаке маринований",
+      "en": "Avocado, salmon, nori, Japanese rice, Philadelphia cheese, spicy sauce, unagi sauce, tuna, marinated shiitake",
+      "pl": "Awokado, łosoś, nori, ryż japoński, serek Philadelphia, pikantny sos, sos unagi, tuńczyk, marynowane shiitake"
+    },
+    "weightGrams": 370,
+    "pieces": 8,
+    "price": 39900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/r/premium_roll_with_tuna_shiitake_and_salmon_listing.webp",
+    "slug": "premium-roll-with-tuna-shiitake-and-salmon",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/r/premium_roll_with_tuna_shiitake_and_salmon.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/r/premium_roll_with_tuna_shiitake_and_salmon.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-rol-z-grebincem-ta-lososem",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол з гребінцем та лососем",
+      "en": "Premium roll with scallop and salmon",
+      "pl": "Rolka premium z przegrzebkiem i łososiem"
+    },
+    "ingredients": {
+      "uk": "Ікра тобіко, авокадо, гребінець, лосось с/с, масаго, норі, рис японський, сир філадельфія, соус спайс",
+      "en": "Tobiko caviar, avocado, scallop, salmon with salt, masago, nori, Japanese rice, Philadelphia cheese, spicy sauce",
+      "pl": "Kawior tobiko, awokado, przegrzebek, łosoś z solą, masago, nori, ryż japoński, serek Philadelphia, pikantny sos"
+    },
+    "weightGrams": 280,
+    "pieces": 8,
+    "price": 42900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/r/premium_scallop_and_salmon_roll_listing.webp",
+    "slug": "premium-rol-z-grebincem-ta-lososem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/r/premium_scallop_and_salmon_roll.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/r/premium_scallop_and_salmon_roll.webp"
+      ]
+    ]
+  },
+  {
+    "id": "salmon-chuka-roll",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол з лососем, чукою та креветками",
+      "en": "Premium roll with salmon, chuka and shrimps",
+      "pl": "Rolka premium z łososiem, czuką i krewetkami"
+    },
+    "ingredients": {
+      "uk": "Авокадо, креветка відварена, лосось, норі, японський рис, рисові кульки, сир філадельфія, соус манго, чука",
+      "en": "Avocado, boiled shrimp, salmon, nori, Japanese rice, rice balls, Philadelphia cheese, mango sauce, chuka",
+      "pl": "Awokado, gotowana krewetka, łosoś, nori, ryż japoński, kulki ryżowe, serek Philadelphia, sos mango, chuka"
+    },
+    "weightGrams": 350,
+    "pieces": 8,
+    "price": 46900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/r/premium-roll_with_salmon_chuka_and_shrimp_listing.webp",
+    "slug": "premium-roll-with-salmon-chuka-and-shrimp",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/r/premium-roll_with_salmon_chuka_and_shrimp.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/r/premium-roll_with_salmon_chuka_and_shrimp.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-roll-with-shrimp-eel-and-salmon",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол з креветкою, вугрем та лососем",
+      "en": "Premium roll with shrimp, eel and salmon",
+      "pl": "Rolka premium z krewetkami, węgorzem i łososiem"
+    },
+    "ingredients": {
+      "uk": "Вугор, креветка, кунжут кімчі, лосось с/с, норі, огірок, рис японський, сир філадельфія, соус унагі, сурімі",
+      "en": "Eel, shrimp, kimchi sesame, salmon, nori, cucumber, Japanese rice, Philadelphia cheese, unagi sauce, surimi",
+      "pl": "Węgorz, krewetka, sezam kimchi, łosoś, nori, ogórek, ryż japoński, serek Philadelphia, sos unagi, surimi"
+    },
+    "weightGrams": 310,
+    "pieces": 8,
+    "price": 39900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/r/premium_roll_with_shrimp_eel_and_salmon_listing.webp",
+    "slug": "premium-roll-with-shrimp-eel-and-salmon",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/r/premium_roll_with_shrimp_eel_and_salmon.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/r/premium_roll_with_shrimp_eel_and_salmon.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-mix-roll-with-shrimp-and-tuna",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-мікс рол з креветкою та тунцем",
+      "en": "Premium mix roll with shrimp and tuna",
+      "pl": "Rolka premium mix z krewetkami i tuńczykiem"
+    },
+    "ingredients": {
+      "uk": "Айсберг, креветка відварена, лосось, масаго, норі, рис японський, рисові кульки, сир філадельфія, соус спайс, соус унагі, сурімі, тунець",
+      "en": "Iceberg, boiled shrimp, salmon, masago, nori, Japanese rice, rice balls, Philadelphia cheese, spicy sauce, unagi sauce, surimi, tuna",
+      "pl": "Góra lodowa, gotowana krewetka, łosoś, masago, nori, ryż japoński, kulki ryżowe, serek Philadelphia, pikantny sos, sos unagi, surimi, tuńczyk"
+    },
+    "weightGrams": 340,
+    "pieces": 8,
+    "price": 37900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_mix_roll_with_shrimp_and_tuna_listing.webp",
+    "slug": "premium-mix-roll-with-shrimp-and-tuna",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_mix_roll_with_shrimp_and_tuna.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_mix_roll_with_shrimp_and_tuna.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-mix-roll-with-salmon-and-tuna",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-мікс рол з лососем та тунцем",
+      "en": "Premium mix roll with salmon and tuna",
+      "pl": "Rolka premium mix z łososiem i tuńczykiem"
+    },
+    "ingredients": {
+      "uk": "Айсберг, креветка відварена, лосось, норі, огірок, рис японський, сир філадельфія, соус-японський манго, тобіко, тунець, шиїтаке маринований",
+      "en": "Iceberg, boiled shrimp, salmon, nori, cucumber, Japanese rice, Philadelphia cheese, Japanese mango sauce, tobiko, tuna, marinated shiitake",
+      "pl": "Góra lodowa, gotowana krewetka, łosoś, nori, ogórek, ryż japoński, serek Philadelphia, japoński sos mango, tobiko, tuńczyk, marynowane shiitake"
+    },
+    "weightGrams": 355,
+    "pieces": 8,
+    "price": 41900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_mix_roll_with_salmon_and_tuna_updated_photo_listing.webp",
+    "slug": "premium-mix-roll-with-salmon-and-tuna",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_mix_roll_with_salmon_and_tuna_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_mix_roll_with_salmon_and_tuna_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "philadelphia-premium-roll-with-eel-and-mango",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Філадельфія-Premium з вугрем та манго",
+      "en": "Premium Philadelphia roll with eel and mango",
+      "pl": "Rolka premium Philadelphia z węgorzem i mango"
+    },
+    "ingredients": {
+      "uk": "Авокадо, вугор, креветка відварена, манго, норі, рис японський, сир філадельфія, соус унагі, тобіко",
+      "en": "Avocado, eel, boiled shrimp, mango, nori, Japanese rice, Philadelphia cheese, unagi sauce, tobiko",
+      "pl": "Awokado, węgorz, gotowana krewetka, mango, nori, ryż japoński, serek Philadelphia, sos unagi, tobiko"
+    },
+    "weightGrams": 325,
+    "pieces": 8,
+    "price": 44900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/h/philadelphia_royal_with_eel_and_mango_listing.webp",
+    "slug": "philadelphia-premium-roll-with-eel-and-mango",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/h/philadelphia_royal_with_eel_and_mango.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/h/philadelphia_royal_with_eel_and_mango.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-roll-sieke-max",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол сяке макс",
+      "en": "Sake Max premium roll",
+      "pl": "Rolka premium Sake Max"
+    },
+    "ingredients": {
+      "uk": "Лосось, лосось філе, норі, рис японський, сир філадельфія",
+      "en": "Salmon, salmon fillet, nori, Japanese rice, Philadelphia cheese",
+      "pl": "Łosoś, filet z łososia, nori, ryż japoński, serek Philadelphia"
+    },
+    "weightGrams": 330,
+    "pieces": 8,
+    "price": 48900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_roll_syake_max_listing.webp",
+    "slug": "premium-roll-sieke-max",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_roll_syake_max.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_roll_syake_max.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-california-roll-with-salmon-and-shrimp",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол Каліфорнія з лососем та креветкою",
+      "en": "Premium California roll with salmon and shrimp",
+      "pl": "Premium California rolka z łososiem i krewetkami"
+    },
+    "ingredients": {
+      "uk": "Авокадо, креветка, лосось, норі, рис японський, сир філадельфія, тобіко",
+      "en": "Avocado, shrimp, salmon, nori, Japanese rice, Philadelphia cheese, tobiko",
+      "pl": "Awokado, krewetki, łosoś, nori, ryż japoński, serek Philadelphia, tobiko"
+    },
+    "weightGrams": 275,
+    "pieces": 8,
+    "price": 40900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/a/california_royal_roll_with_salmon_and_shrimp_updated_listing_1.webp",
+    "slug": "premium-california-roll-with-salmon-and-shrimp",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/a/california_royal_roll_with_salmon_and_shrimp_updated.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/a/california_royal_roll_with_salmon_and_shrimp_updated.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-roll-with-salmon-and-eel",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол з лососем та вугрем",
+      "en": "Premium roll with salmon and eel",
+      "pl": "Rolka premium z łososiem i węgorzem"
+    },
+    "ingredients": {
+      "uk": "Вугор, лосось, масаго, норі, огірок, омлет, рис японський, сир філадельфія, соус унагі, соус-японський манго",
+      "en": "Eel, salmon, masago, nori, cucumber, omelet, Japanese rice, Philadelphia cheese, unagi sauce, Japanese mango sauce",
+      "pl": "Węgorz, łosoś, masago, nori, ogórek, omlet, ryż japoński, serek Philadelphia, sos unagi, sos japońskie mango"
+    },
+    "weightGrams": 365,
+    "pieces": 8,
+    "price": 48900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_roll_with_salmon_and_eel_updated_photo_listing.webp",
+    "slug": "premium-roll-with-salmon-and-eel",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_roll_with_salmon_and_eel_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_roll_with_salmon_and_eel_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-roll-with-shrimp-and-salmon",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол з креветкою та лососем",
+      "en": "Premium roll with shrimp and salmon",
+      "pl": "Rolka premium z krewetkami i łososiem"
+    },
+    "ingredients": {
+      "uk": "Авокадо, креветка тигрова, кунжут кімчі, лосось, норі, огірок, рис японський, сир філадельфія, соус унагі",
+      "en": "Avocado, tiger shrimp, kimchi sesame, salmon, nori, cucumber, Japanese rice, Philadelphia cheese, unagi sauce",
+      "pl": "Awokado, krewetki tygrysie, sezamem kimchi, łosoś, nori, ogórek, ryż japoński, serek Philadelphia, sos unagi"
+    },
+    "weightGrams": 310,
+    "pieces": 8,
+    "price": 36900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_roll_with_shrimp_and_salmon_listing_1.webp",
+    "slug": "premium-roll-with-shrimp-and-salmon",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_roll_with_shrimp_and_salmon_kartka_tovara_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_roll_with_shrimp_and_salmon_kartka_tovara_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-roll-california-twist",
+    "categories": [
+      "premium",
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол Каліфорнія твіст",
+      "en": "California Twist premium roll",
+      "pl": "Rolka premium California Twist"
+    },
+    "ingredients": {
+      "uk": "Ікра тобіко, креветка, лосось, норі, огірок, рис японський, тунець",
+      "en": "Tobiko caviar, shrimp, salmon, nori, cucumber, Japanese rice, tuna",
+      "pl": "Kawior tobiko, krewetki, łosoś, nori, ogórek, ryż japoński, tuńczyk"
+    },
+    "weightGrams": 305,
+    "pieces": 8,
+    "price": 46900,
+    "tags": [
+      "Традиційний",
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_roll_california_twist_new_photo_listing.webp",
+    "slug": "premium-roll-california-twist",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_roll_california_twist_new_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_roll_california_twist_new_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-philadelphia-roll-with-avocado",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол Філадельфія з авокадо",
+      "en": "Premium Philadelphia roll with avocado",
+      "pl": "Rolka premium Philadelphia z awokado"
+    },
+    "ingredients": {
+      "uk": "Авокадо, лосось, норі, огірок, рис японський, сир філадельфія",
+      "en": "Avocado, salmon, nori, cucumber, Japanese rice, Philadelphia cheese",
+      "pl": "Awokado, łosoś, nori, ogórek, ryż japoński, serek Philadelphia"
+    },
+    "weightGrams": 350,
+    "pieces": 8,
+    "price": 43900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/_/1/_1-100_5_.webp",
+    "slug": "premium-philadelphia-roll-with-avocado",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_roll_philadelphia_with_avocado.jpg.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_roll_philadelphia_with_avocado.jpg.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-roll-with-shrimp-and-mango",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол з креветкою і манго",
+      "en": "Premium roll with shrimp and mango",
+      "pl": "Rolka premium z krewetkami i mango"
+    },
+    "ingredients": {
+      "uk": "Креветка, креветка тигрова, мікрогрін, манго свіжий, норі, рис японський, рисові кульки, сир філадельфія, соус-японський манго, сурімі",
+      "en": "Shrimp, tiger shrimp, microgreens, fresh mango, nori, Japanese rice, rice balls, Philadelphia cheese, Japanese mango sauce, surimi",
+      "pl": "Krewetki, krewetki tygrysie, mikroliście, świeże mango, nori, ryż japoński, kulki ryżowe, serek Philadelphia, sos japońskie mango, surimi"
+    },
+    "weightGrams": 300,
+    "pieces": 8,
+    "price": 30900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_roll_with_shrimp_and_mango_updated_photo_listing.webp",
+    "slug": "premium-roll-with-shrimp-and-mango",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_roll_with_shrimp_and_mango_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_roll_with_shrimp_and_mango_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-spicy-shrimp-roll",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол спайсі креветка",
+      "en": "Spicy prawn premium roll",
+      "pl": "Pikantna rolka premium z krewetkami"
+    },
+    "ingredients": {
+      "uk": "Філадельфія, креветка тигрова, норі, огірок, омлет, рис японський, соус спайс, тобіко",
+      "en": "Philadelphia, tiger shrimp, nori, cucumber, omelet, Japanese rice, spicy sauce, tobiko",
+      "pl": "Filadelfia, krewetki tygrysie, nori, ogórek, omlet, ryż japoński, pikantny sos, tobiko"
+    },
+    "weightGrams": 310,
+    "pieces": 8,
+    "price": 40900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_roll_spicy_shrimp_listing.webp",
+    "slug": "premium-spicy-shrimp-roll",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_roll_spicy_shrimp.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_roll_spicy_shrimp.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-mix-roll-with-salmon-and-tuna-1-2",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-мікс рол з лососем та тунцем 1/2",
+      "en": "Premium mix roll with salmon and tuna (half portion)",
+      "pl": "Rolka premium mix z łososiem i tuńczykiem (pół porcji)"
+    },
+    "ingredients": {
+      "uk": "Айсберг, креветка відварена, лосось, норі, огірок, рис японський, сир філадельфія, соус-японський манго, тобіко, тунець, шиїтаке маринований",
+      "en": "Iceberg, boiled shrimp, salmon, nori, cucumber, Japanese rice, Philadelphia cheese, Japanese mango sauce, tobiko, tuna, marinated shiitake",
+      "pl": "Góra lodowa, gotowana krewetka, łosoś, nori, ogórek, ryż japoński, serek Philadelphia, japoński sos mango, tobiko, tuńczyk, marynowane shiitake"
+    },
+    "weightGrams": 170,
+    "pieces": 4,
+    "price": 22900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_mix_roll_with_salmon_and_tuna_4_pcs_updated_photo_listing.webp",
+    "slug": "premium-mix-roll-with-salmon-and-tuna-1-2",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_mix_roll_with_salmon_and_tuna_4_pcs_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_mix_roll_with_salmon_and_tuna_4_pcs_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-california-roll-with-salmon-and-shrimp-1-2",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол Каліфорнія з лососем та креветкою 1/2",
+      "en": "Premium California roll with salmon and shrimp (half portion)",
+      "pl": "Premium California rolka z łososiem i krewetkami (pół porcji)"
+    },
+    "ingredients": {
+      "uk": "Авокадо, креветка, лосось, норі, рис японський, сир філадельфія, тобіко",
+      "en": "Avocado, shrimp, salmon, nori, Japanese rice, Philadelphia cheese, tobiko",
+      "pl": "Awokado, krewetki, łosoś, nori, ryż japoński, serek Philadelphia, tobiko"
+    },
+    "weightGrams": 150,
+    "pieces": 4,
+    "price": 22900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_california_roll_with_salmon_and_shrimp_4_pcs_listing.webp",
+    "slug": "premium-california-roll-with-salmon-and-shrimp-1-2",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_california_roll_with_salmon_and_shrimp_4_pcs.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_california_roll_with_salmon_and_shrimp_4_pcs.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-mix-roll-with-shrimp-and-tuna-1-2",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-мікс рол з креветкою та тунцем 1/2",
+      "en": "Premium mix roll with shrimp and tuna (half portion)",
+      "pl": "Rolka premium mix z krewetkami i tuńczykiem (pół porcji)"
+    },
+    "ingredients": {
+      "uk": "Айсберг, креветка відварена, лосось, масаго, норі, рис японський, рисові кульки, сир філадельфія, соус спайс, соус унагі, сурімі, тунець",
+      "en": "Iceberg, boiled shrimp, salmon, masago, nori, Japanese rice, rice balls, Philadelphia cheese, spicy sauce, unagi sauce, surimi, tuna",
+      "pl": "Góra lodowa, gotowana krewetka, łosoś, masago, nori, ryż japoński, kulki ryżowe, serek Philadelphia, pikantny sos, sos unagi, surimi, tuńczyk"
+    },
+    "weightGrams": 170,
+    "pieces": 4,
+    "price": 23500,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_mix_roll_with_shrimp_and_tuna_4_pcs_listing.webp",
+    "slug": "premium-mix-roll-with-shrimp-and-tuna-1-2",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_mix_roll_with_shrimp_and_tuna_4_pcs.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_mix_roll_with_shrimp_and_tuna_4_pcs.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-philadelphia-roll-with-avocado-1-2",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол Філадельфія з авокадо 1/2",
+      "en": "Premium roll Philadelphia with avocado (half portion)",
+      "pl": "Rolka premium Philadelphia z awokado (pół porcji)"
+    },
+    "ingredients": {
+      "uk": "Авокадо, лосось, норі, огірок, рис японський, сир філадельфія",
+      "en": "Avocado, salmon, nori, cucumber, Japanese rice, Philadelphia cheese",
+      "pl": "Awokado, łosoś, nori, ogórek, ryż japoński, serek Philadelphia"
+    },
+    "weightGrams": 180,
+    "pieces": 4,
+    "price": 22900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_roll_philadelphia_with_avocado_5050_listing.webp",
+    "slug": "premium-philadelphia-roll-with-avocado-1-2",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_roll_philadelphia_with_avocado_4_pcs_.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_roll_philadelphia_with_avocado_4_pcs_.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-roll-spicy-shrimp-1-2",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол спайсі креветка 1/2",
+      "en": "Premium-roll spicy shrimp (half portion)",
+      "pl": "Premium-rolka pikantne krewetki (pół porcji)"
+    },
+    "ingredients": {
+      "uk": "Креветка тигрова, норі, огірок, омлет, рис японський, сир філадельфія, соус спайс, тобіко",
+      "en": "Tiger shrimp, nori, cucumber, omelet, Japanese rice, Philadelphia cheese, spicy sauce, tobiko",
+      "pl": "Krewetka tygrysia, nori, ogórek, omlet, ryż japoński, serek Philadelphia, pikantny sos, tobiko"
+    },
+    "weightGrams": 155,
+    "pieces": 4,
+    "price": 21900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/p/spicy_shrimp_royal_roll_4_pcs_listing.webp",
+    "slug": "premium-roll-spicy-shrimp-1-2",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/p/spicy_shrimp_royal_roll_4_pcs.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/p/spicy_shrimp_royal_roll_4_pcs.webp"
+      ]
+    ]
+  },
+  {
+    "id": "premium-roll-california-twist-1-2",
+    "categories": [
+      "premium",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Premium-рол Каліфорнія твіст 1/2",
+      "en": "California Twist premium roll (half portion)",
+      "pl": "Rolka premium California Twist (pół porcji)"
+    },
+    "ingredients": {
+      "uk": "Креветка тигрова, лосось, норі, огірок, рис японський, тобіко, тунець",
+      "en": "Tiger shrimp, salmon, nori, cucumber, Japanese rice, tobiko, tuna",
+      "pl": "Krewetki tygrysie, łosoś, nori, ogórek, ryż japoński, tobiko, tuńczyk"
+    },
+    "weightGrams": 155,
+    "pieces": 4,
+    "price": 24900,
+    "tags": [
+      "Premium"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/a/california_twist_royal_roll_4_pcs_listing.webp",
+    "slug": "premium-roll-california-twist-1-2",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/a/california_twist_royal_roll_4_pcs.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/a/california_twist_royal_roll_4_pcs.webp"
+      ]
+    ]
+  }
+]

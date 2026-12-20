@@ -1,0 +1,16 @@
+import '@fontsource-variable/manrope'
+import { StrictMode } from 'react'
+import { BrowserRouter } from 'react-router'
+import { createRoot } from 'react-dom/client'
+import App from './App'
+import './styles/global.css'
+import './styles/cart.css'
+import './styles/editorial.css'
+import './styles/menu.css'
+import './styles/hero.css'
+import './styles/chrome.css'
+import './styles/motion.css'
+import './styles/brand.css'
+import './styles/product.css'
+
+createRoot(document.getElementById('root')!).render(<StrictMode><BrowserRouter basename={import.meta.env.BASE_URL}><App /></BrowserRouter></StrictMode>)

@@ -1,0 +1,49 @@
+.brand-logo {
+  display: inline-block;
+  flex: none;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1191 / 526;
+  vertical-align: middle;
+}
+.brand-logo:not(.brand-logo--full) {
+  background-color: var(--brand-color, var(--ink));
+  mask: url('/brand/yapiko-logo.svg') center / contain no-repeat;
+}
+.brand-logo.brand-logo--mark {
+  aspect-ratio: 390 / 526;
+  mask-image: url('/brand/yapiko-mark.svg');
+}
+.brand-logo.brand-logo--accent { --brand-color: var(--lime); }
+.brand-logo.brand-logo--dark { --brand-color: var(--obsidian); }
+:where(.brand, .mobile-nav-brand, .footer-wordmark):is(:hover, :focus-visible) > .brand-logo { --brand-color: var(--lime); }
+
+.site-header .brand { display: inline-flex; align-items: center; flex: none; min-height: 44px; }
+.site-header .mobile-nav summary { display: grid; place-items: center; list-style: none; width: 44px; height: 44px; border-radius: 12px; cursor: pointer; }
+.site-header .mobile-nav summary::-webkit-details-marker { display: none; }
+.site-header .mobile-nav summary:hover { color: var(--lime); }
+.site-header .mobile-nav[open] summary { color: var(--lime); background: var(--raised); }
+.site-header .mobile-nav .mobile-nav-panel {
+  position: absolute; top: calc(100% + 8px); right: 8px; display: grid; gap: 3px;
+  width: min(236px, 72vw); padding: 10px 14px; border: 1px solid var(--control-line);
+  border-radius: 16px; background: var(--surface); box-shadow: 0 12px 38px rgb(0 0 0 / .45);
+}
+.site-header .mobile-nav a { display: flex; align-items: center; min-height: 44px; }
+.site-header .mobile-nav a:hover { color: var(--lime); }
+.hero-root h1 .brand-logo { display: block; }
+.footer-root .footer-wordmark { display: block; margin-top: clamp(16px, 4vw, 40px); }
+.footer-root .footer-copyright { margin-top: 12px; color: var(--muted); font-size: 13px; }
+.drawer .drawer-brand { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; min-width: 0; }
+.drawer .drawer-brand .brand-logo { --brand-color: var(--muted); }
+.product-photo-placeholder .brand-logo { --brand-color: var(--muted); }
+@media (min-width: 768px) {
+  .site-header .mobile-nav { display: none; }
+}
+@media (max-width: 439px) {
+  .site-header .brand { width: 80px; }
+}
+@media (max-width: 359px) {
+  .site-header .brand { width: 67px; }
+  .site-header .language select { max-width: 82px; }
+  .site-header .mobile-nav summary { width: 40px; }
+}

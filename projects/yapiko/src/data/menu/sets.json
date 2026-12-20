@@ -1,0 +1,771 @@
+[
+  {
+    "id": "not-home-alone",
+    "categories": [
+      "sets",
+      "new"
+    ],
+    "name": {
+      "uk": "Не сам удома",
+      "en": "Not Home Alone set",
+      "pl": "Zestaw „Nie sam w domu”"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія з лососем, тунцем і тамаго (8 шт.); рол філадельфія 50/50 зі с/с лососем (8 шт.); рол філадельфія з креветкою та шиїтаке (8 шт.); чіз-рол з креветкою та грушею (8 шт.); рол з масаго та сурімі (8 шт.); рол з лососем, авокадо і масаго (8 шт.); рол зі спайсі тунцем та кунжутом кімчі (8 шт.); рол футомакі зі смаженим лососем (8 шт.)",
+      "en": "Philadelphia roll with salmon, tuna and tamago (8 pcs.); Philadelphia roll 50/50 with lightly salted salmon (8 pcs.); Philadelphia roll with shrimp and shiitake (8 pcs.); cheese roll with shrimp and pear (8 pcs.); roll with masago and surimi (8 pieces); roll with salmon, avocado and masago (8 pieces); roll with spicy tuna and kimchi sesame (8 pieces); futomaki roll with fried salmon (8 pcs.)",
+      "pl": "Rolka Philadelphia z łososiem, tuńczykiem i tamago (8 szt.); rolka Philadelphia 50/50 z lekko solonym łososiem (8 szt.); rolka Philadelphia z krewetkami i shiitake (8 szt.); rolka serowa z krewetkami i gruszką (8 szt.); rolka z masago i surimi (8 sztuk); rolka z łososiem, awokado i masago (8 sztuk); rolka z pikantnym tuńczykiem i sezamem kimchi (8 sztuk); rolka futomaki z pieczonym łososiem (8 szt.)"
+    },
+    "weightGrams": 2020,
+    "pieces": 64,
+    "price": 189900,
+    "referencePrice": 204900,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/n/o/not_alone_in_home_liting.webp",
+    "slug": "not-home-alone",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/n/o/not_alone_in_home.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/n/o/not_alone_in_home.webp"
+      ]
+    ]
+  },
+  {
+    "id": "weekly-47",
+    "categories": [
+      "sets",
+      "new"
+    ],
+    "name": {
+      "uk": "Сет Тижня",
+      "en": "Set of the Week",
+      "pl": "Zestaw tygodnia"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія з лососем та креветкою (8 шт.); рол з тунцем, авокадо та соусом унагі (8 шт.); рол зі смаженим лососем і сиром чеддер (8 шт.); запечений рол з сурімі і тамаго (8 шт.)",
+      "en": "Philadelphia roll with salmon and shrimp (8 pcs.); roll with tuna, avocado and unagi sauce (8 pieces); roll with fried salmon and cheddar cheese (8 pcs.); baked roll with surimi and tamago (8 pcs.)",
+      "pl": "Rolka Philadelphia z łososiem i krewetkami (8 szt.); rolka z tuńczykiem, awokado i sosem unagi (8 sztuk); rolka ze smażonym łososiem i serem cheddar (8 szt.); pieczona rolka z surimi i tamago (8 szt.)"
+    },
+    "weightGrams": 1020,
+    "pieces": 32,
+    "price": 73900,
+    "referencePrice": 89900,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/w/e/weekly_set_47_listing.webp",
+    "slug": "set-tizhnja-47",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/w/e/weekly_set_47.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/w/e/weekly_set_47.webp"
+      ]
+    ]
+  },
+  {
+    "id": "wakabe",
+    "categories": [
+      "sets",
+      "new"
+    ],
+    "name": {
+      "uk": "Сет Вакабе",
+      "en": "Wakabe set",
+      "pl": "Zestaw Wakabe"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія (8 шт.); рол філадельфія з креветкою (8 шт.); рол з лососем і тунцем (8 шт.); рол з лососем і сурімі (8 шт.)",
+      "en": "Philadelphia roll (8 pieces); Philadelphia roll with shrimp (8 pcs.); roll with salmon and tuna (8 pcs.); roll with salmon and surimi (8 pcs.)",
+      "pl": "Rolka Filadelfia (8 sztuk); rolka Philadelphia z krewetkami (8 szt.); rolka z łososiem i tuńczykiem (8 szt.); rolka z łososiem i surimi (8 szt.)"
+    },
+    "weightGrams": 1030,
+    "pieces": 32,
+    "price": 91900,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/e/set_wakabe_listing.webp",
+    "slug": "set-wakabe",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/e/set_wakabe.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/e/set_wakabe.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-utsumi",
+    "categories": [
+      "sets",
+      "new"
+    ],
+    "name": {
+      "uk": "Сет Уцумі",
+      "en": "Utsumi set",
+      "pl": "Zestaw Utsumi"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія з лососем та креветкою (8 шт.); рол філадельфія з тунцем (8 шт.); рол зі спайсі лососем та сурімі (8 шт.); чіз-рол з креветкою та грушею (8 шт.); запечений рол з тунцем в кунжуті (8 шт.)",
+      "en": "Philadelphia roll with salmon and shrimp (8 pcs.); Philadelphia roll with tuna (8 pcs.); roll with spicy salmon and surimi (8 pcs.); cheese roll with shrimp and pear (8 pcs.); baked roll with tuna in sesame (8 pcs.)",
+      "pl": "Rolka Philadelphia z łososiem i krewetkami (8 szt.); rolka Philadelphia z tuńczykiem (8 szt.); rolka z pikantnym łososiem i surimi (8 szt.); rolka serowa z krewetkami i gruszką (8 szt.); pieczona rolka z tuńczykiem w sezamie (8 szt.)"
+    },
+    "weightGrams": 1280,
+    "pieces": 40,
+    "price": 109900,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/e/set_utsumi_listing.webp",
+    "slug": "set-utsumi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/e/set_utsumi.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/e/set_utsumi.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-gengi",
+    "categories": [
+      "sets",
+      "new"
+    ],
+    "name": {
+      "uk": "Сет Генджі",
+      "en": "Genji set",
+      "pl": "Zestaw Genji"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія з креветкою та ананасом (8 шт.); темпура рол з креветкою та лососем (8 шт.); рол з масаго та сурімі (8 шт.); рол зі спайсі тунцем та кунжутом кімчі (8 шт.)",
+      "en": "Philadelphia roll with shrimp and pineapple (8 pcs.); tempura roll with shrimp and salmon (8 pieces); roll with masago and surimi (8 pcs.); roll with spicy tuna and kimchi sesame (8 pcs.)",
+      "pl": "Rolka Philadelphia z krewetkami i ananasem (8 szt.); rolka w tempurze z krewetkami i łososiem (8 sztuk); rolka z masago i surimi (8 szt.); rolka z pikantnym tuńczykiem i sezamem kimchi (8 szt.)"
+    },
+    "weightGrams": 1060,
+    "pieces": 32,
+    "price": 84900,
+    "tags": [
+      "Новинка"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/e/set_gengi_listing.webp",
+    "slug": "set-gengi",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/e/set_gengi.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/e/set_gengi.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-shinobu",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет Шінобу",
+      "en": "Shinobu set",
+      "pl": "Zestaw Shinobu"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія (8 шт.); рол філадельфія з тунцем і сиром (8 шт.); рол філадельфія з креветкою (8 шт.); рол з масаго і сурімі (8 шт.); запечений рол зі смаженим лососем (8 шт.)",
+      "en": "Philadelphia roll (8 pieces); Philadelphia roll with tuna and cheese (8 pieces); Philadelphia roll with shrimp (8 pcs.); roll with masago and surimi (8 pcs.); baked roll with fried salmon (8 pcs.)",
+      "pl": "Rolka Filadelfia (8 sztuk); rolka filadelfijska z tuńczykiem i serem (8 sztuk); rolka Philadelphia z krewetkami (8 szt.); rolka z masago i surimi (8 szt.); pieczona rolka ze smażonym łososiem (8 szt.)"
+    },
+    "weightGrams": 1290,
+    "pieces": 40,
+    "price": 95900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/e/set_katatsu_listing.webp",
+    "slug": "set-shinobu",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/e/set_katatsu.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/e/set_katatsu.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-haruko",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет Харуко",
+      "en": "Haruko set",
+      "pl": "Zestaw Haruko"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія з креветкою і тунцем (8 шт.); рол чіз делюкс з тунцем (8 шт.); рол спайсі лосось в кунжуті кімчі (8 шт.); рол зі сніжним крабом і масаго (8 шт.)",
+      "en": "Philadelphia roll with shrimp and tuna (8 pcs.); deluxe cheese roll with tuna (8 pcs.); spicy salmon roll in kimchi sesame (8 pcs.); roll with snow crab and masago (8 pcs.)",
+      "pl": "Rolka Philadelphia z krewetkami i tuńczykiem (8 szt.); rolka serowa deluxe z tuńczykiem (8 szt.); pikantna rolka z łososiem w sezamowym kimchi (8 szt.); rolka z krabem śnieżnym i masago (8 szt.)"
+    },
+    "weightGrams": 1000,
+    "pieces": 32,
+    "price": 70900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/e/set_sakumo_listing.webp",
+    "slug": "set-haruko",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/e/set_sakumo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/e/set_sakumo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-echigo",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет Ечіго",
+      "en": "Echigo set",
+      "pl": "Zestaw Echigo"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія з лососем і тунцем (8 шт.); чіз-рол з креветкою та грушею (8 шт.); рол спайсі лосось в кунжуті кімчі (8 шт.); рол футомакі зі смаженим лососем (8 шт.); рол зі сніжним крабом і масаго (8 шт.)",
+      "en": "Philadelphia roll with salmon and tuna (8 pieces); cheese roll with shrimp and pear (8 pcs.); spicy salmon roll in kimchi sesame (8 pcs.); futomaki roll with fried salmon (8 pcs.); roll with snow crab and masago (8 pcs.)",
+      "pl": "Rolka Philadelphia z łososiem i tuńczykiem (8 sztuk); rolka serowa z krewetkami i gruszką (8 szt.); pikantna rolka z łososiem w sezamowym kimchi (8 szt.); rolka futomaki ze smażonym łososiem (8 szt.); rolka z krabem śnieżnym i masago (8 szt.)"
+    },
+    "weightGrams": 1300,
+    "pieces": 40,
+    "price": 96900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/e/set_itaro_listing.webp",
+    "slug": "set-echigo",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/e/set_itaro.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/e/set_itaro.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-tumaro",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет Тумаро",
+      "en": "Tumaro set",
+      "pl": "Zestaw Tumaro"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія з сурімі (8 шт.); чіз-рол з креветкою та грушею (8 шт.); рол зі смаженим лососем в кунжуті (8 шт.); рол футомакі зі спайсі тунцем (8 шт.)",
+      "en": "Philadelphia roll with surimi (8 pcs.); cheese roll with shrimp and pear (8 pcs.); roll with fried salmon in sesame (8 pcs.); futomaki roll with spicy tuna (8 pcs.)",
+      "pl": "Rolka Filadelfia z surimi (8 szt.); rolka serowa z krewetkami i gruszką (8 szt.); rolka z łososiem smażonym w sezamie (8 szt.); rolka futomaki z tuńczykiem na ostro (8 szt.)"
+    },
+    "weightGrams": 1000,
+    "pieces": 32,
+    "price": 67900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/t/u/tumaro_set_updated_photo_listing.webp",
+    "slug": "set-tumaro",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/t/u/tumaro_set_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/t/u/tumaro_set_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-rico",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет Ріко",
+      "en": "Riko set",
+      "pl": "Zestaw Riko"
+    },
+    "ingredients": {
+      "uk": "Сурімі рол з креветкою (8 шт.); Запечений рол магуро (8 шт.); Філадельфія (8 шт.); Філадельфія з креветкою та тунцем (8 шт.)",
+      "en": "Surimi roll with shrimp (8 pcs.); Baked maguro roll (8 pcs.); Philadelphia (8 pcs.); Philadelphia with shrimp and tuna (8 pcs.)",
+      "pl": "Rolka surimi z krewetkami (8 szt.); pieczona rolka maguro (8 szt.); Filadelfia (8 szt.); Filadelfia z krewetkami i tuńczykiem (8 szt.)"
+    },
+    "weightGrams": 1050,
+    "pieces": 32,
+    "price": 81900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/1/1/11-100_11__1.webp",
+    "slug": "set-rico",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/w/e/weekly_set_17_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/w/e/weekly_set_17_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-kutamo",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет Кутамо",
+      "en": "Kutamo set",
+      "pl": "Zestaw Kutamo"
+    },
+    "ingredients": {
+      "uk": "Рол спайсі креветка в кунжуті (8 шт.); рол філадельфія з лососем і тунцем (8 шт.); рол тамаго чіз (8 шт.); запечений рол футомакі (8 шт.); рол зі сніжним крабом і масаго (8 шт.)",
+      "en": "Spicy shrimp roll in sesame (8 pcs.); Philadelphia roll with salmon and tuna (8 pieces); tamago cheese roll (8 pcs.); baked futomaki roll (8 pcs.); roll with snow crab and masago (8 pcs.)",
+      "pl": "Pikantna rolka z krewetkami w sezamie (8 szt.); rolka Philadelphia z łososiem i tuńczykiem (8 sztuk); rolka z serem tamago (8 szt.); pieczona rolka futomaki (8 szt.); rolka z krabem śnieżnym i masago (8 szt.)"
+    },
+    "weightGrams": 1280,
+    "pieces": 40,
+    "price": 86900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/k/u/kutamo_set_updated_photo_listing.webp",
+    "slug": "set-kutamo",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/k/u/kutamo_set_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/k/u/kutamo_set_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "omasu",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет Омасу",
+      "en": "Omasu set",
+      "pl": "Zestaw Omasu"
+    },
+    "ingredients": {
+      "uk": "Рол спайсі лосось в кунжуті (8 шт.); запечений рол з грушею (8 шт.); рол філадельфія (8 шт.); рол футомакі тунець спайс (8 шт.); чіз рол з авокадо і сурімі (8 шт.); рол з креветкою, ананасом і масаго (8 шт.)",
+      "en": "Spicy salmon roll in sesame (8 pcs.); baked roll with pear (8 pcs.); Philadelphia roll (8 pieces); roll futomaki tuna spice (8 pcs.); cheese roll with avocado and surimi (8 pcs.); roll with shrimp, pineapple and masago (8 pcs.)",
+      "pl": "Pikantna rolka z łososiem w sezamie (8 szt.); pieczona rolka z gruszką (8 szt.); rolka Filadelfia (8 sztuk); rolka futomaki przyprawa do tuńczyka (8 szt.); rolka serowa z awokado i surimi (8 szt.); rolka z krewetkami, ananasem i masago (8 szt.)"
+    },
+    "weightGrams": 1540,
+    "pieces": 48,
+    "price": 124900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/o/m/omasu_set_updated_photo_listing.webp",
+    "slug": "set-omasu",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/o/m/omasu_set_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/o/m/omasu_set_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-basuto",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет Басуто",
+      "en": "Basuto set",
+      "pl": "Zestaw Basuto"
+    },
+    "ingredients": {
+      "uk": "Рол зі смаженим лососем в кунжуті (8 шт.); рол зі сніжним крабом і масаго (8 шт.); рол футомакі тунець спайс (8 шт.); рол філадельфія (8 шт.)",
+      "en": "Roll with fried salmon in sesame (8 pcs.); roll with snow crab and masago (8 pcs.); roll futomaki tuna spice (8 pcs.); Philadelphia roll (8 pcs.)",
+      "pl": "Rolka z łososiem smażonym w sezamie (8 szt.); rolka z krabem śnieżnym i masago (8 szt.); rolka futomaki przyprawa do tuńczyka (8 szt.); rolka Filadelfia (8 szt.)"
+    },
+    "weightGrams": 970,
+    "pieces": 32,
+    "price": 65900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/b/a/basuto_set_new_listing.webp",
+    "slug": "set-basuto",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/b/a/basuto_set_new.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/b/a/basuto_set_new.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-kaizhu",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет Кайдзю",
+      "en": "Kaiju set",
+      "pl": "Zestaw Kaiju"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія (8 шт.); рол філадельфія з с/с лососем (8 шт.); рол філадельфія з тунцем та креветкою (8 шт.); чіз рол з авокадо та сурімі (8 шт.); запечений рол з тунцем у кунжуті (8 шт.); запечений рол з грушею (8 шт.); рол футомакі з лососем і соусом кімчі (8 шт.); рол філадельфія з лососем та панко (8 шт.); рол з с/с лососем і такуаном (8 шт.); рол з креветкою, ананасом і масаго (8 шт.)",
+      "en": "Philadelphia roll (8 pieces); Philadelphia roll with lightly salted salmon (8 pcs.); Philadelphia roll with tuna and shrimp (8 pcs.); cheese roll with avocado and surimi (8 pcs.); baked roll with tuna in sesame (8 pcs.); baked roll with pear (8 pcs.); futomaki roll with salmon and kimchi sauce (8 pieces); Philadelphia roll with salmon and panko (8 pcs.); roll with salmon and takuan (8 pcs.); roll with shrimp, pineapple and masago (8 pcs.)",
+      "pl": "Rolka Filadelfia (8 sztuk); rolka Philadelphia z lekko solonym łososiem (8 szt.); rolka Philadelphia z tuńczykiem i krewetkami (8 szt.); rolka serowa z awokado i surimi (8 szt.); pieczona rolka z tuńczykiem w sezamie (8 szt.); pieczona rolka z gruszką (8 szt.); rolka futomaki z łososiem i sosem kimchi (8 sztuk); rolka Philadelphia z łososiem i panko (8 szt.); rolka z łososiem i takuanem (8 szt.); rolka z krewetkami, ananasem i masago (8 szt.)"
+    },
+    "weightGrams": 2500,
+    "pieces": 80,
+    "price": 213900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/k/a/kaiju_set_updated_photo_listing.webp",
+    "slug": "set-kaizhu",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/k/a/kaiju_set_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/k/a/kaiju_set_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-filadel-fija-pati-new",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет Філадельфія паті",
+      "en": "Philadelphia Party set",
+      "pl": "Zestaw Philadelphia Party"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія (8 шт.); рол філадельфія з тунцем (8 шт.); рол тамаго кунжут унагі (8 шт.); рол авокадо чіз (8 шт.); запечений рол з тунцем і унагі соусом (8 шт.); рол філадельфія грін (8 шт.); рол філадельфія з креветкою (8 шт.); рол філадельфія з лососем і панко (8 шт.)",
+      "en": "Philadelphia roll (8 pieces); Philadelphia roll with tuna (8 pcs.); tamago sesame unagi roll (8 pcs.); avocado cheese roll (8 pcs.); baked roll with tuna and unagi sauce (8 pcs.); roll Philadelphia green (8 pcs.); Philadelphia roll with shrimp (8 pcs.); Philadelphia roll with salmon and panko (8 pcs.)",
+      "pl": "Rolka Filadelfia (8 sztuk); rolka Philadelphia z tuńczykiem (8 szt.); tamago sezamowa rolka unagi (8 szt.); rolka z serkiem awokado (8 szt.); pieczona rolka z tuńczykiem i sosem unagi (8 szt.); rolka Philadelphia zielona (8 szt.); rolka Philadelphia z krewetkami (8 szt.); rolka Philadelphia z łososiem i panko (8 szt.)"
+    },
+    "weightGrams": 2050,
+    "pieces": 64,
+    "price": 162900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/h/philadelphia_party_set_updated_photo_listing.webp",
+    "slug": "set-filadel-fija-pati-new",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/h/philadelphia_party_set_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/h/philadelphia_party_set_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "maki-set-onovlenij",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Макі сет",
+      "en": "Maki set",
+      "pl": "Zestaw maki"
+    },
+    "ingredients": {
+      "uk": "Макі з тунцем і соусом спайс (8 шт.); макі з огірком (8 шт.); макі з креветкою (8 шт.); макі з с/с лососем і сиром (8 шт.)",
+      "en": "Maki with tuna and spicy sauce (8 pieces); maki with cucumber (8 pcs.); maki with shrimp (8 pcs.); maki with salmon and cheese (8 pcs.)",
+      "pl": "Maki z tuńczykiem i sosem korzennym (8 sztuk); maki z ogórkiem (8 szt.); maki z krewetkami (8 szt.); maki z łososiem i serem (8 szt.)"
+    },
+    "weightGrams": 495,
+    "pieces": 32,
+    "price": 47900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/2/9/2900007408_listing.webp",
+    "slug": "maki-set-onovlenij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/2/9/2900007408_kartka_tovara.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/2/9/2900007408_kartka_tovara.webp"
+      ]
+    ]
+  },
+  {
+    "id": "mini-set",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Міні сет",
+      "en": "Mini set",
+      "pl": "Minizestaw"
+    },
+    "ingredients": {
+      "uk": "Рол Філадельфія з лососем та креветкою (8 шт.); рол авокадо чіз (8 шт.); запечений рол зі смаженим лососем (8 шт.)",
+      "en": "Philadelphia roll with salmon and shrimp (8 pcs.); avocado cheese roll (8 pcs.); baked roll with fried salmon (8 pcs.)",
+      "pl": "Rolka Philadelphia z łososiem i krewetkami (8 szt.); rolka z serkiem awokado (8 szt.); pieczona rolka ze smażonym łososiem (8 szt.)"
+    },
+    "weightGrams": 800,
+    "pieces": 24,
+    "price": 60900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/m/i/mini_set_updated_photo_listing_1.webp",
+    "slug": "mini-set",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/m/i/mini_set_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/m/i/mini_set_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-2-5-filadel-fij",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет 5 Філадельфій 1/2",
+      "en": "Five Philadelphia Rolls (half set)",
+      "pl": "Zestaw 5 rolek Philadelphia (połówka)"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія 50/50 зі с/c лососем (8 шт.); рол філадельфія з тунцем і вугрем (8 шт.); рол філадельфія з креветкою (4 шт.)",
+      "en": "Philadelphia roll 50/50 with s/c salmon (8 pcs.); Philadelphia roll with tuna and eel (8 pcs.); Philadelphia roll with shrimp (4 pcs.)",
+      "pl": "Rolka Philadelphia 50/50 z łososiem s/c (8 szt.); rolka Philadelphia z tuńczykiem i węgorzem (8 szt.); rolka Philadelphia z krewetkami (4 szt.)"
+    },
+    "weightGrams": 650,
+    "pieces": 20,
+    "price": 62900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/_/5/_50_50.webp",
+    "slug": "set-2-5-filadel-fij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/_/5/_5_5050.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/_/5/_5_5050.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-5-filadel-fij",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет 5 Філадельфій",
+      "en": "Five Philadelphia Rolls set",
+      "pl": "Zestaw 5 rolek Philadelphia"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія (8 шт.); рол філадельфія з креветкою (8 шт.); рол філадельфія з вугрем (8 шт.); рол філадельфія з тунцем (8 шт.); рол філадельфія з с/с лососем (8 шт.)",
+      "en": "Philadelphia roll (8 pieces); Philadelphia roll with shrimp (8 pcs.); Philadelphia roll with eel (8 pcs.); Philadelphia roll with tuna (8 pcs.); Philadelphia roll with salmon (8 pcs.)",
+      "pl": "Rolka Filadelfia (8 sztuk); rolka Philadelphia z krewetkami (8 szt.); rolka Filadelfia z Węgorzem (8 szt.); rolka Philadelphia z tuńczykiem (8 szt.); rolka Philadelphia z Łososiem (8 szt.)"
+    },
+    "weightGrams": 1300,
+    "pieces": 40,
+    "price": 125900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/e/set_5_philadelphia_listing.webp",
+    "slug": "set-5-filadel-fij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/e/set_5_philadelphia_kartka_tovara.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/e/set_5_philadelphia_kartka_tovara.webp"
+      ]
+    ]
+  },
+  {
+    "id": "tempura-set",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет Темпура",
+      "en": "Tempura set",
+      "pl": "Zestaw sushi w tempurze"
+    },
+    "ingredients": {
+      "uk": "Рол футомакі темпура з лососем (8 шт); рол Футомакі темпура з сурімі (8 шт); рол футомакі темпура з креветкою (8 шт); рол з лососем і грушею в темпурі (8 шт); темпура рол з тунцем (8 шт)",
+      "en": "Futomaki tempura roll with salmon (8 pieces); Futomaki tempura roll with surimi (8 pieces); roll futomaki tempura with shrimp (8 pieces); roll with salmon and pear in tempura (8 pieces); tempura roll with tuna (8 pieces)",
+      "pl": "Futomaki rolka w tempurze z łososiem (8 sztuk); Futomaki rolka w tempurze z surimi (8 sztuk); rolka futomaki w tempurze z krewetkami (8 sztuk); rolka z łososiem i gruszką w tempurze (8 sztuk); rolka w tempurze z tuńczykiem (8 sztuk)"
+    },
+    "weightGrams": 1300,
+    "pieces": 40,
+    "price": 99900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/t/e/tempura_set_updated_photo_listing.webp",
+    "slug": "tempura-set",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/t/e/tempura_set_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/t/e/tempura_set_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "zapechennyj-set-1",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Запечений сет",
+      "en": "Baked set",
+      "pl": "Pieczony zestaw"
+    },
+    "ingredients": {
+      "uk": "Запечений рол з тунцем в кунжуті (8 шт.); запечений рол у масаго (8 шт.); рол футомакі зі смаженим лососем (8 шт.); запечений рол з лососем та масаго (8 шт.)",
+      "en": "Baked roll with tuna in sesame (8 pcs.); baked roll in masago (8 pcs.); futomaki roll with fried salmon (8 pieces); baked roll with salmon and masago (8 pcs.)",
+      "pl": "Pieczona rolka z tuńczykiem w sezamie (8 szt.); pieczona rolka w masago (8 szt.); rolka futomaki z pieczonym łososiem (8 sztuk); pieczona rolka z łososiem i masago (8 szt.)"
+    },
+    "weightGrams": 1140,
+    "pieces": 32,
+    "price": 88900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/i/file_57_1.webp",
+    "slug": "zapechennyj-set-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/9/1/910x500_6_2_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/9/1/910x500_6_2_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-bez-siroi-ribi-new",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет без сирої риби",
+      "en": "Set without raw fish",
+      "pl": "Zestaw bez surowej ryby"
+    },
+    "ingredients": {
+      "uk": "Рол філадельфія з авокадо і чеддером (8 шт.); рол філадельфія з с/с (8 шт.); рол філадельфія з креветкою і вугрем (8 шт.); рол філадельфія в кунжуті з с/с лососем (8 шт.)",
+      "en": "Philadelphia roll with avocado and cheddar (8 pcs.); Philadelphia roll with s/s (8 pcs.); Philadelphia roll with shrimp and eel (8 pcs.); Philadelphia roll in sesame with lightly salted salmon (8 pcs.)",
+      "pl": "Rolka Philadelphia z awokado i serem cheddar (8 szt.); rolka Filadelfia z s/s (8 szt.); rolka Philadelphia z krewetkami i węgorzem (8 szt.); rolka Philadelphia w sezamie z lekko solonym łososiem (8 szt.)"
+    },
+    "weightGrams": 990,
+    "pieces": 32,
+    "price": 85900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/e/set_without_raw_fish_updatedphoto_listing.webp",
+    "slug": "set-bez-siroi-ribi-new",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/e/set_without_raw_fish_updatedphoto.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/e/set_without_raw_fish_updatedphoto.webp"
+      ]
+    ]
+  },
+  {
+    "id": "set-bronko",
+    "categories": [
+      "sets"
+    ],
+    "name": {
+      "uk": "Сет Бронко",
+      "en": "Bronko set",
+      "pl": "Zestaw Bronko"
+    },
+    "ingredients": {
+      "uk": "Запечений рол з лососем у кунжуті (8 шт.); запечений рол футомакі з лососем (8 шт.); запечений рол з сурімі в масаго (8 шт.)",
+      "en": "Baked roll with salmon in sesame (8 pcs.); baked futomaki roll with salmon (8 pcs.); baked roll with surimi in masago (8 pcs.)",
+      "pl": "Pieczona rolka z łososiem w sezamie (8 szt.); pieczona rolka futomaki z łososiem (8 szt.); pieczona rolka z surimi w masago (8 szt.)"
+    },
+    "weightGrams": 770,
+    "pieces": 24,
+    "price": 64900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/e/set_bronko_listing.webp",
+    "slug": "set-bronko",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/e/set_bronko.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/e/set_bronko.webp"
+      ]
+    ]
+  }
+]

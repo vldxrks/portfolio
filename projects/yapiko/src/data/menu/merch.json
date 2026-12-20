@@ -1,0 +1,184 @@
+[
+  {
+    "id": "brelok-japoshka",
+    "categories": [
+      "merch"
+    ],
+    "name": {
+      "uk": "Брелок ЯПІКО",
+      "en": "YAPIKO keychain",
+      "pl": "Brelok YAPIKO"
+    },
+    "ingredients": {
+      "uk": "Матеріал: нікель.",
+      "en": "Material: nickel.",
+      "pl": "Materiał: nikiel."
+    },
+    "price": 14900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/_/-/_-01_2.webp",
+    "slug": "brelok-japoshka",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/9/1/910_500_36.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/9/1/910_500_36.webp"
+      ]
+    ]
+  },
+  {
+    "id": "futbolka-i-m-fine",
+    "categories": [
+      "merch"
+    ],
+    "name": {
+      "uk": "Футболка I'm fine",
+      "en": "“I’m fine” T-shirt",
+      "pl": "Koszulka „I’m fine”"
+    },
+    "ingredients": {
+      "uk": "95% бавовни, 5% еластану. Два розміри oversize.",
+      "en": "95% cotton, 5% elastane. Two oversize sizes.",
+      "pl": "95% bawełna, 5% elastan. Dwa rozmiary oversize."
+    },
+    "price": 59900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/i/m/im_fine_t-shirt_listing_1.jpg",
+    "slug": "futbolka-i-m-fine",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/i/m/im_fine_t-shirt_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/i/m/im_fine_t-shirt_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "shoper-shvidka-dopomoga",
+    "categories": [
+      "merch"
+    ],
+    "name": {
+      "uk": "Шопер Швидка допомога",
+      "en": "“Ambulance” tote bag",
+      "pl": "Torba „Pogotowie”"
+    },
+    "ingredients": {
+      "uk": "",
+      "en": "",
+      "pl": ""
+    },
+    "price": 49900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/h/shopper_listing.webp",
+    "slug": "shoper-shvidka-dopomoga",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/h/shopper.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/h/shopper.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sertifikat-na-1000-grn",
+    "categories": [
+      "merch"
+    ],
+    "name": {
+      "uk": "Сертифікат",
+      "en": "Gift voucher",
+      "pl": "Bon podarunkowy"
+    },
+    "ingredients": {
+      "uk": "Сертифікат покриває страви. Доставка, пакування, мерч, алкоголь та замовлення через Glovo оплачуються окремо.",
+      "en": "The certificate covers meals. Shipping, packaging, merch, alcohol and Glovo orders are charged separately.",
+      "pl": "Certyfikat obejmuje wyżywienie. Za wysyłkę, opakowanie, gadżety, alkohol i zamówienia Glovo pobierana jest osobna opłata."
+    },
+    "price": 100000,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/1/0/1000.webp",
+    "slug": "sertifikat-na-1000-grn",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/9/1/910_14_2.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/9/1/910_14_2.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sertifikat",
+    "categories": [
+      "merch"
+    ],
+    "name": {
+      "uk": "Сертифікат",
+      "en": "Gift voucher",
+      "pl": "Bon podarunkowy"
+    },
+    "ingredients": {
+      "uk": "Сертифікат покриває страви. Доставка, пакування, мерч, алкоголь та замовлення через Glovo оплачуються окремо.",
+      "en": "The certificate covers meals. Shipping, packaging, merch, alcohol and Glovo orders are charged separately.",
+      "pl": "Certyfikat obejmuje wyżywienie. Za wysyłkę, opakowanie, gadżety, alkohol i zamówienia Glovo pobierana jest osobna opłata."
+    },
+    "price": 50000,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/5/0/500.webp",
+    "slug": "sertifikat",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/9/1/910_15.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/9/1/910_15.webp"
+      ]
+    ]
+  },
+  {
+    "id": "certifikat",
+    "categories": [
+      "merch"
+    ],
+    "name": {
+      "uk": "Cертифікат",
+      "en": "Gift voucher",
+      "pl": "Bon podarunkowy"
+    },
+    "ingredients": {
+      "uk": "Сертифікат покриває страви. Доставка, пакування, мерч, алкоголь та замовлення через Glovo оплачуються окремо.",
+      "en": "The certificate covers meals. Shipping, packaging, merch, alcohol and Glovo orders are charged separately.",
+      "pl": "Certyfikat obejmuje wyżywienie. Za wysyłkę, opakowanie, gadżety, alkohol i zamówienia Glovo pobierana jest osobna opłata."
+    },
+    "price": 75000,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/a/_/a_gift_certificate_worth_750_uah_listing.webp",
+    "slug": "certifikat",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/a/_/a_gift_certificate_worth_750_uah.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/a/_/a_gift_certificate_worth_750_uah.webp"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,291 @@
+[
+  {
+    "id": "cheeseburger-classic",
+    "categories": [
+      "burgers"
+    ],
+    "name": {
+      "uk": "Чизбургер класичний",
+      "en": "Classic cheeseburger",
+      "pl": "Klasyczny cheeseburger"
+    },
+    "ingredients": {
+      "uk": "Булочка крафтова, гірчиця американська, картопля фрі, кетчуп, котлета яловича, помідор, сир чеддер, цибуля ріпчаста",
+      "en": "Kraft bun, American mustard, french fries, ketchup, beef cutlet, tomato, cheddar cheese, onion",
+      "pl": "Rolka Kraft, musztarda amerykańska, frytki, ketchup, kotlet wołowy, pomidor, ser cheddar, cebula"
+    },
+    "weightGrams": 390,
+    "price": 35900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/c/l/classic_cheeseburger_listing.jpg",
+    "slug": "cheeseburger-classic",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/l/classic_cheeseburger.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/l/classic_cheeseburger.webp"
+      ]
+    ]
+  },
+  {
+    "id": "burger-chicken-and-bacon-jam",
+    "categories": [
+      "burgers"
+    ],
+    "name": {
+      "uk": "Бургер з куркою та беконовим джемом",
+      "en": "Burger with chicken and bacon jam",
+      "pl": "Burger z kurczakiem i konfiturą z bekonu"
+    },
+    "ingredients": {
+      "uk": "Бекон джем, булочка крафтова, картопля фрі, кетчуп, котлета куряча, помідор, салат айсберг, сир чеддер, соус майонез-гірчичний",
+      "en": "Bacon jam, kraft bun, french fries, ketchup, chicken cutlet, tomato, iceberg lettuce, cheddar cheese, mayonnaise-mustard sauce",
+      "pl": "Konfitura z bekonu, rolka kraft, frytki, ketchup, kotlet z kurczaka, pomidor, sałata lodowa, ser cheddar, sos majonezowo-musztardowy"
+    },
+    "weightGrams": 400,
+    "price": 27900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/u/p/updated_photo_burger_with_chicken_and_bacon_jam_listing.jpg",
+    "slug": "burger-chicken-and-bacon-jam",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/u/p/updated_photo_burger_with_chicken_and_bacon_jam.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/u/p/updated_photo_burger_with_chicken_and_bacon_jam.webp"
+      ]
+    ]
+  },
+  {
+    "id": "burger-double-beef-and-cheese",
+    "categories": [
+      "burgers"
+    ],
+    "name": {
+      "uk": "Бургер з подвійною яловичиною та сиром",
+      "en": "Double beef and cheese burger",
+      "pl": "Podwójny burger z wołowiną i serem"
+    },
+    "ingredients": {
+      "uk": "Булочка крафтова, картопля фрі, кетчуп, котлета яловича, огірки кімчі, сир чеддер, соус майонез-гірчичний, цибулевий конфітюр",
+      "en": "Kraft bun, french fries, ketchup, beef cutlet, kimchi cucumbers, cheddar cheese, mayonnaise-mustard sauce, onion jam",
+      "pl": "Rolka Kraft, frytki, ketchup, kotlet wołowy, ogórki kimchi, ser cheddar, sos majonezowo-musztardowy, konfitura cebulowa"
+    },
+    "weightGrams": 510,
+    "price": 46900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/d/o/double_beef_and_cheese_burger_updated_photos_listing.jpg",
+    "slug": "burger-double-beef-and-cheese",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/d/o/double_beef_and_cheese_burger_updated_photos.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/d/o/double_beef_and_cheese_burger_updated_photos.webp"
+      ]
+    ]
+  },
+  {
+    "id": "burger-signature-with-beef",
+    "categories": [
+      "burgers"
+    ],
+    "name": {
+      "uk": "Бургер Фірмовий з яловичиною",
+      "en": "Signature burger with beef",
+      "pl": "Popisowy burger z wołowiną"
+    },
+    "ingredients": {
+      "uk": "Бекон-джем, булочка крафтова, картопля фрі, кетчуп, котлета яловича, помідор, салат айсберг, сир чеддер, соус майонез-гірчичний, цибуля смажена",
+      "en": "Bacon jam, craft bun, french fries, ketchup, beef cutlet, tomato, iceberg lettuce, cheddar cheese, mayonnaise-mustard sauce, fried onion",
+      "pl": "Konfitura z bekonu, rolka rzemieślnicza, frytki, ketchup, kotlet wołowy, pomidor, sałata lodowa, ser cheddar, sos majonezowo-musztardowy, prażona cebula"
+    },
+    "weightGrams": 450,
+    "price": 35900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/b/u/burger_firmovoy_with_beef_updated_photos_listing.jpg",
+    "slug": "burger-signature-with-beef",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/b/u/burger_firmovoy_with_beef_updated_photos.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/b/u/burger_firmovoy_with_beef_updated_photos.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-burger-z-vugrem",
+    "categories": [
+      "burgers"
+    ],
+    "name": {
+      "uk": "Суші бургер з вугрем та чеддером",
+      "en": "Sushi burger with eel and cheddar",
+      "pl": "Burger sushi z węgorzem i serem cheddar"
+    },
+    "ingredients": {
+      "uk": "Авокадо, борошно темпурне, вугор, майонез японський, норі, огірок, рис, сир чеддер, соус спайс, соус унагі, сухарі панко, яйце",
+      "en": "Avocado, tempura flour, eel, Japanese mayonnaise, nori, cucumber, rice, cheddar cheese, spicy sauce, unagi sauce, panko breadcrumbs, egg",
+      "pl": "Awokado, mąka w tempurze, węgorz, majonez japoński, nori, ogórek, ryż, ser cheddar, pikantny sos, sos unagi, rolka tarta panko, jajko"
+    },
+    "weightGrams": 330,
+    "price": 36900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/u/sushi_burger_with_eel_and_cheddar_cheese_listing.webp",
+    "slug": "sushi-burger-z-vugrem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/u/sushi_burger_with_eel_and_cheddar_cheese.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/u/sushi_burger_with_eel_and_cheddar_cheese.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-burger-with-shrimp-salmon-and-shiitake-mushroom",
+    "categories": [
+      "burgers"
+    ],
+    "name": {
+      "uk": "Суші бургер з креветкою, лососем та шиїтаке",
+      "en": "Sushi burger with shrimp, salmon and shiitake",
+      "pl": "Burger sushi z krewetkami, łososiem i shiitake"
+    },
+    "ingredients": {
+      "uk": "Авокадо, борошно темпурне, креветка відварена, лосось с/с, майонез японський, меланж, норі, олія рослинна, рис японський, сир чеддер, соус унагі, сухарі панко, шиїтаке маринований",
+      "en": "Avocado, tempura flour, boiled shrimp, salmon with oil, Japanese mayonnaise, melange, nori, vegetable oil, Japanese rice, cheddar cheese, unagi sauce, panko breadcrumbs, marinated shiitake",
+      "pl": "Awokado, mąka w tempurze, gotowana krewetka, łosoś z oliwą, majonez japoński, melanż, nori, olej roślinny, ryż japoński, ser cheddar, sos unagi, rolka tarta panko, marynowane shiitake"
+    },
+    "weightGrams": 350,
+    "price": 42900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/u/sushi_burger_with_shrimp_salmon_and_kampio_new_listing_1_1.webp",
+    "slug": "sushi-burger-with-shrimp-salmon-and-shiitake-mushroom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/u/sushi_burger_with_shrimp_salmon_and_kampio_1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/u/sushi_burger_with_shrimp_salmon_and_kampio_1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-burger-z-krevetkoju",
+    "categories": [
+      "burgers"
+    ],
+    "name": {
+      "uk": "Суші бургер з креветкою",
+      "en": "Sushi burger with shrimp",
+      "pl": "Burger sushi z krewetkami"
+    },
+    "ingredients": {
+      "uk": "Авокадо, борошно темпурне, креветка тигрова, масаго, норі, огірок, рис, сир філадельфія, соус спайс, соус унагі, сухарі панко, яйце куряче",
+      "en": "Avocado, tempura flour, tiger shrimp, masago, nori, cucumber, rice, Philadelphia cheese, spicy sauce, unagi sauce, panko breadcrumbs, chicken egg",
+      "pl": "Awokado, mąka w tempurze, krewetka tygrysia, masago, nori, ogórek, ryż, serek Philadelphia, pikantny sos, sos unagi, rolka tarta panko, jajo kurze"
+    },
+    "weightGrams": 330,
+    "price": 32900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/u/sushi_burger_with_shrimp_listing.webp",
+    "slug": "sushi-burger-z-krevetkoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/u/sushi_burger_with_shrimp.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/u/sushi_burger_with_shrimp.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-burger-z-lososem",
+    "categories": [
+      "burgers"
+    ],
+    "name": {
+      "uk": "Суші бургер з лососем",
+      "en": "Sushi burger with salmon",
+      "pl": "Burger sushi z łososiem"
+    },
+    "ingredients": {
+      "uk": "Ікра масаго, авокадо, лосось, норі, огірок, рис, сир філадельфія, соус унагі, соус-японський манго, сухарі панко, яйце куряче",
+      "en": "Masago caviar, avocado, salmon, nori, cucumber, rice, Philadelphia cheese, unagi sauce, Japanese mango sauce, panko breadcrumbs, chicken egg",
+      "pl": "Kawior masago, awokado, łosoś, nori, ogórek, ryż, serek Philadelphia, sos unagi, sos japońskie mango, rolka tarta panko, jajo kurze"
+    },
+    "weightGrams": 330,
+    "price": 37900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/i/file_389_1.webp",
+    "slug": "sushi-burger-z-lososem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/3/2/321-100_2__1.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/3/2/321-100_2__1.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-burger-z-tuncem",
+    "categories": [
+      "burgers"
+    ],
+    "name": {
+      "uk": "Суші бургер з тунцем",
+      "en": "Sushi burger with tuna",
+      "pl": "Burger sushi z tuńczykiem"
+    },
+    "ingredients": {
+      "uk": "Борошно темпурне, масаго, норі, огірок, рис, сир філадельфія, соус спайс, соус унагі, сухарі панко, тунець, чука, яйце куряче",
+      "en": "Tempura flour, masago, nori, cucumber, rice, Philadelphia cheese, spicy sauce, unagi sauce, panko breadcrumbs, tuna, chuka, chicken egg",
+      "pl": "Mąka w tempurze, masago, nori, ogórek, ryż, serek Philadelphia, pikantny sos, sos unagi, rolka tarta panko, tuńczyk, chuka, jajo kurze"
+    },
+    "weightGrams": 330,
+    "price": 30900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/u/sushi_burger_with_tuna_listing.webp",
+    "slug": "sushi-burger-z-tuncem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/u/sushi_burger_with_tuna.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/u/sushi_burger_with_tuna.webp"
+      ]
+    ]
+  }
+]

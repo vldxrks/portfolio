@@ -1,0 +1,103 @@
+[
+  {
+    "id": "party-kombo-miks",
+    "categories": [
+      "party",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Party-комбо Супер мікс",
+      "en": "Super Mix party combo",
+      "pl": "Zestaw Party Super Mix"
+    },
+    "ingredients": {
+      "uk": "Піца з Прошутто та каперсами (32 см) (610 г. Тісто ферментоване, соус томатний, сир моцарелла, ковбаски мисливські, прошутто котто, каперси, помідор, руккола.); Піца з Куркою та ананасами (32 см) (520 г. Ферментоване тісто, томатна основа, фермерська моцарелла, курка су-вид, ананас.); Піца Мехікана (32 см) Гостра* (600 г. Ферментоване тісто, фермерська моцарелла, томатна основа, перець халапеньо, кукурудза, мисливськи ковбаски, соус спайсі.)",
+      "en": "Pizza with prosciutto and capers (32 cm) (610 g. Fermented dough, tomato sauce, mozzarella cheese, hunter’s sausage, prosciutto cotto, capers, tomato, arugula.); Chicken and pineapple pizza (32 cm) (520 g. Fermented dough, tomato base, farm mozzarella, sous vide chicken, pineapple.); Pizza Mexicana (32 cm) Spicy* (600 g. Fermented dough, farm mozzarella, tomato base, jalapeño pepper, corn, hunter’s sausage, spicy sauce.)",
+      "pl": "Pizza z prosciutto i kaparami (32 cm) (610 g. Ciasto fermentowane, sos pomidorowy, ser mozzarella, kiełbaski myśliwskie, prosciutto cotto, kapary, pomidor, rukola.); Pizza z kurczakiem i ananasem (32 cm) (520 g. Ciasto fermentowane, baza pomidorowa, mozzarella zagrodowa, kurczak sous vide, ananas.); Pizza Mexicana (32 cm) Ostra* (600 g. Ciasto fermentowane, mozzarella zagrodowa, baza pomidorowa, papryczka jalapeño, kukurydza, kiełbaski myśliwskie, sos ostry.)"
+    },
+    "weightGrams": 1730,
+    "price": 79900,
+    "referencePrice": 87900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/a/party_combo_super_mix_updated_new_new_photo_listing.webp",
+    "slug": "party-kombo-miks",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/a/party_combo_super_mix_updated_new_new_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/a/party_combo_super_mix_updated_new_new_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "party-kombo-tomatne",
+    "categories": [
+      "party",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Party-комбо М'ясне",
+      "en": "Meat party combo",
+      "pl": "Mięsny zestaw Party"
+    },
+    "ingredients": {
+      "uk": "Піца Мисливська з котто (32 см) (510 г. Ферментоване тісто, фермерська моцарелла, томатна основа, мариновані огірки, мисливськи ковбаски, прошутто котто, томат.); Піца Пеппероні (32 см) Гостра* (450 г. Ферментоване тісто, томатна основа, фермерська моцарелла, салямі піканте, перець халапеньо, сир пармезан джугас.); Піца Наполі з курчам (32 см) (490 г. Ферментоване тісто, сир моцарелла, томатна основа, курка су-вид, салямі наполі, томат.)",
+      "en": "Myslivska pizza with cotto (32 cm) (510 g. Fermented dough, farm mozzarella, tomato base, pickled cucumbers, myslivska sausages, prosciutto cotto, tomato); Pepperoni pizza (32 cm) Spicy* (450 g. Fermented dough, tomato base, farm mozzarella, salami picante, jalapeño pepper, parmesan jugas cheese.); Napoli pizza with chicken (32 cm) (490 g. Fermented dough, mozzarella cheese, tomato base, sous vide chicken, Napoli salami, tomato.)",
+      "pl": "Pizza Myslivska z cotto (32 cm) (510 g. Ciasto fermentowane, mozzarella zagrodowa, baza pomidorowa, ogórki kiszone, kiełbaski myśliwskie, prosciutto cotto, pomidor); Pizza Pepperoni (32 cm) Ostra* (450 g. Ciasto fermentowane, baza pomidorowa, mozzarella zagrodowa, salami picante, papryczka jalapeño, parmezan jugas.); Pizza Napoli z kurczakiem (32 cm) (490 g. Ciasto fermentowane, ser mozzarella, baza pomidorowa, kurczak sous vide, salami Napoli, pomidor.)"
+    },
+    "weightGrams": 1450,
+    "price": 79900,
+    "referencePrice": 89900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/a/party_combo_meat_updated_photo_listing_new.webp",
+    "slug": "party-kombo-tomatne",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/a/party_combo_meat_updated_photo_new.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/a/party_combo_meat_updated_photo_new.webp"
+      ]
+    ]
+  },
+  {
+    "id": "party-kombo-vershkove",
+    "categories": [
+      "party",
+      "pizza"
+    ],
+    "name": {
+      "uk": "Party-комбо Вершкове",
+      "en": "Creamy party combo",
+      "pl": "Śmietankowy zestaw Party"
+    },
+    "ingredients": {
+      "uk": "Піца з грибами (32 см) (520 г. Тісто ферментоване, соус вершковий, паста трюфельна, шпинат, сир моцарелла, гриби (гливи або печериці), гриби печериці смажені, соус унагі.); Піца Сирний мікс (32 см) (490 г. Ферментоване тісто, сир моцарелла, вершкова основа, сир пармезан, сир чеддер, сир дор блю.); Піца з Креветками та ананасами (32 см) (530 г. Тісто ферментоване, соус вершковий, шпинат, сир моцарелла, креветки тигрові, ананас консервований.)",
+      "en": "Pizza with mushrooms (32 cm) (520 g. Fermented dough, cream sauce, truffle paste, spinach, mozzarella cheese, mushrooms (mushrooms or porcini mushrooms), fried porcini mushrooms, unagi sauce.); Cheese mix pizza (32 cm) (490 g. Fermented dough, mozzarella cheese, cream base, Parmesan cheese, cheddar cheese, dor bleu cheese.); Pizza with shrimps and pineapples (32 cm) (530 g. Fermented dough, cream sauce, spinach, mozzarella cheese, tiger shrimps, canned pineapple.)",
+      "pl": "Pizza z pieczarkami (32 cm) (520 g. Ciasto fermentowane, sos śmietanowy, pasta truflowa, szpinak, ser mozzarella, pieczarki (pieczarki lub borowiki), borowiki smażone, sos unagi.); Pizza Mix Serów (32 cm) (490 g. Ciasto fermentowane, ser mozzarella, baza śmietanowa, parmezan, ser cheddar, ser dor bleu.); Pizza z krewetkami i ananasami (32 cm) (530 g. Ciasto fermentowane, sos śmietanowy, szpinak, ser mozzarella, krewetki tygrysie, ananas w puszce.)"
+    },
+    "weightGrams": 1560,
+    "price": 79900,
+    "referencePrice": 89900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/p/a/party_combo_creamy_updated_photo_listing_1.webp",
+    "slug": "party-kombo-vershkove",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/p/a/party_combo_creamy_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/p/a/party_combo_creamy_updated_photo.webp"
+      ]
+    ]
+  }
+]

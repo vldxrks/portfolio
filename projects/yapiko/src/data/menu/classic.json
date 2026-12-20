@@ -1,0 +1,493 @@
+[
+  {
+    "id": "rol-zi-slabosolenim-lososem-u-tobiko",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол каліфорнія з лососем",
+      "en": "California roll with salmon",
+      "pl": "Rolka kalifornijska z łososiem"
+    },
+    "ingredients": {
+      "uk": "Ікра тобіко, авокадо, лосось, майонез японський, норі, огірок, рис японський",
+      "en": "Tobiko caviar, avocado, salmon, Japanese mayonnaise, nori, cucumber, Japanese rice",
+      "pl": "Kawior tobiko, awokado, łosoś, majonez japoński, nori, ogórek, ryż japoński"
+    },
+    "weightGrams": 230,
+    "pieces": 6,
+    "price": 34900,
+    "tags": [
+      "Традиційний"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/l/classic_california_roll_with_salmon_listing.webp",
+    "slug": "rol-zi-slabosolenim-lososem-u-tobiko",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/l/classic_california_roll_with_salmon.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/l/classic_california_roll_with_salmon.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-z-lososem-ta-mango",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол з подвійним лососем та манго соусом",
+      "en": "Roll with double salmon and mango sauce",
+      "pl": "Rolka z podwójnym łososiem i sosem mango"
+    },
+    "ingredients": {
+      "uk": "Авокадо, лосось, лосось с/с, майонез японський, норі, рис японський, соус манго, соус унагі, тобіко",
+      "en": "Avocado, salmon, lightly salted salmon, Japanese mayonnaise, nori, Japanese rice, mango sauce, unagi sauce, tobiko",
+      "pl": "Awokado, łosoś, lekko solony łosoś, majonez japoński, nori, ryż japoński, sos mango, sos unagi, tobiko"
+    },
+    "weightGrams": 285,
+    "pieces": 8,
+    "price": 42900,
+    "tags": [
+      "Традиційний"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/r/o/royal_roll_with_double_salmon_and_mango_listing.webp",
+    "slug": "rol-z-lososem-ta-mango",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/r/o/royal_roll_with_double_salmon_and_mango.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/r/o/royal_roll_with_double_salmon_and_mango.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-maki-z-vugrom",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол макі з вугром",
+      "en": "Maki roll with eel",
+      "pl": "Rolka Maki z węgorzem"
+    },
+    "ingredients": {
+      "uk": "Вугор, кунжут кімчі, норі, рис японський, соус унагі",
+      "en": "Eel, kimchi sesame, nori, Japanese rice, unagi sauce",
+      "pl": "Węgorz, sezam kimchi, nori, ryż japoński, sos unagi"
+    },
+    "weightGrams": 120,
+    "pieces": 8,
+    "price": 20900,
+    "tags": [
+      "Традиційний"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/e/e/eel_maki_lsting.webp",
+    "slug": "rol-maki-z-vugrom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/e/e/eel_maki.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/e/e/eel_maki.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-maki-z-avokado",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол макі з авокадо",
+      "en": "Avocado maki",
+      "pl": "Maki z awokado"
+    },
+    "ingredients": {
+      "uk": "Авокадо, норі, рис японський",
+      "en": "Avocado, nori, Japanese rice",
+      "pl": "Awokado, nori, ryż japoński"
+    },
+    "weightGrams": 115,
+    "pieces": 8,
+    "price": 13900,
+    "tags": [
+      "Традиційний"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/a/v/avocado_maki_listing.webp",
+    "slug": "rol-maki-z-avokado",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/a/v/avocado_maki.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/a/v/avocado_maki.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-maki-z-chukoju",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол макі з чукою",
+      "en": "Chuka maki",
+      "pl": "Maki z chuką"
+    },
+    "ingredients": {
+      "uk": "Норі, рис японський, чука",
+      "en": "Nori, Japanese rice, chuka",
+      "pl": "Nori, ryż japoński, chuka"
+    },
+    "weightGrams": 115,
+    "pieces": 8,
+    "price": 11900,
+    "tags": [
+      "Традиційний"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/h/chuka_maki_listing.webp",
+    "slug": "rol-maki-z-chukoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/h/chuka_maki.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/h/chuka_maki.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-maki-z-krevetkoju",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол макі з креветкою",
+      "en": "Maki roll with shrimp",
+      "pl": "Rolka Maki z krewetkami"
+    },
+    "ingredients": {
+      "uk": "Креветка відварена, майонез японський, норі, рис японський",
+      "en": "Boiled shrimp, Japanese mayonnaise, nori, Japanese rice",
+      "pl": "Gotowane krewetki, majonez japoński, nori, ryż japoński"
+    },
+    "weightGrams": 125,
+    "pieces": 8,
+    "price": 16900,
+    "tags": [
+      "Традиційний"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/h/shrimp_maki_listing.webp",
+    "slug": "rol-maki-z-krevetkoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/h/shrimp_maki.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/h/shrimp_maki.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-futomaki-ovochevij",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Футомакі з авокадо та овочами",
+      "en": "Futomaki roll with avocado and vegetables",
+      "pl": "Rolka Futomaki z awokado i warzywami"
+    },
+    "ingredients": {
+      "uk": "Авокадо, айсберг, кунжут кімчі, норі, огірок, рис японський, соус унагі, чука, шиїтаке маринований",
+      "en": "Avocado, iceberg, kimchi sesame, nori, cucumber, Japanese rice, unagi sauce, chuka, marinated shiitake",
+      "pl": "Awokado, góra lodowa, sezamowe kimchi, nori, ogórek, ryż japoński, sos unagi, chuka, marynowane shiitake"
+    },
+    "weightGrams": 240,
+    "pieces": 8,
+    "price": 17900,
+    "tags": [
+      "Традиційний"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/u/futomaki_roll_with_avocado_and_vegetables_listing.webp",
+    "slug": "rol-futomaki-ovochevij",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/u/futomaki_roll_with_avocado_and_vegetables.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/u/futomaki_roll_with_avocado_and_vegetables.webp"
+      ]
+    ]
+  },
+  {
+    "id": "maki-rol-z-tuncem-ta-sousom-spajs",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол макі з тунцем і соусом спайс",
+      "en": "Spicy tuna maki",
+      "pl": "Maki z pikantnym tuńczykiem"
+    },
+    "ingredients": {
+      "uk": "Норі, рис японський, соус спайс, тунець",
+      "en": "Nori, Japanese rice, spicy sauce, tuna",
+      "pl": "Nori, ryż japoński, pikantny sos, tuńczyk"
+    },
+    "weightGrams": 130,
+    "pieces": 8,
+    "price": 15900,
+    "tags": [
+      "Традиційний"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/m/a/maki_roll_with_tuna_and_spicy_sauce_listing.webp",
+    "slug": "maki-rol-z-tuncem-ta-sousom-spajs",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/m/a/maki_roll_with_tuna_and_spicy_sauce.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/m/a/maki_roll_with_tuna_and_spicy_sauce.webp"
+      ]
+    ]
+  },
+  {
+    "id": "maki-rol-z-ogirkom",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол макі з огірком",
+      "en": "Cucumber maki",
+      "pl": "Maki z ogórkiem"
+    },
+    "ingredients": {
+      "uk": "Норі, огірок, рис японський",
+      "en": "Nori, cucumber, Japanese rice",
+      "pl": "Nori, ogórek, ryż japoński"
+    },
+    "weightGrams": 110,
+    "pieces": 8,
+    "price": 9900,
+    "tags": [
+      "Традиційний"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/m/a/maki_with_cucumber_new_photo_listing.webp",
+    "slug": "maki-rol-z-ogirkom",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/m/a/maki_with_cucumber_new_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/m/a/maki_with_cucumber_new_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-kalifornija-z-krevetkoju",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол каліфорнія з креветкою",
+      "en": "California roll with shrimp",
+      "pl": "Rolka kalifornijska z krewetkami"
+    },
+    "ingredients": {
+      "uk": "Ікра тобіко, авокадо, креветка відварена, майонез японський, норі, рис японський",
+      "en": "Tobiko caviar, avocado, boiled shrimp, Japanese mayonnaise, nori, Japanese rice",
+      "pl": "Kawior tobiko, awokado, gotowana krewetka, majonez japoński, nori, ryż japoński"
+    },
+    "weightGrams": 210,
+    "pieces": 6,
+    "price": 32900,
+    "tags": [
+      "Традиційний"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/l/classic_california_roll_with_shrimp_listing_1.webp",
+    "slug": "rol-kalifornija-z-krevetkoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/l/classic_california_roll_with_shrimp.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/l/classic_california_roll_with_shrimp.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-z-krevetkoju-ta-lososem",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол сяке з креветкою",
+      "en": "Salmon and prawn roll",
+      "pl": "Rolka z łososiem i krewetkami"
+    },
+    "ingredients": {
+      "uk": "Ікра тобіко, креветка відварена, лосось, майонез японський, норі, огірок, рис японський",
+      "en": "Tobiko caviar, boiled shrimp, salmon, Japanese mayonnaise, nori, cucumber, Japanese rice",
+      "pl": "Kawior tobiko, gotowana krewetka, łosoś, majonez japoński, nori, ogórek, ryż japoński"
+    },
+    "weightGrams": 250,
+    "pieces": 8,
+    "price": 34900,
+    "tags": [
+      "Традиційний",
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/l/classic_roll_sake_with_shrimp_listing.webp",
+    "slug": "rol-z-krevetkoju-ta-lososem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/l/classic_roll_sake_with_shrimp.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/l/classic_roll_sake_with_shrimp.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-futomaki-z-lososem-i-tobiko",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол футомакі з лососем та тобіко",
+      "en": "Salmon and tobiko futomaki",
+      "pl": "Futomaki z łososiem i tobiko"
+    },
+    "ingredients": {
+      "uk": "Ікра тобіко, авокадо, лосось, майонез японський, норі, рис японський, цибуля зелена",
+      "en": "Tobiko caviar, avocado, salmon, Japanese mayonnaise, nori, Japanese rice, spring onion",
+      "pl": "Kawior tobiko, awokado, łosoś, majonez japoński, nori, ryż japoński, dymka"
+    },
+    "weightGrams": 210,
+    "pieces": 8,
+    "price": 32900,
+    "tags": [
+      "Традиційний"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/c/l/classic_futomaki_with_salmon_and_tobiko_listing.webp",
+    "slug": "rol-futomaki-z-lososem-i-tobiko",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/c/l/classic_futomaki_with_salmon_and_tobiko.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/c/l/classic_futomaki_with_salmon_and_tobiko.webp"
+      ]
+    ]
+  },
+  {
+    "id": "rol-futomaki-fresh-z-lososem-tuncem-ta-krevetkoju",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол Футомакі з лососем, тунцем та креветкою",
+      "en": "Futomaki roll with salmon, tuna and shrimp",
+      "pl": "Rolka Futomaki z łososiem, tuńczykiem i krewetkami"
+    },
+    "ingredients": {
+      "uk": "Креветка тигрова відварена, лосось, норі, огірок, рис японський, соус кімчі, такуан, тунець",
+      "en": "Boiled tiger shrimp, salmon, nori, cucumber, Japanese rice, kimchi sauce, takuan, tuna",
+      "pl": "Gotowana krewetka tygrysia, łosoś, nori, ogórek, ryż japoński, sos kimchi, takuan, tuńczyk"
+    },
+    "weightGrams": 270,
+    "pieces": 8,
+    "price": 29900,
+    "tags": [
+      "Традиційний"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/u/futomaki_with_salmon_tuna_and_shrimp_listing.webp",
+    "slug": "rol-futomaki-fresh-z-lososem-tuncem-ta-krevetkoju",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/u/futomaki_with_salmon_tuna_and_shrimp.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/u/futomaki_with_salmon_tuna_and_shrimp.webp"
+      ]
+    ]
+  },
+  {
+    "id": "roll-s-lososem",
+    "categories": [
+      "classic",
+      "rolls"
+    ],
+    "name": {
+      "uk": "Рол макі з лососем",
+      "en": "Salmon maki",
+      "pl": "Maki z łososiem"
+    },
+    "ingredients": {
+      "uk": "Лосось/слабосолоний лосось, норі, японський рис",
+      "en": "Salmon/lightly salted salmon, nori, Japanese rice",
+      "pl": "Łosoś/łosoś lekko solony, nori, ryż japoński"
+    },
+    "weightGrams": 120,
+    "pieces": 8,
+    "price": 20900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/f24191c37f346f43e391d349417b441c/m/a/maki_roll_photo_update_listing.jpg",
+    "slug": "roll-s-lososem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/m/a/maki_roll_photo_update.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/m/a/maki_roll_photo_update.webp"
+      ]
+    ]
+  }
+]

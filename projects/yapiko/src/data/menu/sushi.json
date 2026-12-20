@@ -1,0 +1,360 @@
+[
+  {
+    "id": "nigiri",
+    "categories": [
+      "sushi"
+    ],
+    "name": {
+      "uk": "Суші лосось",
+      "en": "Salmon nigiri",
+      "pl": "Nigiri z łososiem"
+    },
+    "ingredients": {
+      "uk": "Лосось, рис японський",
+      "en": "Salmon, Japanese rice",
+      "pl": "Łosoś, ryż japoński"
+    },
+    "weightGrams": 35,
+    "price": 5900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/i/file_139.webp",
+    "slug": "sushi-losos",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/i/file_152.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/i/file_152.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-tigrovaja-krevetka",
+    "categories": [
+      "sushi"
+    ],
+    "name": {
+      "uk": "Суші тигрова креветка",
+      "en": "Tiger prawn nigiri",
+      "pl": "Nigiri z krewetką tygrysią"
+    },
+    "ingredients": {
+      "uk": "Креветка тигрова, рис японський",
+      "en": "Tiger shrimp, Japanese rice",
+      "pl": "Krewetki tygrysie, ryż japoński"
+    },
+    "weightGrams": 30,
+    "price": 5500,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/i/file_222.webp",
+    "slug": "sushi-tigrovaja-krevetka",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/i/file_154.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/i/file_154.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-ugor",
+    "categories": [
+      "sushi"
+    ],
+    "name": {
+      "uk": "Суші вугор",
+      "en": "Eel nigiri",
+      "pl": "Nigiri z węgorzem"
+    },
+    "ingredients": {
+      "uk": "Вугор, кунжут кімчі, норі, рис японський, соус унагі",
+      "en": "Eel, kimchi sesame, nori, Japanese rice, unagi sauce",
+      "pl": "Węgorz, sezam kimchi, nori, ryż japoński, sos unagi"
+    },
+    "weightGrams": 35,
+    "price": 5900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/_/-/_-01_2_1.webp",
+    "slug": "sushi-ugor",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/i/file_153.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/i/file_153.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-so-slabosolenym-lososem",
+    "categories": [
+      "sushi"
+    ],
+    "name": {
+      "uk": "Суші зі слабосолоним лососем",
+      "en": "Lightly salted salmon nigiri",
+      "pl": "Nigiri z lekko solonym łososiem"
+    },
+    "ingredients": {
+      "uk": "Рис японський, с/с лосось",
+      "en": "Japanese rice, s/s salmon",
+      "pl": "Ryż japoński, łosoś s/s"
+    },
+    "weightGrams": 35,
+    "price": 5900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/f/i/file_221.webp",
+    "slug": "sushi-so-slabosolenym-lososem",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/f/i/file_151.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/f/i/file_151.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-spajs-s-lososem-1",
+    "categories": [
+      "sushi"
+    ],
+    "name": {
+      "uk": "Суші спайс з лососем",
+      "en": "Spicy salmon sushi",
+      "pl": "Pikantne sushi z łososiem"
+    },
+    "ingredients": {
+      "uk": "Лосось, норі, рис японський, соус спайс, тобіко",
+      "en": "Salmon, nori, Japanese rice, spicy sauce, tobiko",
+      "pl": "Łosoś, nori, ryż japoński, pikantny sos, tobiko"
+    },
+    "weightGrams": 70,
+    "pieces": 2,
+    "price": 9900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/u/sushi_spice_with_salmon_updated_photo_listing.webp",
+    "slug": "sushi-spajs-s-lososem-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/u/sushi_spice_with_salmon_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/u/sushi_spice_with_salmon_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-spajs-s-krevetkami-1",
+    "categories": [
+      "sushi"
+    ],
+    "name": {
+      "uk": "Суші спайс з креветками",
+      "en": "Spicy prawn sushi",
+      "pl": "Pikantne sushi z krewetkami"
+    },
+    "ingredients": {
+      "uk": "Креветки тигрові, норі, рис японський, соус спайс, Тобіко",
+      "en": "Tiger prawns, nori, Japanese rice, spicy sauce, Tobiko",
+      "pl": "Krewetki tygrysie, nori, ryż japoński, pikantny sos, Tobiko"
+    },
+    "weightGrams": 70,
+    "pieces": 2,
+    "price": 9900,
+    "tags": [
+      "Хіт"
+    ],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/p/spice_with_shrimp_updated_photo_listing.webp",
+    "slug": "sushi-spajs-s-krevetkami-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/p/spice_with_shrimp_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/p/spice_with_shrimp_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-spajs-z-tuncem-1",
+    "categories": [
+      "sushi"
+    ],
+    "name": {
+      "uk": "Суші спайс з тунцем",
+      "en": "Spicy tuna sushi",
+      "pl": "Pikantne sushi z tuńczykiem"
+    },
+    "ingredients": {
+      "uk": "Норі, рис японський, соус спайс, тунець",
+      "en": "Nori, Japanese rice, spicy sauce, tuna",
+      "pl": "Nori, ryż japoński, pikantny sos, tuńczyk"
+    },
+    "weightGrams": 70,
+    "pieces": 2,
+    "price": 9900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/u/sushi_spice_with_tuna_update_listing.webp",
+    "slug": "sushi-spajs-z-tuncem-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/u/sushi_spice_with_tuna_update.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/u/sushi_spice_with_tuna_update.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-spajs-s-ugrem-1",
+    "categories": [
+      "sushi"
+    ],
+    "name": {
+      "uk": "Суші спайс з вугрем",
+      "en": "Spicy eel sushi",
+      "pl": "Pikantne sushi z węgorzem"
+    },
+    "ingredients": {
+      "uk": "Вугор, норі, рис японський, соус спайс",
+      "en": "Eel, nori, Japanese rice, spicy sauce",
+      "pl": "Węgorz, nori, ryż japoński, pikantny sos"
+    },
+    "weightGrams": 70,
+    "pieces": 2,
+    "price": 11900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/u/sushi_spice_with_eel_for_kiev_listing.webp",
+    "slug": "sushi-spajs-s-ugrem-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/u/sushi_spice_with_eel_for_kiev.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/u/sushi_spice_with_eel_for_kiev.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-spajs-z-grebincem-i-tobiko-1",
+    "categories": [
+      "sushi"
+    ],
+    "name": {
+      "uk": "Суші спайс з гребінцем і тобіко",
+      "en": "Spicy scallop and tobiko sushi",
+      "pl": "Pikantne sushi z przegrzebkiem i tobiko"
+    },
+    "ingredients": {
+      "uk": "Гребінець, норі, рис японський, соус спайс, тобіко",
+      "en": "Scallop, nori, Japanese rice, spicy sauce, tobiko",
+      "pl": "Przegrzebek, nori, ryż japoński, pikantny sos, tobiko"
+    },
+    "weightGrams": 70,
+    "pieces": 2,
+    "price": 10900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/p/spice_sushi_with_scallop_and_tobiko_listing.webp",
+    "slug": "sushi-spajs-z-grebincem-i-tobiko-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/p/spice_sushi_with_scallop_and_tobiko_for_tovar.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/p/spice_sushi_with_scallop_and_tobiko_for_tovar.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-spajs-surimi-1",
+    "categories": [
+      "sushi"
+    ],
+    "name": {
+      "uk": "Суші спайс сурімі",
+      "en": "Spicy surimi sushi",
+      "pl": "Pikantne sushi z surimi"
+    },
+    "ingredients": {
+      "uk": "Масаго, норі, рис японський, соус спайс, сурімі",
+      "en": "Masago, nori, Japanese rice, spicy sauce, surimi",
+      "pl": "Masago, nori, ryż japoński, pikantny sos, surimi"
+    },
+    "weightGrams": 70,
+    "pieces": 2,
+    "price": 8900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/u/sushi_spice_with_surimi_updated_photo_listing.webp",
+    "slug": "sushi-spajs-surimi-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/u/sushi_spice_with_surimi_updated_photo.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/u/sushi_spice_with_surimi_updated_photo.webp"
+      ]
+    ]
+  },
+  {
+    "id": "sushi-spajs-s-chukoj-1",
+    "categories": [
+      "sushi"
+    ],
+    "name": {
+      "uk": "Суші спайс з чукою",
+      "en": "Spicy chuka sushi",
+      "pl": "Pikantne sushi z chuką"
+    },
+    "ingredients": {
+      "uk": "Кунжут кімчі, норі, рис японський, чука",
+      "en": "Kimchi sesame, nori, Japanese rice, chuka",
+      "pl": "Sezamowe kimchi, nori, ryż japoński, chuka"
+    },
+    "weightGrams": 70,
+    "pieces": 2,
+    "price": 7900,
+    "tags": [],
+    "image": "https://yapiko.ua/media/catalog/product/cache/69f425af3ab7ea65baead5634466a526/s/u/sushi_spice_with_chuka_for_kiev_listing.webp",
+    "slug": "sushi-spajs-s-chukoj-1",
+    "imageVariants": [
+      [
+        480,
+        "https://yapiko.ua/media/catalog/product/cache/64367267752708d6192e32463e64fa71/s/u/sushi_spice_with_chuka_for_kiev.webp"
+      ],
+      [
+        910,
+        "https://yapiko.ua/media/catalog/product/cache/e44258790a7b0a5c19ce96e21bda8de2/s/u/sushi_spice_with_chuka_for_kiev.webp"
+      ]
+    ]
+  }
+]
