@@ -1,120 +1,51 @@
 # Yapiko Kyiv
 
-Демонстраційний проєкт для портфоліо з київським меню Yapiko. Замовлення залишаються в браузері. Щоб замовити їжу, відкрийте офіційний сайт Yapiko.
+[Live demo](https://vldxrks.github.io/portfolio/yapiko/) · [Official Yapiko site](https://yapiko.ua/ua/kyiv/)
 
-https://vldxrks.github.io/portfolio/yapiko/
+A portfolio storefront built with React, TypeScript and Vite. Search the Kyiv menu, open a product page and try the cart. Checkout runs in the browser as a demo. Place real orders on the official site.
 
-## Запуск
+## Run locally
 
-Потрібен Node.js 20.19+ або 22.12+.
+Use Node.js 20.19 or later in the 20.x line, or Node.js 22.12 or later. From this folder, run:
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Команди `npm run build` і `npm run preview` збирають і відкривають статичну версію сайту. Змінні середовища для демо не потрібні.
+Use `npm test` to check order validation, cart limits, product URLs and generated HTML. Run `npm run build` and `npm run preview` to check the static build.
 
-## Каталог
+To try checkout, use a test number such as `+380501234567`. The cart clears after confirmation.
 
-Знімок [київського каталогу Yapiko](https://yapiko.ua/ua/kyiv/) від **19.12.2026** містить 230 унікальних позицій, зібраних зі сторінок розділів та їхньої пагінації. Дані розділено між JSON-файлами у `src/data/menu/`. Повторювані позиції мають один запис і можуть бути доступні в кількох розділах.
+## Menu and delivery data
 
-Назви, ціни, позначки й порції звірено з київським каталогом. Склад узято з карток страв, а рекламні формулювання замінено переліком інгредієнтів. У 16 товарів, для яких склад мав би значення, джерело його не публікує. Склад шопера не вказано. Для змінних порцій показано базову ціну. Остаточні ціни, наявність і параметри замовлення перевіряйте на сайті Yapiko. Фото завантажуються з офіційного каталогу. Якщо файл недоступний, картка показує заглушку.
+The menu is a snapshot of the [Kyiv catalog](https://yapiko.ua/ua/kyiv/) from December 19, 2026. It includes 230 products. The category files are in `src/data/menu/`. A product can appear in several categories. Some listings omit ingredients, and variable portions show the base price. Product photos load from Yapiko, with a fallback when a photo is unavailable.
 
-Мови сайту: українська, англійська й польська. Українська відкривається за замовчуванням. Вибрана мова зберігається в браузері.
+The interface defaults to Ukrainian. English and Polish are available in the language switcher, and the browser remembers the selection.
 
-## Доставка
+Standard delivery zones list UAH 99 for orders below UAH 499 and free delivery from UAH 499. The zone map lists about 45 minutes. Yapiko's general delivery page lists delivery from 30 minutes. Eligible items are 10% off for pickup. Check current prices, availability and the rules for your address with Yapiko. [Delivery and payment](https://yapiko.ua/ua/kyiv/shipping-and-payment/) · [Locations](https://yapiko.ua/ua/yak-nas-znayti-3/)
 
-У зонах зі стандартним тарифом доставка коштує 99 грн для замовлень до 499 грн. Від 499 грн вона безплатна. Орієнтир на карті складає 45 хвилин, на загальній сторінці доставки вказано від 30 хвилин. [Доставка й оплата Yapiko](https://yapiko.ua/ua/kyiv/shipping-and-payment/)
+## GitHub Pages
 
-Самовивіз звичайних позицій розраховується зі знижкою 10%. Мінімальна сума для конкретної адреси та умови поза підтвердженими зонами потребують уточнення. [Адреси Yapiko](https://yapiko.ua/ua/yak-nas-znayti-3/)
+In `vldxrks/portfolio`, `.github/workflows/pages.yml` builds this folder on Node.js 22, runs the tests and copies `dist/` to `yapiko/` inside the Pages artifact. GitHub Actions publishes it from `main`.
 
-Для тестового оформлення можна ввести номер `+380501234567`. Після підтвердження демо кошик очищається.
-
-## Шрифти
-
-Clash Display і General Sans підключено локально. Для кирилиці використовується Manrope. [Clash Display](https://www.fontshare.com/fonts/clash-display) · [General Sans](https://www.fontshare.com/fonts/general-sans) · [Ліцензія Fontshare](https://www.fontshare.com/licenses/itf-ffl)
-
-## Логотип і прев’ю
-
-Повний логотип і компактний знак узято з [офіційної шапки Yapiko](https://yapiko.ua/ua/kyiv/).
-Вихідні SVG збережено у `public/brand/`. Компонент `BrandLogo` змінює колір
-без змін векторних контурів. Favicon, Apple Touch Icon та Open Graph зображення
-створено з цих самих SVG.
-
-Під час публікації задайте `YAPIKO_PUBLIC_URL` як повну адресу проєкту з підпапкою.
-Збірка використає її для абсолютної адреси Open Graph зображення.
-
-## Безпека
-
-`npm test` перевіряє валідацію демоформи. Production-збірка створює
-`dist/_headers` для Netlify, а `npm run preview` віддає такі самі HTTP-заголовки.
-Деталі наведено у [звіті аудиту](docs/security-audit.md).
-
-## Публікація в наявному портфоліо на GitHub Pages
-
-Використовуйте Node.js 22. Збережіть вихідний код проєкту в окремій папці,
-наприклад `projects/yapiko/`. Скопіюйте файли цього проєкту без його каталогу
-`.git/`, `node_modules/` і попередньої збірки `dist/`.
-
-Збирайте з повною адресою, за якою демо буде доступне. Для репозиторію
-`portfolio` і підпапки `yapiko` це `https://USERNAME.github.io/portfolio/yapiko/`.
-Для власного домену приклад адреси має вигляд `https://example.com/yapiko/`.
-Збірка використовує цю адресу для шляхів до файлів, маршрутів і SEO.
-
-Виконайте з кореня репозиторію портфоліо. Замініть `USERNAME` і `dist-portfolio`
-своїм іменем користувача та папкою, яку вже публікує портфоліо.
+`YAPIKO_PUBLIC_URL` is the full public address including the subdirectory. Vite uses it for asset paths and internal routes. The build uses it for canonical URLs, the sitemap and social previews. To reproduce the production build from the portfolio root:
 
 ```sh
 npm ci --prefix projects/yapiko
-YAPIKO_PUBLIC_URL=https://USERNAME.github.io/portfolio/yapiko/ npm run build --prefix projects/yapiko
-mkdir -p dist-portfolio/yapiko
-cp -R projects/yapiko/dist/. dist-portfolio/yapiko/
+YAPIKO_PUBLIC_URL=https://vldxrks.github.io/portfolio/yapiko/ npm run build --prefix projects/yapiko
 ```
 
-- **GitHub Actions.** Додайте ці кроки до наявного процесу після збірки портфоліо
-  та перед `actions/upload-pages-artifact`. Завантажуйте весь артефакт портфоліо
-  з новою підпапкою `yapiko/`. Якщо workflow вже налаштований, використовуйте
-  його джерело публікації. [Налаштування джерела GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-- **Публікація з гілки.** Якщо Pages уже читає корінь гілки або папку `docs/`,
-  додайте `yapiko/` саме туди. Наприклад, для джерела `docs/` замініть
-  `dist-portfolio` у командах на `docs`. Комітьте лише файли підпапки проєкту.
-- **Посилання з портфоліо.** Додайте посилання на `./yapiko/` з головної або
-  використовуйте повну адресу проєкту з будь-якої вкладеної сторінки.
+For a local subdirectory check, build and preview with `YAPIKO_BASE_PATH` set to `/portfolio/yapiko/` in both commands. Open `/portfolio/yapiko/menu/sushi-losos/`. Each product gets its own `index.html`. Builds without a public URL set `noindex`.
 
-Локально можна перевірити підпапку до вибору публічної адреси:
+## Netlify
 
-```sh
-YAPIKO_BASE_PATH=/portfolio/yapiko/ npm run build
-YAPIKO_BASE_PATH=/portfolio/yapiko/ npm run preview
-```
+Point Netlify at this project folder. `netlify.toml` sets Node.js 22, runs `npm run build` and publishes `dist/`. Set `YAPIKO_PUBLIC_URL` to the final address. Netlify reads `dist/_headers` and uses `dist/404.html` for a standalone deployment. GitHub Pages uses the portfolio's root 404 page for missing URLs.
 
-Відкрийте `/portfolio/yapiko/menu/sushi-losos/`. Публічна збірка містить
-окремий `index.html` для кожної позиції, тому пряме посилання працює без
-SPA-редиректів. Під час локального тесту з одним `YAPIKO_BASE_PATH` сторінки
-мають `noindex`.
+The build sets a Content Security Policy and referrer policy in the HTML for static hosting. See the [security audit](docs/security-audit.md) for details. Crawlers read `robots.txt` at the host root. The published [Yapiko sitemap](https://vldxrks.github.io/portfolio/yapiko/sitemap.xml) can be submitted separately.
 
-## Публікація на Netlify
+## Assets
 
-Підключіть репозиторій до Netlify. Якщо проєкт лежить у монорепозиторії,
-виберіть його папку як Base directory. `netlify.toml` задає Node.js 22,
-команду `npm run build` і папку публікації `dist`. Додайте
-`YAPIKO_PUBLIC_URL` із повною адресою застосунку. Для окремого сайту це
-адреса домену з кінцевим `/`. Netlify використовує `dist/_headers` та
-`dist/404.html`. [Документація Netlify про заголовки](https://docs.netlify.com/manage/routing/headers/) · [Документація Netlify про 404](https://docs.netlify.com/manage/routing/redirects/redirect-options/#custom-404-page-handling)
+The Yapiko logo and mark come from the official site. The original SVGs are in `public/brand/`. `BrandLogo` recolors the vectors for the storefront. The icons and social preview use the same marks.
 
-## SEO та 404
-
-- Збірка додає українські title, description та Open Graph до HTML кожної
-  позиції. Сторінка оновлює ці поля під час перемикання мови. З
-  `YAPIKO_PUBLIC_URL` збірка також додає canonical і `sitemap.xml`.
-- Google читає `robots.txt` лише в корені хоста. Для підпапки у портфоліо
-  залиште наявний кореневий файл та за потреби додайте до нього рядок
-  `Sitemap:` з абсолютною адресою карти Yapiko або подайте карту окремо.
-  [Документація Google про robots.txt](https://developers.google.com/crawling/docs/robots-txt/create-robots-txt)
-- Якщо Yapiko публікується окремим сайтом, хостинг може використовувати
-  згенерований `404.html` із кореня артефакту. При вбудовуванні в підпапку
-  прямі запити до відсутніх URL обробляє коренева сторінка 404 портфоліо.
-  Можна додати на неї посилання на `yapiko/#menu`. [Документація GitHub Pages про 404](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site)
-- На GitHub Pages збірка застосовує сумісну частину CSP і політику
-  реферера через HTML. HTTP-заголовки з `_headers` застосовує Netlify.
+[Clash Display](https://www.fontshare.com/fonts/clash-display) and [General Sans](https://www.fontshare.com/fonts/general-sans) are served locally under the [Fontshare license](https://www.fontshare.com/licenses/itf-ffl). Manrope supplies Cyrillic glyphs.
